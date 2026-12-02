@@ -1,0 +1,61 @@
+smoke_A_value_based_prsql EXIT 0
+smoke_A_policy_based_ksupgo EXIT 0
+[passive]  4.0m it=5 steps=1280 agree=0.814 agree_far=0.784 far_share=0.50 beta=0.74
+[passive]  6.3m it=10 steps=2560 agree=0.907 agree_far=0.702 far_share=0.27 beta=0.52
+/t/approach_study/teach.py:179: RuntimeWarning: Mean of empty slice
+  a = np.nanmean(np.array(stats[-5:]), 0)
+[passive]  7.7m it=15 steps=3840 agree=1.000 agree_far=nan far_share=0.00 beta=0.41
+[passive]  9.9m it=20 steps=5120 agree=0.967 agree_far=0.746 far_share=0.07 beta=0.25
+[passive] done: 21 iterations, 5376 env steps, final agree 0.903, approach-state agree 0.758
+[passive_w]  3.6m it=5 steps=1280 agree=0.832 agree_far=0.794 far_share=0.49 beta=0.76
+[passive_w]  6.7m it=10 steps=2560 agree=0.837 agree_far=0.687 far_share=0.40 beta=0.51
+[passive_w]  8.2m it=15 steps=3840 agree=0.842 agree_far=0.669 far_share=0.37 beta=0.36
+[passive_w] 10.1m it=20 steps=5120 agree=0.830 agree_far=0.745 far_share=0.40 beta=0.21
+[passive_w] done: 20 iterations, 5120 env steps, final agree 0.830, approach-state agree 0.745
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/t/heuristic_study/study.py", line 213, in run_chunk
+    red, blue = build(red_spec), build(blue_spec)
+                                 ^^^^^^^^^^^^^^^^
+  File "/t/heuristic_study/study.py", line 141, in build
+    return L.build_policy(spec, seed=seed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/t/work/bz_league.py", line 901, in build_policy
+    key = (path, os.path.getmtime(path), str(device))
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen genericpath>", line 55, in getmtime
+FileNotFoundError: [Errno 2] No such file or directory: '/t/policies/base_policy_hard.pt'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/t/approach_study/evaluate.py", line 74, in <module>
+    main(int(sys.argv[1]) if len(sys.argv) > 1 else 20)
+  File "/t/approach_study/evaluate.py", line 42, in main
+    for name, out in ex.map(S.run_chunk, tasks):
+  File "/usr/local/lib/python3.11/concurrent/futures/process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/local/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: [Errno 2] No such file or directory: '/t/policies/base_policy_hard.pt'
+ALL DONE

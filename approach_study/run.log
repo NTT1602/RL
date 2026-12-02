@@ -1,0 +1,57 @@
+[bc]  3.2m it=5 steps=1280 agree=0.802 agree_far=0.793 far_share=0.39 beta=0.79
+[bc]  4.7m it=10 steps=2560 agree=0.861 agree_far=0.848 far_share=0.26 beta=0.64
+/t/approach_study/teach.py:172: RuntimeWarning: Mean of empty slice
+  a = np.nanmean(np.array(stats[-5:]), 0)
+[bc]  5.6m it=15 steps=3840 agree=1.000 agree_far=nan far_share=0.00 beta=0.56
+[bc]  7.9m it=20 steps=5120 agree=0.876 agree_far=0.799 far_share=0.26 beta=0.39
+[bc]  8.8m it=25 steps=6400 agree=0.883 agree_far=0.693 far_share=0.21 beta=0.31
+[bc] 10.1m it=30 steps=7680 agree=1.000 agree_far=nan far_share=0.00 beta=0.21
+[bc] done: 30 iterations, 7680 env steps, final agree 1.000, approach-state agree nan
+[weighted]  2.8m it=5 steps=1280 agree=0.795 agree_far=0.801 far_share=0.39 beta=0.82
+[weighted]  4.2m it=10 steps=2560 agree=0.907 agree_far=0.828 far_share=0.19 beta=0.69
+[weighted]  6.0m it=15 steps=3840 agree=0.917 agree_far=0.862 far_share=0.19 beta=0.55
+[weighted]  9.0m it=20 steps=5120 agree=0.859 agree_far=0.820 far_share=0.32 beta=0.34
+/t/approach_study/teach.py:172: RuntimeWarning: Mean of empty slice
+  a = np.nanmean(np.array(stats[-5:]), 0)
+[weighted] done: 24 iterations, 6144 env steps, final agree 1.000, approach-state agree nan
+[coord]  3.5m it=5 steps=1280 agree=0.835 agree_far=0.843 far_share=0.37 beta=0.79
+[coord]  6.1m it=10 steps=2560 agree=0.898 agree_far=0.874 far_share=0.24 beta=0.54
+[coord]  8.0m it=15 steps=3840 agree=0.889 agree_far=0.849 far_share=0.21 beta=0.39
+[coord]  9.8m it=20 steps=5120 agree=0.906 agree_far=0.576 far_share=0.14 beta=0.24
+[coord] done: 21 iterations, 5376 env steps, final agree 0.935, approach-state agree 0.853
+[aux]  4.2m it=5 steps=1280 agree=0.809 agree_far=0.815 far_share=0.42 beta=0.72
+[aux]  6.7m it=10 steps=2560 agree=0.845 agree_far=0.851 far_share=0.32 beta=0.51
+/t/approach_study/teach.py:172: RuntimeWarning: Mean of empty slice
+  a = np.nanmean(np.array(stats[-5:]), 0)
+[aux]  8.4m it=15 steps=3840 agree=1.000 agree_far=nan far_share=0.00 beta=0.35
+[aux] 10.1m it=20 steps=5120 agree=0.974 agree_far=0.580 far_share=0.04 beta=0.21
+[aux] done: 20 iterations, 5120 env steps, final agree 0.974, approach-state agree 0.580
+[combo]  4.1m it=5 steps=1280 agree=0.823 agree_far=0.795 far_share=0.33 beta=0.72
+[combo]  6.7m it=10 steps=2560 agree=0.913 agree_far=0.864 far_share=0.19 beta=0.51
+[combo]  9.0m it=15 steps=3840 agree=0.958 agree_far=0.445 far_share=0.06 beta=0.31
+[combo] done: 17 iterations, 4352 env steps, final agree 0.828, approach-state agree 0.722
+done in 51.2 min
+red                   opponent      S_B          95% CI   win  death  len  500s approach att|adj blind+x
+teacher (highest HP)  aggr@0.1    0.622  [0.457,0.787]    65   92.5   43     6     0.77    1.00    0.95
+bc T=1                aggr@0.1    0.251  [0.127,0.416]    20   95.2  500    13     0.62    0.99    0.99
+bc T=0.25             aggr@0.1    0.173  [0.091,0.295]    10   94.4  500    18     0.70    1.00    0.98
+weighted T=1          aggr@0.1    0.373  [0.209,0.576]    35   95.2  500    16     0.69    1.00    0.99
+weighted T=0.25       aggr@0.1    0.250  [0.126,0.413]    20   96.1  500    14     0.70    1.00    0.98
+coord T=1             aggr@0.1    0.127  [0.083,0.212]     5   96.7  500    13     0.65    0.98    0.99
+coord T=0.25          aggr@0.1    0.168  [0.086,0.291]    10   95.6  500    15     0.70    1.00    0.97
+aux T=1               aggr@0.1    0.085  [0.081,0.088]     0   96.9  500    16     0.62    0.96    0.99
+aux T=0.25            aggr@0.1    0.231  [0.126,0.373]    15   95.5  500    17     0.69    1.00    0.99
+combo T=1             aggr@0.1    0.068  [0.066,0.071]     0   97.8  500    17     0.62    0.91    0.90
+combo T=0.25          aggr@0.1    0.336  [0.173,0.501]    30   92.3  500    18     0.66    1.00    0.98
+teacher (highest HP)  base        0.946  [0.945,0.948]   100   53.6   45     0     0.79    1.00    0.98
+bc T=1                base        0.920  [0.916,0.924]   100   78.0   54     8     0.30    0.99    0.88
+bc T=0.25             base        0.920  [0.916,0.923]   100   77.3  500    13     0.18    1.00    0.73
+weighted T=1          base        0.880  [0.795,0.924]    95   77.3  500    11     0.38    1.00    0.88
+weighted T=0.25       base        0.901  [0.857,0.924]    95   76.4  500    14     0.21    1.00    0.71
+coord T=1             base        0.899  [0.854,0.922]    95   78.8  500    11     0.29    0.98    0.93
+coord T=0.25          base        0.927  [0.923,0.930]   100   71.0  500    13     0.24    1.00    0.66
+aux T=1               base        0.566  [0.400,0.732]    55   86.2  500    12     0.30    0.96    0.95
+aux T=0.25            base        0.924  [0.920,0.928]   100   74.5  500    11     0.25    1.00    0.72
+combo T=1             base        0.204  [0.079,0.334]    15   94.5  500    14     0.43    0.89    0.91
+combo T=0.25          base        0.858  [0.756,0.922]    90   77.6  500    17     0.17    1.00    0.68
+ALL DONE
