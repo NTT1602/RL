@@ -70,7 +70,7 @@ __all__ = [
     "N_ACTIONS", "N_MOVES", "STAY", "CENTER", "VFLIP_ACTION", "HFLIP_ACTION",
     "action_mask_np", "ActionMask", "MaskedActor", "masked_logits",
     "Policy", "RandomPolicy", "LogitsPolicy", "VFlipPolicy", "HeuristicPolicy",
-    "League", "make_league", "heuristic_opponents", "load_torchscript",
+    "League", "make_league", "make_strong_league", "heuristic_opponents", "load_torchscript",
     "ParallelBattleEnv", "team_names", "stack_obs",
     "play_episode", "build_policy", "run_matchups", "summarize", "episode_terms", "sb_term",
     "bootstrap_ci", "validation_seeds", "match_score", "EVAL_SEED", "self_test",
@@ -280,6 +280,27 @@ def _nearest_cell(cells: np.ndarray, rng: Optional[np.random.Generator] = None):
     return found, _GY.ravel()[idx].astype(np.float64), _GX.ravel()[idx].astype(np.float64)
 
 
+# -- geometry for the strong modes -------------------------------------------------------------
+HIT = 0.2                      # one hit in the observation's HP units (damage 2 of 10 HP)
+# the 8 cells around the enemy that stands on attack slot d: rows/cols (8 slots d, 8 neighbours j)
+_NB_ROWS = ATTACK_ROWS[:, None] + _ATTACK[None, :, 1]
+_NB_COLS = ATTACK_COLS[:, None] + _ATTACK[None, :, 0]
+_OPPOSITE = np.asarray([ATTACK_OFFSETS.index((-dx, -dy)) for dx, dy in ATTACK_OFFSETS])
+_BEFORE_ME = np.arange(8)[None, :] < _OPPOSITE[:, None]      # (d, j): neighbour j ranks before me
+
+
+def _count8(grid: np.ndarray) -> np.ndarray:
+    """(N,13,13) -> for every cell, how many of its 8 neighbours are set (cells outside the view = 0)."""
+    g = np.pad(grid.astype(np.float32), ((0, 0), (1, 1), (1, 1)))
+    h, w = grid.shape[1:]
+    out = np.zeros(grid.shape, np.float32)
+    for dy in (-1, 0, 1):
+        for dx in (-1, 0, 1):
+            if dy or dx:
+                out += g[:, 1 + dy:1 + dy + h, 1 + dx:1 + dx + w]
+    return out
+
+
 class HeuristicPolicy(Policy):
     """Scripted opponents, vectorised over the N agents.
 
@@ -289,6 +310,18 @@ class HeuristicPolicy(Policy):
       hold       : otherwise stay - a static line the learner has to break.
       zone       : like aggressive, avoids red squares, and a wounded agent (HP < retreat_hp)
                    walks to the nearest visible green square and heals there.
+      greenhold  : take the green squares. An agent that sees a free green cell closer than the
+                   nearest enemy walks to it; an agent on green lines up on the square's edge facing
+                   the enemy and holds it (hold_green=True: it never steps off green), healing at
+                   twice the normal rate while the enemy has to stand outside. Avoids red squares.
+                   Agents with no green square in sight fight like 'aggressive'.
+      pincer     : two wings. An agent whose visible team mates are mostly below it joins the top
+                   wing, mostly above the bottom wing (threshold wing_threshold rows), otherwise the
+                   centre. With no enemy in sight the wings advance diagonally outwards (until a wall
+                   is 3 rows away) and the centre straight ahead; with an enemy in sight a wing aims
+                   at a point `flank` cells beside it on the wing's own side, the centre at it.
+      commander, crescent, lanchester, hedgehog, zoneeco : the five strong modes, see _strong().
+                   They use only the agent's own observation and target 'highest' by default.
     'Forward' is +x for both teams because the environment mirrors the blue observations.
 
     Measured on hard, 20 validation episodes per side: aggressive and zone beat the staff base
@@ -297,20 +330,36 @@ class HeuristicPolicy(Policy):
     together; the target rule hardly matters ('highest' 0.946, 'random' 0.941, 'lowest' 0.934).
     """
 
-    MODES = ("aggressive", "hold", "zone")
+    STRONG_MODES = ("commander", "crescent", "lanchester", "hedgehog", "zoneeco")   # see _strong()
+    MODES = ("aggressive", "hold", "zone", "greenhold", "pincer") + STRONG_MODES
+    LEAGUE_MODES = ("aggressive", "hold", "zone")     # default training league (unchanged)
+    STRONG_TRAIN = ("commander", "crescent", "lanchester")    # may be used as training opponents
+    STRONG_HELDOUT = ("hedgehog", "zoneeco")                  # keep for evaluation only (generalisation)
     TARGETS = ("lowest", "highest", "random")
 
     def __init__(self, mode: str = "aggressive", seed: Optional[int] = None,
                  retreat_hp: float = 0.5, red_zone_cost: float = 8.0, noise: float = 0.0,
-                 target: str = "lowest"):
-        """noise: share of agents that take a random legal action instead (graded difficulty)."""
+                 target: Optional[str] = None, hold_green: bool = True, wing_threshold: float = 0.5,
+                 flank: float = 2.0, superiority: float = 1.5, line_slack: float = 2.0,
+                 last_stand_hp: float = -1.0, heal_hp: float = 0.9, support_weight: float = 4.0,
+                 veto: float = 1e3, focus: Optional[bool] = None, zone_hold: bool = True):
+        """noise: share of agents that take a random legal action instead (graded difficulty).
+        target=None: 'lowest' for the original modes (unchanged), 'highest' for the strong ones."""
         if mode not in self.MODES:
             raise ValueError(f"mode must be one of {self.MODES}")
         self.mode, self.retreat_hp, self.red_zone_cost = mode, retreat_hp, red_zone_cost
         self.noise = float(noise)
+        self.superiority, self.line_slack = float(superiority), float(line_slack)
+        self.last_stand_hp, self.heal_hp = float(last_stand_hp), float(heal_hp)
+        self.support_weight, self.veto, self.zone_hold = float(support_weight), float(veto), bool(zone_hold)
+        # focus=None: exact focus fire (_focus_attack) in every strong mode (tuning: it is what makes them strong)
+        self.focus = mode in self.STRONG_MODES if focus is None else bool(focus)
+        if target is None:
+            target = "highest" if mode in self.STRONG_MODES else "lowest"
         if target not in self.TARGETS:
             raise ValueError(f"target must be one of {self.TARGETS}")
         self.target = target
+        self.hold_green, self.wing_threshold, self.flank = bool(hold_green), float(wing_threshold), float(flank)
         self.reseed(seed)
 
     def act(self, obs):
@@ -344,8 +393,14 @@ class HeuristicPolicy(Policy):
         actions[attacking] = N_MOVES + attack_cost[attacking].argmin(1)
         if self.mode == "hold":
             return actions
+        if self.mode in self.STRONG_MODES:
+            return self._strong(obs, legal, jitter, actions, attacking)
 
         free = ~attacking
+        if self.mode == "greenhold":
+            return self._greenhold(obs, legal, jitter, actions, free)
+        if self.mode == "pincer":
+            return self._pincer(obs, legal, jitter, actions, free)
         seen, ty, tx = _nearest_cell(obs[..., ENEMY] > 0, self.rng)
         ty = np.where(seen, ty, 0.0)
         tx = np.where(seen, tx, 2.0 * CENTER)                    # nobody in sight: march right
@@ -366,6 +421,194 @@ class HeuristicPolicy(Policy):
             cost = cost + self.red_zone_cost * (obs[:, MOVE_ROWS, MOVE_COLS, RED_ZONE] > 0)
         cost = np.where(legal[:, :N_MOVES], cost + jitter[:, :N_MOVES], np.inf)
         actions[free] = cost[free].argmin(1)
+        return actions
+
+    def _move_to(self, obs, legal, jitter, actions, free, ty, tx, extra=0.0):
+        """Every free agent takes the legal move that ends closest to (ty, tx) (+ extra cost)."""
+        cost = (ty[:, None] - _MDY[None]) ** 2 + (tx[:, None] - _MDX[None]) ** 2 + extra
+        cost = np.where(legal[:, :N_MOVES], cost + jitter[:, :N_MOVES], np.inf)
+        actions[free] = cost[free].argmin(1)
+        return actions
+
+    def _greenhold(self, obs, legal, jitter, actions, free):
+        seen, ey, ex = _nearest_cell(obs[..., ENEMY] > 0, self.rng)
+        d_enemy = np.where(seen, ey ** 2 + ex ** 2, np.inf)
+        on_green = obs[:, CENTER, CENTER, GREEN_ZONE] > 0
+        occupied = (obs[..., MY_TEAM] > 0) | (obs[..., ENEMY] > 0) | (obs[..., OBSTACLE] > 0)
+        occupied[:, CENTER, CENTER] = False
+        g_found, gy, gx = _nearest_cell((obs[..., GREEN_ZONE] > 0) & ~occupied, self.rng)
+        d_green = np.where(g_found, gy ** 2 + gx ** 2, np.inf)
+        go_green = ~on_green & g_found & (d_green < d_enemy)    # a free green cell nearer than any enemy
+        ty = np.where(seen, ey, 0.0)
+        tx = np.where(seen, ex, 2.0 * CENTER)                    # towards the enemy (or forward)
+        ty, tx = np.where(go_green, gy, ty), np.where(go_green, gx, tx)
+        dest_green = obs[:, MOVE_ROWS, MOVE_COLS, GREEN_ZONE] > 0
+        extra = self.red_zone_cost * (obs[:, MOVE_ROWS, MOVE_COLS, RED_ZONE] > 0)
+        if self.hold_green:                                      # holders slide to the front edge, never off it
+            extra = extra + np.where(on_green[:, None] & ~dest_green, 1e6, 0.0)
+        return self._move_to(obs, legal, jitter, actions, free, ty, tx, extra)
+
+    def _pincer(self, obs, legal, jitter, actions, free):
+        team = obs[..., MY_TEAM] > 0
+        team[:, CENTER, CENTER] = False
+        mean_dy = (team * _GY[None]).sum((1, 2)) / np.maximum(team.sum((1, 2)), 1)
+        wing = np.where(mean_dy > self.wing_threshold, -1.0,                 # mates below me: top wing
+                        np.where(mean_dy < -self.wing_threshold, 1.0, 0.0))  # mates above me: bottom wing
+        wall = obs[..., OBSTACLE] > 0
+        wall_up = wall[:, CENTER - 3:CENTER, :].any((1, 2))
+        wall_down = wall[:, CENTER + 1:CENTER + 4, :].any((1, 2))
+        lat = np.where(((wing < 0) & wall_up) | ((wing > 0) & wall_down), 0.0, wing)
+        seen, ey, ex = _nearest_cell(obs[..., ENEMY] > 0, self.rng)
+        ty = np.where(seen, ey + wing * self.flank, lat * 2.0 * CENTER)   # flank point / drift outwards
+        tx = np.where(seen, ex + np.abs(wing), 2.0 * CENTER)
+        extra = self.red_zone_cost * 0.5 * (obs[:, MOVE_ROWS, MOVE_COLS, RED_ZONE] > 0)
+        return self._move_to(obs, legal, jitter, actions, free, ty, tx, extra)
+
+    # -- the five strong modes (local observations only, so they also run inside the kit) --------
+    def _focus_attack(self, obs, legal, jitter, actions):
+        """Commander's fire allocation without communication. Every agent next to enemy E ranks the
+        team mates around E in one fixed slot order (the same for the whole team) and attacks E only
+        if fewer than k(E) = ceil(HP/hit) mates come before it: E gets the hits it needs, not more.
+        Enemies that die this step are preferred (they lose their own attack), cheapest first.
+        An agent that is surplus everywhere hits the healthiest adjacent enemy."""
+        enemy = legal[:, N_MOVES:]
+        hp = obs[:, ATTACK_ROWS, ATTACK_COLS, ENEMY_HP]
+        k = np.maximum(1.0, np.ceil(hp / HIT - 1e-3))
+        team = obs[..., MY_TEAM] > 0                           # includes me (centre cell)
+        around = team[:, _NB_ROWS, _NB_COLS]                    # (N, 8, 8)
+        a = around.sum(-1)
+        rank = (around & _BEFORE_ME[None]).sum(-1)
+        mine = enemy & (rank < k)
+        key = np.where(a >= k, 0.0, 100.0) + 10.0 * k - np.minimum(a, k)
+        j = jitter[:, N_MOVES:]
+        pick = np.where(mine.any(1), np.where(mine, key + j, np.inf).argmin(1),
+                        np.where(enemy, -hp + j, np.inf).argmin(1))
+        attacking = enemy.any(1)
+        actions[attacking] = N_MOVES + pick[attacking]
+        return attacking
+
+    def _focus_target(self, obs):
+        """Nearest visible enemy, but enemies that already have many of my mates next to them count as
+        farther away: free agents spread over the enemies instead of piling onto one."""
+        n = len(obs)
+        adj = _count8(obs[..., MY_TEAM] > 0)
+        score = np.where(obs[..., ENEMY] > 0, _GD2 + 3.0 * adj + 1e-3 * self.rng.random((n,) + _GD2.shape), np.inf)
+        idx = score.reshape(n, -1).argmin(1)
+        found = np.isfinite(score.reshape(n, -1)[np.arange(n), idx])
+        return found, _GY.ravel()[idx].astype(np.float64), _GX.ravel()[idx].astype(np.float64)
+
+    def _retreat(self, obs, legal, jitter, actions, who, enemy_d, mates_d):
+        """Step away from the fight: few enemies next to the destination, team mates around it,
+        backwards (-x), green preferred, red avoided."""
+        red = obs[:, MOVE_ROWS, MOVE_COLS, RED_ZONE] > 0
+        green = obs[:, MOVE_ROWS, MOVE_COLS, GREEN_ZONE] > 0
+        cost = 10.0 * enemy_d - mates_d + 3.0 * red - 2.0 * green + _MDX[None]
+        cost = np.where(legal[:, :N_MOVES], cost + jitter[:, :N_MOVES], np.inf)
+        actions[who] = cost[who].argmin(1)
+
+    def _strong(self, obs, legal, jitter, actions, attacking):
+        """commander : focus fire with exact allocation (_focus_attack); free agents go to the
+                       enemies with the fewest of my mates around them.
+        crescent   : a line abreast before contact - an agent more than line_slack columns ahead of its
+                     visible mates waits, the rest advance and fill the sparser rows; in contact the two
+                     ends of the line (few mates on one side) wrap round the enemy's flank by `flank`
+                     cells while the centre does not run ahead of the line.
+        lanchester : only fight where we are locally stronger: never step next to >= 2 enemies without
+                     >= 2 mates next to that cell, and pay for every enemy above the mates there. An
+                     agent next to >= 2 enemies that will survive this step's hits but be left with
+                     <= last_stand_hp steps back behind its mates (unless it has a kill shot).
+        hedgehog   : counter-punch. Focus fire on whoever comes adjacent; otherwise hold 2-3 cells from
+                     the nearest enemy in a tight group, never stepping next to an enemy, until the
+                     group is locally superior (mates+1 >= superiority x visible enemies), then attack
+                     like commander.
+        zoneeco    : zone economy. Wounded front agents (HP <= retreat_hp) step back to green and heal
+                     to heal_hp before returning; healthy agents take the front edge of a green square
+                     between them and the enemy and fight from it until locally superior; never step
+                     on red. No green in sight: fight like aggressive, avoiding red.
+        """
+        mode, n = self.mode, len(obs)
+        team = obs[..., MY_TEAM] > 0
+        mates = team.copy()
+        mates[:, CENTER, CENTER] = False
+        enemy_g = obs[..., ENEMY] > 0
+        enemy_d = _count8(enemy_g)[:, MOVE_ROWS, MOVE_COLS]          # enemies next to each move's cell
+        mates_d = _count8(mates)[:, MOVE_ROWS, MOVE_COLS]            # my mates next to it (not me)
+        red_d = (obs[:, MOVE_ROWS, MOVE_COLS, RED_ZONE] > 0).astype(np.float64)
+        green_d = obs[:, MOVE_ROWS, MOVE_COLS, GREEN_ZONE] > 0
+        my_hp = obs[:, CENTER, CENTER, MY_HP]
+        n_mates = mates.sum((1, 2)).astype(np.float64)
+        n_enemy = enemy_g.sum((1, 2)).astype(np.float64)
+        mdx = (mates * _GX[None]).sum((1, 2)) / np.maximum(n_mates, 1)
+        mdy = (mates * _GY[None]).sum((1, 2)) / np.maximum(n_mates, 1)
+        above = (mates & (_GY[None] < 0)).sum((1, 2))
+        below = (mates & (_GY[None] > 0)).sum((1, 2))
+        seen, ey, ex = _nearest_cell(enemy_g, self.rng)
+        superior = n_mates + 1 >= self.superiority * np.maximum(n_enemy, 1)
+
+        if self.focus:
+            actions[:] = STAY
+            attacking = self._focus_attack(obs, legal, jitter, actions)
+        n_adj = legal[:, N_MOVES:].sum(1)
+        kill_shot = (legal[:, N_MOVES:] & (obs[:, ATTACK_ROWS, ATTACK_COLS, ENEMY_HP] <= HIT + 1e-3)).any(1)
+        after = my_hp - HIT * n_adj                                   # HP left after this step's hits
+        if mode == "lanchester":
+            back = attacking & (n_adj >= 2) & (after > 0) & (after <= self.last_stand_hp) & ~kill_shot
+            self._retreat(obs, legal, jitter, actions, back, enemy_d, mates_d)
+        if mode == "zoneeco":
+            back = attacking & (after > 0) & (after <= self.last_stand_hp) & ~kill_shot
+            self._retreat(obs, legal, jitter, actions, back, enemy_d, mates_d)
+        free = ~attacking
+
+        ty = np.where(seen, ey, 0.0)
+        tx = np.where(seen, ex, 2.0 * CENTER)                      # nobody in sight: march forward
+        extra = np.zeros((n, N_MOVES))
+        stay = np.zeros(n, bool)
+        ahead = (n_mates >= 3) & (mdx < -self.line_slack)          # the visible mates are behind me
+
+        if mode == "commander":
+            f, fy, fx = self._focus_target(obs)
+            ty, tx = np.where(f, fy, ty), np.where(f, fx, tx)
+        elif mode == "crescent":
+            fill = np.where(above > below + 3, 2.0, np.where(below > above + 3, -2.0, 0.0))
+            wing = np.where((above <= 1) & (below >= 3), -1.0, np.where((below <= 1) & (above >= 3), 1.0, 0.0))
+            ty = np.where(seen, ey + wing * self.flank, fill)
+            tx = np.where(seen, ex + np.abs(wing), 2.0 * CENTER)
+            stay = (~seen & ahead) | (seen & (wing == 0) & ahead & (ey ** 2 + ex ** 2 > 9))
+        elif mode == "lanchester":
+            extra = (self.support_weight * np.maximum(0.0, enemy_d - mates_d) + self.veto * ((enemy_d >= 2) & (mates_d < 2))
+                     + 2.0 * red_d)
+        elif mode == "hedgehog":
+            f, fy, fx = self._focus_target(obs)
+            push = seen & superior
+            ty, tx = np.where(push & f, fy, ty), np.where(push & f, fx, tx)
+            hold = free & seen & ~superior
+            dist = np.sqrt((ey[:, None] - _MDY[None]) ** 2 + (ex[:, None] - _MDX[None]) ** 2)
+            cy, cx = np.where(n_mates > 0, mdy, 0.0), np.where(n_mates > 0, mdx, 0.0)
+            hold_cost = (1e3 * (enemy_d > 0) + (dist - 2.5) ** 2
+                         + 0.1 * ((cy[:, None] - _MDY[None]) ** 2 + (cx[:, None] - _MDX[None]) ** 2) + 2.0 * red_d)
+            hold_cost = np.where(legal[:, :N_MOVES], hold_cost + jitter[:, :N_MOVES], np.inf)
+            actions[hold] = hold_cost[hold].argmin(1)
+            free = free & ~hold
+            stay = ~seen & ahead
+            extra = 2.0 * red_d
+        elif mode == "zoneeco":
+            on_green = obs[:, CENTER, CENTER, GREEN_ZONE] > 0
+            occupied = team | enemy_g | (obs[..., OBSTACLE] > 0)
+            occupied[:, CENTER, CENTER] = False
+            g_found, gy, gx = _nearest_cell((obs[..., GREEN_ZONE] > 0) & ~occupied, self.rng)
+            healing = on_green & (my_hp < self.heal_hp) & ~seen    # rest between fights, never during one
+            stay = healing
+            go_heal = ~on_green & (my_hp <= self.retreat_hp) & ~seen
+            ty = np.where(go_heal, np.where(g_found, gy, 0.0), ty)
+            tx = np.where(go_heal, np.where(g_found, gx, -2.0 * CENTER), tx)
+            d_green, d_enemy = gy ** 2 + gx ** 2, np.where(seen, ey ** 2 + ex ** 2, np.inf)
+            take = ~go_heal & ~on_green & g_found & (gx >= -1) & (d_green < d_enemy)
+            ty, tx = np.where(take, gy, ty), np.where(take, gx, tx)
+            hold = ~go_heal & on_green & seen & ~superior & self.zone_hold
+            extra = self.red_zone_cost * red_d + np.where(hold[:, None] & ~green_d, 1e6, 0.0)
+
+        self._move_to(obs, legal, jitter, actions, free, ty, tx, extra)
+        actions[free & stay] = STAY
         return actions
 
 
@@ -511,7 +754,7 @@ def load_torchscript(path, device="cpu") -> torch.jit.ScriptModule:
     return torch.jit.load(str(path), map_location=device).eval()
 
 
-def heuristic_opponents(modes: Sequence[str] = HeuristicPolicy.MODES, seed: int = 0,
+def heuristic_opponents(modes: Sequence[str] = HeuristicPolicy.LEAGUE_MODES, seed: int = 0,
                         noises: Sequence[float] = (0.0,)) -> Dict[str, Policy]:
     """heur_<mode> for noise 0, heur_<mode>_n<percent> for the noisier (easier) copies."""
     out: Dict[str, Policy] = {}
@@ -522,7 +765,7 @@ def heuristic_opponents(modes: Sequence[str] = HeuristicPolicy.MODES, seed: int 
     return out
 
 
-def make_league(base_path=None, *, heuristics: Sequence[str] = HeuristicPolicy.MODES,
+def make_league(base_path=None, *, heuristics: Sequence[str] = HeuristicPolicy.LEAGUE_MODES,
                 heuristic_noises: Sequence[float] = (0.0,), random: bool = True,
                 device="cpu", seed: int = 0, **league_kw) -> League:
     """Training league: the scripted heuristics (at each noise level) and random. Add snapshots of
@@ -539,6 +782,17 @@ def make_league(base_path=None, *, heuristics: Sequence[str] = HeuristicPolicy.M
     if random:
         league.add("random", RandomPolicy(seed=seed + 20), kind="random")
     return league
+
+
+def make_strong_league(*, noises: Sequence[float] = (0.3, 0.1, 0.0), heldout: bool = False,
+                       classic: Sequence[str] = ("aggressive", "zone"), random: bool = True,
+                       seed: int = 0, **league_kw) -> League:
+    """Training league with the strong heuristics (commander, crescent, lanchester) at each noise
+    level, plus the classic aggressive/zone and random. hedgehog and zoneeco stay out (held out for
+    evaluation) unless heldout=True. Use pfsp='hard' or a p(1-p) weighting so that the learner
+    meets the opponents it beats about half the time."""
+    modes = tuple(classic) + HeuristicPolicy.STRONG_TRAIN + (HeuristicPolicy.STRONG_HELDOUT if heldout else ())
+    return make_league(heuristics=modes, heuristic_noises=noises, random=random, seed=seed, **league_kw)
 
 
 # =============================================================================================
@@ -905,8 +1159,8 @@ def build_policy(spec: dict, device="cpu", seed: Optional[int] = None) -> Policy
                                    temperature=spec.get("temperature", 1.0),
                                    mask=spec.get("mask", False), seed=seed)
     elif kind == "heuristic":
-        pol = HeuristicPolicy(spec.get("mode", "aggressive"), seed=seed, noise=spec.get("noise", 0.0),
-                              target=spec.get("target", "lowest"))
+        kw = {k: v for k, v in spec.items() if k not in ("kind", "mode", "vflip")}
+        pol = HeuristicPolicy(spec.get("mode", "aggressive"), seed=seed, **kw)
     elif kind == "random":
         pol = RandomPolicy(seed=seed, masked=spec.get("masked", False))
     else:

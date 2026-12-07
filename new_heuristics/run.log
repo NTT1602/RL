@@ -1,0 +1,24 @@
+matchups done in 1.8 min (40 episodes each)
+candidate             match                     S_B          95% CI   win  draw  death  len  500s
+aggressive (teacher)  red vs base             0.947  [0.946,0.949]   100     0   52.7   45     1
+aggressive (teacher)  red vs aggressive       0.101  [0.078,0.144]     2     0   99.4   40     2
+aggressive (teacher)  red vs zone             0.184  [0.102,0.268]    12     0   98.5   40     0
+aggressive (teacher)  blue vs aggressive      0.899  [0.856,0.922]    98     0   80.1   40     2
+greenhold             red vs base             0.584  [0.459,0.700]    57     2   67.7  500    30
+greenhold             red vs aggressive       0.090  [0.066,0.135]     2     0   93.0  500    21
+greenhold             red vs zone             0.067  [0.062,0.072]     0     0   93.7   62    18
+greenhold             blue vs aggressive      0.245  [0.142,0.350]    20     0   89.0  500    21
+greenhold, no hold    red vs base             0.643  [0.517,0.761]    65     2   70.8  500    21
+greenhold, no hold    red vs aggressive       0.083  [0.058,0.129]     2     0   96.9   47    12
+greenhold, no hold    red vs zone             0.064  [0.058,0.070]     0     0   96.0   50    14
+greenhold, no hold    blue vs aggressive      0.325  [0.216,0.451]    30     0   92.0   52    14
+pincer                red vs base             0.939  [0.936,0.942]   100     0   58.2   47    18
+pincer                red vs aggressive       0.083  [0.081,0.086]     0     0   85.0  500    40
+pincer                red vs zone             0.152  [0.091,0.226]     8     2   84.4  500    40
+pincer                blue vs aggressive      0.136  [0.085,0.200]     5     2   86.7  500    40
+pincer, flank 4       red vs base             0.932  [0.928,0.936]   100     0   62.3  500    26
+pincer, flank 4       red vs aggressive       0.071  [0.069,0.073]     0     0   82.0  500    40
+pincer, flank 4       red vs zone             0.071  [0.069,0.073]     0     0   82.1  500    40
+pincer, flank 4       blue vs aggressive      0.077  [0.075,0.080]     0     0   81.8  500    40
+diagnostics (red vs base, 4 episodes): {"aggressive (teacher)": {"share_on_green": 0.07939781398226438, "vertical_span": {"0": 16.0, "10": 19.5, "20": 20.75, "30": 20.0}}, "greenhold": {"share_on_green": 0.8688033857190782, "vertical_span": {"0": 16.0, "10": 21.25, "20": 23.5, "30": 16.5}}, "pincer": {"share_on_green": 0.017185116121376503, "vertical_span": {"0": 16.0, "10": 36.75, "20": 39.5, "30": 41.25}}}
+ALL DONE

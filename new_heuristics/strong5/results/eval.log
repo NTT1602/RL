@@ -1,0 +1,32 @@
+161 matchups x 20 episodes
+
+(A) round robin: red win rate, rows = red, columns = blue
+                 teacher        zone   commander    crescent  lanchester    hedgehog     zoneeco
+teacher             0.00        0.05        0.00        0.00        0.00        0.00        0.30
+zone                0.00        0.20        0.00        0.00        0.00        0.00        0.05
+commander           0.95        0.90        0.00        0.00        0.00        0.05        0.65
+crescent            1.00        1.00        0.65        0.20        0.05        0.75        0.85
+lanchester          0.95        0.95        0.45        0.10        0.35        0.95        0.90
+hedgehog            1.00        1.00        0.20        0.00        0.00        0.15        0.70
+zoneeco             0.45        0.40        0.00        0.00        0.00        0.00        0.00
+
+(B) MAT-Dec as red: win rate vs each heuristic as blue
+                             teacher        zone   commander    crescent  lanchester    hedgehog     zoneeco
+baseline_s1@final               0.00        0.00        0.00        0.00        0.00        0.00        0.00
+baseline_s2@final               0.95        0.95        0.00        0.00        0.00        0.00        0.30
+baseline_s3@final               0.85        0.65        0.00        0.00        0.00        0.00        0.05
+baseline_s4@final               0.35        0.55        0.00        0.00        0.00        0.00        0.30
+big_actor_s1@final              0.65        0.85        0.00        0.00        0.00        0.10        0.30
+big_actor_s2@final              1.00        1.00        0.05        0.00        0.00        0.05        0.25
+late_mixed60_s1@final           0.85        0.90        0.05        0.15        0.05        0.30        0.55
+late_mixed60_s2@final           1.00        1.00        0.55        0.15        0.35        0.95        0.80
+late_self60_s1@final            0.65        0.70        0.10        0.00        0.10        0.10        0.55
+late_self60_s2@final            0.00        0.00        0.00        0.00        0.00        0.00        0.00
+lr_anneal_s1@final              0.80        0.80        0.00        0.00        0.00        0.20        0.00
+lr_anneal_s2@final              0.45        0.60        0.00        0.00        0.00        0.05        0.10
+baseline_s1@60                  0.55        0.35        0.00        0.00        0.00        0.00        0.05
+baseline_s2@60                  0.75        0.80        0.00        0.00        0.00        0.05        0.30
+baseline_s3@60                  0.65        0.45        0.00        0.00        0.00        0.00        0.00
+baseline_s4@60                  0.15        0.20        0.00        0.00        0.00        0.00        0.25
+
+ALL DONE 1781 s

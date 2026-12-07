@@ -1,0 +1,44 @@
+{
+ "zone E red8 hold": {
+  "red_win": 0.25,
+  "red_term": 0.3130864197530865,
+  "blue_win": 1.0,
+  "blue_term": 0.9252469135802469
+ },
+ "zone F red8 nohold": {
+  "red_win": 0.3,
+  "red_term": 0.33487654320987653,
+  "blue_win": 0.95,
+  "blue_term": 0.8848765432098765
+ },
+ "zone G red2 hold": {
+  "red_win": 0.3,
+  "red_term": 0.3326543209876543,
+  "blue_win": 0.95,
+  "blue_term": 0.886358024691358
+ },
+ "zone H red8 hold sup1.0": {
+  "red_win": 0.3,
+  "red_term": 0.3352469135802469,
+  "blue_win": 0.95,
+  "blue_term": 0.884567901234568
+ },
+ "crescent": {
+  "red_win": 0.85,
+  "red_term": 0.7978395061728396,
+  "blue_win": 1.0,
+  "blue_term": 0.9203703703703704
+ },
+ "crescent focus": {
+  "red_win": 1.0,
+  "red_term": 0.9400617283950617,
+  "blue_win": 1.0,
+  "blue_term": 0.9407407407407408
+ },
+ "lanchester (default now)": {
+  "red_win": 1.0,
+  "red_term": 0.9358024691358026,
+  "blue_win": 1.0,
+  "blue_term": 0.937037037037037
+ }
+}

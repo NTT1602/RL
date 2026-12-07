@@ -1,0 +1,302 @@
+[
+ {
+  "candidate": "aggressive (teacher)",
+  "match": "red vs base",
+  "term": 0.9473148148148148,
+  "ci": [
+   0.9455246913580246,
+   0.9492592592592594
+  ],
+  "win": 1.0,
+  "draw": 0.0,
+  "death": 52.65432098765432,
+  "len_median": 45.0,
+  "timeouts": 1,
+  "n": 40
+ },
+ {
+  "candidate": "aggressive (teacher)",
+  "match": "red vs aggressive",
+  "term": 0.10064814814814815,
+  "ci": [
+   0.07814814814814816,
+   0.1438587962962963
+  ],
+  "win": 0.025,
+  "draw": 0.0,
+  "death": 99.44444444444444,
+  "len_median": 39.5,
+  "timeouts": 2,
+  "n": 40
+ },
+ {
+  "candidate": "aggressive (teacher)",
+  "match": "red vs zone",
+  "term": 0.18395061728395062,
+  "ci": [
+   0.10160339506172841,
+   0.26811805555555557
+  ],
+  "win": 0.125,
+  "draw": 0.0,
+  "death": 98.48765432098766,
+  "len_median": 40.0,
+  "timeouts": 0,
+  "n": 40
+ },
+ {
+  "candidate": "aggressive (teacher)",
+  "match": "blue vs aggressive",
+  "term": 0.8993518518518518,
+  "ci": [
+   0.8561412037037036,
+   0.9218518518518518
+  ],
+  "win": 0.975,
+  "draw": 0.0,
+  "death": 80.0925925925926,
+  "len_median": 39.5,
+  "timeouts": 2,
+  "n": 40
+ },
+ {
+  "candidate": "greenhold",
+  "match": "red vs base",
+  "term": 0.5835802469135802,
+  "ci": [
+   0.4587870370370371,
+   0.7001026234567901
+  ],
+  "win": 0.575,
+  "draw": 0.025,
+  "death": 67.71604938271605,
+  "len_median": 500.0,
+  "timeouts": 30,
+  "n": 40
+ },
+ {
+  "candidate": "greenhold",
+  "match": "red vs aggressive",
+  "term": 0.09015432098765433,
+  "ci": [
+   0.06604938271604939,
+   0.1348171296296296
+  ],
+  "win": 0.025,
+  "draw": 0.0,
+  "death": 92.99382716049382,
+  "len_median": 500.0,
+  "timeouts": 21,
+  "n": 40
+ },
+ {
+  "candidate": "greenhold",
+  "match": "red vs zone",
+  "term": 0.06722222222222222,
+  "ci": [
+   0.06237577160493828,
+   0.07197608024691357
+  ],
+  "win": 0.0,
+  "draw": 0.0,
+  "death": 93.67283950617283,
+  "len_median": 62.0,
+  "timeouts": 18,
+  "n": 40
+ },
+ {
+  "candidate": "greenhold",
+  "match": "blue vs aggressive",
+  "term": 0.24456790123456784,
+  "ci": [
+   0.141787037037037,
+   0.3500354938271604
+  ],
+  "win": 0.2,
+  "draw": 0.0,
+  "death": 89.01234567901234,
+  "len_median": 500.0,
+  "timeouts": 21,
+  "n": 40
+ },
+ {
+  "candidate": "greenhold, no hold",
+  "match": "red vs base",
+  "term": 0.6430555555555555,
+  "ci": [
+   0.5168796296296296,
+   0.760741512345679
+  ],
+  "win": 0.65,
+  "draw": 0.025,
+  "death": 70.7716049382716,
+  "len_median": 500.0,
+  "timeouts": 21,
+  "n": 40
+ },
+ {
+  "candidate": "greenhold, no hold",
+  "match": "red vs aggressive",
+  "term": 0.08320987654320988,
+  "ci": [
+   0.05839274691358024,
+   0.1286466049382716
+  ],
+  "win": 0.025,
+  "draw": 0.0,
+  "death": 96.8827160493827,
+  "len_median": 47.0,
+  "timeouts": 12,
+  "n": 40
+ },
+ {
+  "candidate": "greenhold, no hold",
+  "match": "red vs zone",
+  "term": 0.06416666666666668,
+  "ci": [
+   0.058178240740740746,
+   0.07037268518518518
+  ],
+  "win": 0.0,
+  "draw": 0.0,
+  "death": 96.01851851851852,
+  "len_median": 50.0,
+  "timeouts": 14,
+  "n": 40
+ },
+ {
+  "candidate": "greenhold, no hold",
+  "match": "blue vs aggressive",
+  "term": 0.3252777777777777,
+  "ci": [
+   0.21606172839506163,
+   0.4508341049382716
+  ],
+  "win": 0.3,
+  "draw": 0.0,
+  "death": 92.00617283950618,
+  "len_median": 51.5,
+  "timeouts": 14,
+  "n": 40
+ },
+ {
+  "candidate": "pincer",
+  "match": "red vs base",
+  "term": 0.939104938271605,
+  "ci": [
+   0.9358024691358026,
+   0.942346450617284
+  ],
+  "win": 1.0,
+  "draw": 0.0,
+  "death": 58.24074074074075,
+  "len_median": 47.0,
+  "timeouts": 18,
+  "n": 40
+ },
+ {
+  "candidate": "pincer",
+  "match": "red vs aggressive",
+  "term": 0.0833641975308642,
+  "ci": [
+   0.08077083333333332,
+   0.08583410493827161
+  ],
+  "win": 0.0,
+  "draw": 0.0,
+  "death": 85.0,
+  "len_median": 500.0,
+  "timeouts": 40,
+  "n": 40
+ },
+ {
+  "candidate": "pincer",
+  "match": "red vs zone",
+  "term": 0.1522530864197531,
+  "ci": [
+   0.09067746913580248,
+   0.22571141975308642
+  ],
+  "win": 0.075,
+  "draw": 0.025,
+  "death": 84.38271604938272,
+  "len_median": 500.0,
+  "timeouts": 40,
+  "n": 40
+ },
+ {
+  "candidate": "pincer",
+  "match": "blue vs aggressive",
+  "term": 0.13570987654320982,
+  "ci": [
+   0.08465817901234561,
+   0.20033719135802383
+  ],
+  "win": 0.05,
+  "draw": 0.025,
+  "death": 86.72839506172838,
+  "len_median": 500.0,
+  "timeouts": 40,
+  "n": 40
+ },
+ {
+  "candidate": "pincer, flank 4",
+  "match": "red vs base",
+  "term": 0.9320061728395063,
+  "ci": [
+   0.9280239197530863,
+   0.9362345679012346
+  ],
+  "win": 1.0,
+  "draw": 0.0,
+  "death": 62.34567901234568,
+  "len_median": 500.0,
+  "timeouts": 26,
+  "n": 40
+ },
+ {
+  "candidate": "pincer, flank 4",
+  "match": "red vs aggressive",
+  "term": 0.07067901234567901,
+  "ci": [
+   0.06879552469135802,
+   0.07253086419753088
+  ],
+  "win": 0.0,
+  "draw": 0.0,
+  "death": 82.00617283950618,
+  "len_median": 500.0,
+  "timeouts": 40,
+  "n": 40
+ },
+ {
+  "candidate": "pincer, flank 4",
+  "match": "red vs zone",
+  "term": 0.0705246913580247,
+  "ci": [
+   0.06861111111111111,
+   0.0725925925925926
+  ],
+  "win": 0.0,
+  "draw": 0.0,
+  "death": 82.06790123456791,
+  "len_median": 500.0,
+  "timeouts": 40,
+  "n": 40
+ },
+ {
+  "candidate": "pincer, flank 4",
+  "match": "blue vs aggressive",
+  "term": 0.07746913580246909,
+  "ci": [
+   0.07506172839506167,
+   0.07975308641975302
+  ],
+  "win": 0.0,
+  "draw": 0.0,
+  "death": 81.82098765432097,
+  "len_median": 500.0,
+  "timeouts": 40,
+  "n": 40
+ }
+]
