@@ -320,6 +320,9 @@ class HeuristicPolicy(Policy):
                    centre. With no enemy in sight the wings advance diagonally outwards (until a wall
                    is 3 rows away) and the centre straight ahead; with an enemy in sight a wing aims
                    at a point `flank` cells beside it on the wing's own side, the centre at it.
+      blitz      : high-speed 2-cell pincer-rush opponent (models Subtask B blitz-flankers, strictly
+                   local observations + exact focus fire). Prefers full 2-cell dashes when closing
+                   distance and splits outer wings to wrap behind the enemy line on contact.
       commander, crescent, lanchester, hedgehog, zoneeco : the five strong modes, see _strong().
                    They use only the agent's own observation and target 'highest' by default.
     'Forward' is +x for both teams because the environment mirrors the blue observations.
@@ -331,7 +334,7 @@ class HeuristicPolicy(Policy):
     """
 
     STRONG_MODES = ("commander", "crescent", "lanchester", "hedgehog", "zoneeco")   # see _strong()
-    MODES = ("aggressive", "hold", "zone", "greenhold", "pincer") + STRONG_MODES
+    MODES = ("aggressive", "hold", "zone", "greenhold", "pincer", "blitz") + STRONG_MODES
     LEAGUE_MODES = ("aggressive", "hold", "zone")     # default training league (unchanged)
     STRONG_TRAIN = ("commander", "crescent", "lanchester")    # may be used as training opponents
     STRONG_HELDOUT = ("hedgehog", "zoneeco")                  # keep for evaluation only (generalisation)
@@ -352,10 +355,10 @@ class HeuristicPolicy(Policy):
         self.superiority, self.line_slack = float(superiority), float(line_slack)
         self.last_stand_hp, self.heal_hp = float(last_stand_hp), float(heal_hp)
         self.support_weight, self.veto, self.zone_hold = float(support_weight), float(veto), bool(zone_hold)
-        # focus=None: exact focus fire (_focus_attack) in every strong mode (tuning: it is what makes them strong)
-        self.focus = mode in self.STRONG_MODES if focus is None else bool(focus)
+        # focus=None: exact focus fire (_focus_attack) in every strong mode + blitz
+        self.focus = mode in (self.STRONG_MODES + ("blitz",)) if focus is None else bool(focus)
         if target is None:
-            target = "highest" if mode in self.STRONG_MODES else "lowest"
+            target = "highest" if mode in (self.STRONG_MODES + ("blitz",)) else "lowest"
         if target not in self.TARGETS:
             raise ValueError(f"target must be one of {self.TARGETS}")
         self.target = target
@@ -401,6 +404,8 @@ class HeuristicPolicy(Policy):
             return self._greenhold(obs, legal, jitter, actions, free)
         if self.mode == "pincer":
             return self._pincer(obs, legal, jitter, actions, free)
+        if self.mode == "blitz":
+            return self._blitz(obs, legal, jitter, actions, attacking)
         seen, ty, tx = _nearest_cell(obs[..., ENEMY] > 0, self.rng)
         ty = np.where(seen, ty, 0.0)
         tx = np.where(seen, tx, 2.0 * CENTER)                    # nobody in sight: march right
@@ -462,6 +467,28 @@ class HeuristicPolicy(Policy):
         ty = np.where(seen, ey + wing * self.flank, lat * 2.0 * CENTER)   # flank point / drift outwards
         tx = np.where(seen, ex + np.abs(wing), 2.0 * CENTER)
         extra = self.red_zone_cost * 0.5 * (obs[:, MOVE_ROWS, MOVE_COLS, RED_ZONE] > 0)
+        return self._move_to(obs, legal, jitter, actions, free, ty, tx, extra)
+
+    def _blitz(self, obs, legal, jitter, actions, attacking):
+        """High-speed 2-cell pincer-rush + rear wrap-around with exact focus fire (strictly local obs)."""
+        if self.focus:
+            attacking = self._focus_attack(obs, legal, jitter, actions)
+        free = ~attacking
+        enemy_g = obs[..., ENEMY] > 0
+        seen, ey, ex = _nearest_cell(enemy_g, self.rng)
+        mates = obs[..., MY_TEAM] > 0
+        mates[:, CENTER, CENTER] = False
+        above = (mates & (_GY[None] < 0)).sum((1, 2))
+        below = (mates & (_GY[None] > 0)).sum((1, 2))
+        my_hp = obs[:, CENTER, CENTER, MY_HP]
+        red_d = (obs[:, MOVE_ROWS, MOVE_COLS, RED_ZONE] > 0).astype(np.float64)
+
+        wing = np.where(above > below + 2, 1.0, np.where(below > above + 2, -1.0, 0.0))
+        wrap = seen & (my_hp >= 0.4) & (wing != 0.0) & ((ey ** 2 + ex ** 2) <= 25.0)
+        ty = np.where(wrap, ey + wing * 2.5, np.where(seen, ey, wing * 2.0))
+        tx = np.where(wrap, ex + 3.0, np.where(seen, ex + 1.0, 2.0 * CENTER))
+        step_len = np.abs(_MDX) + np.abs(_MDY)
+        extra = np.where(step_len[None, :] < 2.0, 1.5, 0.0) + 1.5 * red_d
         return self._move_to(obs, legal, jitter, actions, free, ty, tx, extra)
 
     # -- the five strong modes (local observations only, so they also run inside the kit) --------
