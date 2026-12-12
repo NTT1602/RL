@@ -1,0 +1,405 @@
+% Báo cáo phát triển Subtask A (Policy-Based MARL) theo form hội nghị KSE (IEEE conference template).
+% Hỗ trợ cả pdfLaTeX (mặc định trên Overleaf) lẫn XeLaTeX / LuaLaTeX.
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[utf8]{inputenc}
+  \usepackage[T5]{fontenc}
+\else
+  \usepackage{fontspec}
+  \IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\fi
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{cite}
+\usepackage{url}
+\graphicspath{{figs/}}
+\renewcommand{\algorithmicrequire}{\textbf{Vào:}}
+\renewcommand{\algorithmicensure}{\textbf{Ra:}}
+\floatname{algorithm}{Thuật toán}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\IEEEkeywordsname}{Từ khoá}
+\renewcommand{\abstractname}{Tóm tắt}
+\renewcommand{\refname}{Tài liệu tham khảo}
+
+\begin{document}
+
+\title{Phát triển và ổn định hóa MAPPO phân tán theo CTDE cho MAgent Battle-Zones 81~đấu~81 trong ngân sách huấn luyện 60~phút}
+
+\author{\IEEEauthorblockN{Nhóm thực hiện}
+\IEEEauthorblockA{\textit{Học phần Học tăng cường --- Subtask A (Policy-Based MARL)} \\
+\textit{(điền tên trường / khoa)}\\
+(điền email)}}
+
+\maketitle
+
+\begin{abstract}
+Chúng tôi trình bày toàn bộ quá trình nghiên cứu, thiết kế và cải tiến lặp thuật toán học tăng cường đa tác tử theo hướng chính sách (policy-based MARL) dựa trên MAPPO cho môi trường MAgent Battle-Zones (81~đấu~81 quân, quan sát cục bộ $13\times 13\times 7$, ngân sách huấn luyện tối đa 60~phút trên Kaggle GPU cho cả hai bản đồ Easy và Hard). Tuân thủ nghiêm ngặt quy định môn học, chính sách cơ sở (\emph{Staff Base Policy}) chỉ được dùng cho đánh giá cuối cùng và mọi mô hình đều khởi tạo từ đầu theo từng bản đồ. Qua 6~giai đoạn phát triển với hơn 20~lượt huấn luyện đầy đủ trên Kaggle T4 và GPU cục bộ, tỉ lệ thắng chính thức (\texttt{EVAL\_SEED = 20261216}, 240~ván) tăng từ 5\%/12\%/0\% trước Base ở v1 lên đỉnh 100\%/100\%/88\% ở MAPPO~v18~Run~1. Tuy nhiên, tái chạy chính xác mã huấn luyện v18 (Run~2) lại làm Easy$\rightarrow$Easy sụt xuống 55\% (độ dài ván tăng từ 332 lên 500~bước). Phân tích log trực tiếp chỉ ra bốn nguyên nhân gốc: tiến độ phụ thuộc thời gian thực (\texttt{time.monotonic()}) kết hợp \texttt{cudnn.benchmark=True}; sụp đổ chính sách sau mốc 0.40 do bước nhảy PPO lớn và suy giảm sàn reward shaping; quá khớp vào một đối thủ lao lên duy nhất (\emph{Commander}); và hiệu chỉnh nhiệt độ quá tham lam ($T=0.15$). Chúng tôi đề xuất bản ổn định hóa \textbf{MAPPO~v19} (khóa tiến độ theo 250k/500k bước, cuDNN tất định, vùng tin cậy PPO chặt hơn, đối thủ phòng thủ phản công \emph{CautiousCommander}, panel hai đối thủ có thưởng tốc độ kết thúc và chọn nhiệt độ mượt nhất). Trên Kaggle T4 (52,5~phút), v19 loại bỏ hoàn toàn sụp đổ Easy, đưa Hard vượt đỉnh tại mốc 0.70, chọn $T=1.0$ tự nhiên, rút ngắn một nửa độ dài ván và đạt \textbf{90\% / 100\% / 76\%} thắng Base với kỷ lục \textbf{Hard$\rightarrow$Hard K/D = 2.87} (mất chỉ 34.9\% quân, độ dài 146~bước, $S_B = 0.965$) cùng 100\% thắng Random. Mở rộng đánh giá không huấn luyện lại trên 16~heuristic khác nhau (680~ván trên hạt giống độc lập), v19 thắng 95--100\% trước 13/16 đối thủ (kể cả 11~đối thủ hoàn toàn mới), đạt điểm $S_B$ trung bình 0.873 (Easy) và 0.815 (Hard), đồng thời chỉ rõ 2~đối thủ phản công chặt (\emph{lanchester}, \emph{hedgehog}) cho vòng cải tiến kế tiếp.
+\end{abstract}
+
+\begin{IEEEkeywords}
+học tăng cường đa tác tử, MAPPO, CTDE, PFSP, action masking, PopArt, MAgent Battle-Zones
+\end{IEEEkeywords}
+
+% =====================================================================
+\section{Giới thiệu}
+MAgent Battle-Zones~\cite{zheng2018magent} là bài toán đối kháng đa tác tử quy mô lớn (81~đấu~81 quân) đòi hỏi đồng thời điều khiển vi mô ở cấp từng quân (dồn hỏa lực, tránh kẹt địa hình, tận dụng vùng hồi máu) và phối hợp vĩ mô cấp đội hình trong điều kiện quan sát cục bộ $13\times 13\times 7$. Bài toán Subtask~A đặt ra ba ràng buộc kỹ thuật then chốt:
+\begin{enumerate}
+\item \textbf{Ngân sách tính toán chặt:} tổng thời gian huấn luyện và xuất mô hình cho cả hai bản đồ Easy và Hard không vượt quá \textbf{60~phút} trên GPU Kaggle (không tính thời gian đánh giá).
+\item \textbf{Cách ly đối thủ đánh giá:} \emph{Staff Base Policy} (\texttt{base\_policy\_hard.pt}) tuyệt đối không được dùng làm đối thủ huấn luyện, mô hình khởi tạo hay dữ liệu chọn checkpoint; mỗi bản đồ phải huấn luyện từ đầu (\emph{from scratch}).
+\item \textbf{Giao diện thực thi phân tán:} chính sách xuất ra phải ở định dạng TorchScript ánh xạ $(N,13,13,7)\rightarrow(N,21)$ chỉ dùng quan sát cục bộ của từng tác tử.
+\end{enumerate}
+
+Báo cáo này tổng hợp toàn bộ lịch sử phát triển notebook \texttt{A\_policy\_based.ipynb} trong kho mã nguồn qua 6~pha từ bản nền MAPPO chỉ đấu Random đến MAPPO~v18 và bản ổn định hóa v19, với ba đóng góp chính:
+\begin{itemize}
+\item \textbf{Hồ sơ thực nghiệm đầy đủ có kiểm chứng:} tổng hợp số liệu chính thức 240~ván của các phiên bản chủ chốt (kể cả những thử nghiệm thất bại như thêm \emph{hold}, \emph{survivor reward} hay thuần heuristic) để rút ra quy luật thiết kế thực tế trong ngân sách 60~phút.
+\item \textbf{Chẩn đoán định lượng hiện tượng sụp đổ và phương sai giữa các lượt chạy:} sử dụng hai lượt chạy Kaggle với 100\% mã nguồn huấn luyện trùng khớp (v18~Run~1 vs Run~2) để chứng minh vai trò của tiến độ theo thời gian thực, quá khớp vào một heuristic lao lên và nhiệt độ suy luận quá thấp.
+\item \textbf{Thiết kế và kiểm chứng toàn diện MAPPO~v18$\rightarrow$v19:} mô tả chi tiết kiến trúc \texttt{CompactMAPPOActor} có action mask nội tại, \texttt{CentralCritic} đa tỉ lệ kèm 5~đặc trưng tóm tắt toàn đội và chuẩn hóa PopArt, cùng kết quả thực nghiệm đầy đủ của v19 trên cả 240~ván chính thức (đạt kỷ lục Hard K/D~$2.87$) lẫn bộ chuẩn hóa 16~heuristic (680~ván trên hạt giống độc lập).
+\end{itemize}
+
+% =====================================================================
+\section{Môi trường và giao thức đánh giá}
+\subsection{Bài toán MAgent Battle-Zones}
+Môi trường có bản đồ lưới $45\times 45$ với 81~quân đội đỏ (Red) và 81~quân đội xanh (Blue). Tại mỗi bước, mỗi quân còn sống nhận quan sát cục bộ $o_i\in\mathbb{R}^{13\times 13\times 7}$ gồm 7~kênh: vật cản, đồng đội, HP đồng đội, địch, HP địch, vùng đỏ (gây sát thương) và vùng xanh (hồi HP). Không gian hành động rời rạc gồm 21~hành động: 13~bước di chuyển trong đĩa bán kính~2 (gồm hành động đứng yên \texttt{STAY=6}) và 8~hành động tấn công các ô kề. Một ván kết thúc khi một đội bị tiêu diệt hoàn toàn hoặc chạm giới hạn 500~bước. Bản đồ \textbf{Easy} có bố cục thoáng, còn \textbf{Hard} bổ sung chướng ngại vật và vùng đỏ/xanh dày đặc hơn, đòi hỏi di chuyển đội hình và kiểm soát giao tranh chặt hơn.
+
+\subsection{Giao thức đánh giá chính thức và chỉ số}
+Mọi thử nghiệm được đánh giá bằng đúng hàm \texttt{run\_episode()} và \texttt{evaluate()} nguyên bản từ bộ khởi đầu với hạt giống cố định \texttt{EVAL\_SEED = 20261216}, tổng cộng \textbf{240~ván} cho mỗi phiên bản:
+\begin{itemize}
+\item \textbf{Easy$\rightarrow$Easy:} 20~ván gặp Random (\texttt{seed=928}) và 20~ván gặp Staff Base Policy;
+\item \textbf{Hard$\rightarrow$Hard:} 50~ván gặp Random và 50~ván gặp Staff Base Policy;
+\item \textbf{Easy$\rightarrow$Hard (chuyển giao):} dùng chính mô hình Easy chưa huấn luyện lại để đấu 50~ván gặp Random và 50~ván gặp Staff Base Policy trên bản đồ Hard.
+\end{itemize}
+Các chỉ số báo cáo gồm tỉ lệ thắng ($W$), hoà ($D$), thua ($L$), tỉ lệ tiêu diệt địch ($k$, \%), tỉ lệ mất quân ($d$, \%), tỉ số K/D và độ dài ván trung bình (\texttt{len}). Trong quá trình chọn checkpoint và hiệu chỉnh nhiệt độ, mô hình chỉ được chấm trên các hạt giống tách biệt hoàn toàn với \texttt{EVAL\_SEED} theo công thức điểm gần với Subtask~B:
+\begin{equation}
+S_B = 0.80\,(W + 0.5D) + 0.20\,\frac{\bar{n}_{\text{red}} - \bar{n}_{\text{blue}} + 81}{162},
+\label{eq:sb}
+\end{equation}
+trong đó $\bar{n}_{\text{red}}, \bar{n}_{\text{blue}}$ là số quân sống trung bình cuối ván. Ngoài bộ 240~ván chính thức, chúng tôi sử dụng các bộ chẩn đoán ngoài \texttt{EVAL\_SEED} (đấu với các heuristic \emph{aggressive}, \emph{zone}, \emph{formation}, \emph{green\_kiting}, \emph{commander}) để đo hành vi mở trận, tỉ lệ tấn công khi kề địch và mức độ quá khớp.
+
+% =====================================================================
+\section{Lịch sử phát triển và các phương pháp đã thử}
+\label{sec:history}
+Quá trình phát triển \texttt{A\_policy\_based.ipynb} diễn ra liên tục qua 6~pha (26/11--11/12/2026). Bảng~\ref{tab:phases} tóm tắt thiết kế và kết quả chính của từng pha, còn Hình~\ref{fig:progression} trực quan hóa quỹ đạo tỉ lệ thắng trước Staff Base Policy qua 14~mốc phiên bản tiêu biểu từ v1 đến v19.
+
+\begin{table*}[t]
+\centering
+\caption{Tổng hợp 6~pha phát triển \texttt{A\_policy\_based.ipynb} theo trình tự thời gian (tất cả đều thắng 100\% trước Random).}
+\label{tab:phases}
+\small
+\begin{tabular}{@{}p{2.3cm}p{5.5cm}p{8.2cm}@{}}
+\toprule
+Pha / Phiên bản & Thiết kế chính & Kết quả đo được (gặp Base) và bài học \\
+\midrule
+\textbf{Pha 1:} Random \& Self-Play cơ bản (v1, v3, v4, Opt-v8) &
+MAPPO 1-env (v1 đấu Random); thêm 30\% self-play 3~snapshot sau 10.240 bước cho Hard (v3-H) rồi cả Easy (v3-E+H); thử \texttt{TEAM\_SURVIVAL\_COEF=0.05} + tối ưu critic (v4); tăng self-play Easy lên 50\% (Opt-v8). &
+v1 chỉ đạt E$\rightarrow$E 5\%, H$\rightarrow$H 12\%, E$\rightarrow$H 0\%. Bật self-play cho cả 2~map đưa H$\rightarrow$H lên \textbf{100\%} (K/D $1.56\rightarrow 2.17$, death giảm $64.3\%\rightarrow 46.0\%$). Tuy nhiên Easy vẫn yếu (20--45\%) và reward quân sống v4 làm tăng ván kéo dài 500~bước (từ 2/24 lên 14/24). \\
+\midrule
+\textbf{Pha 2:} Nhánh Heuristic cố định (Heur v1--v6) &
+Nhúng heuristic nhóm (\emph{aggressive}, \emph{zone}, \emph{hold}, \emph{flank}) với nhiễu 15\%. Thử trộn 40/30/30 (v1), thuần heuristic 100\% (v2), warmup Random (v3), ghép Easy v1 + Hard v2 (v4), thêm \emph{hold} (v5) và thay bằng \emph{flank} (v6). &
+Heur~v4 đẩy Easy lên \textbf{E$\rightarrow$E 95\% (K/D 2.27)} và \textbf{E$\rightarrow$H 62\%}. Nhưng Hard thuần heuristic bị \textbf{thụ động cực đoan}: 50/50 ván chạm 500~bước (kill 0.5--3.0\%, 48--64\% hoà). Ở v5, Easy tụt từ 95\% xuống 0\% dù không sửa code Easy (lệch từ bước 1.280). \\
+\midrule
+\textbf{Pha 3:} 4-Worker + Mask + PFSP (PFSP v8--v11) &
+4~worker Linux \texttt{fork} dùng bộ nhớ chia sẻ, action mask trong TorchScript actor, critic pooling $15\times 15$ + PopArt + Huber clip, AMP FP16, curriculum PFSP~\cite{vinyals2019alphastar}, chọn checkpoint theo $S_B$ và hiệu chỉnh nhiệt độ. v11 thử \texttt{CompactMAPPOActor} cho Hard. &
+Tốc độ tăng hơn $2\times$ ($145\rightarrow 300+$~steps/s, 566k--585k bước Hard). PFSP~v8 đạt E$\rightarrow$E \textbf{100\%}, H$\rightarrow$H 92\% (K/D 1.81); v10 đẩy chuyển giao E$\rightarrow$H lên \textbf{90\%} (K/D 1.44); v11 với \texttt{CompactMAPPOActor} tăng suy luận $4.3\times$ và đưa H$\rightarrow$H lên 92\% (K/D 1.93, thắng 10/10 mọi heuristic chẩn đoán). \\
+\midrule
+\textbf{Pha 4:} Đối thủ \emph{Commander} (v12, v13 local) &
+So sánh 7~heuristic trên Hard: \emph{commander} (dồn hỏa lực không overkill) mạnh nhất (panel 0.3576 vs 0.1437). Thay 50\% heuristic league Hard bằng \emph{commander} trên GPU cục bộ GTX~1650. &
+Chỉ với 234.856 bước trên GTX~1650, v12 đạt \textbf{H$\rightarrow$H 100\% (50/50 thắng, Kill 100\%, Death 39.9\%, K/D 2.50, len 132)}. Easy còn chậm (58.8k bước) nên E$\rightarrow$E đạt 60\%, E$\rightarrow$H 44\%. \\
+\midrule
+\textbf{Pha 5:} MAPPO v18 trên Kaggle (Run 1 \& Run 2) &
+8~env (4~worker $\times$ 2, $T{=}32$), dùng \texttt{CompactMAPPOActor} cho cả Easy/Hard, \texttt{CentralCritic} thêm 5~biến toàn đội, chỉ dùng \emph{commander}, \emph{active rollback} (xóa pool, \texttt{lr\_scale*=0.7}), ngân sách 20m/38m. &
+\textbf{Run~1} đạt đỉnh toàn dự án: \textbf{E$\rightarrow$E 100\%, H$\rightarrow$H 100\%, E$\rightarrow$H 88\%} (K/D $1.97/2.08/1.50$). Nhưng \textbf{Run~2} (cùng 100\% mã nguồn train, VM nhanh hơn 15\%) tụt xuống \textbf{55\%/92\%/76\%} do sụp sau mốc 0.40, quá khớp \emph{commander} và chọn $T=0.15$. \\
+\midrule
+\textbf{Pha 6:} Ổn định hóa (MAPPO v19 Final) &
+Khóa tiến độ theo step (250k/500k), \texttt{cudnn.deterministic=True}, siết PPO (\texttt{target\_kl=0.012}, LR thấp hơn, sàn entropy 0.004), thêm \emph{CautiousCommander} (25\% train, 50\% panel), thưởng tốc độ 5\%, chọn \texttt{max(t)} cho nhiệt độ. &
+Chạy đầy đủ trên Kaggle T4 trong \textbf{52,5~phút} (3149.5\,s): loại bỏ sụp đổ Easy, Hard vượt đỉnh tại mốc 0.70, chọn $T=1.0$. Đạt \textbf{E$\rightarrow$E 90\%, H$\rightarrow$H 100\% (kỷ lục K/D 2.87, mất 34.9\%, len 146), E$\rightarrow$H 76\%}; thắng 95--100\% trên 13/16 heuristic mở rộng ($S_B$ trung bình 0.873 Easy / 0.815 Hard). \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_progression.pdf}
+\caption{Tiến hóa tỉ lệ thắng chính thức trước Staff Base Policy (\texttt{EVAL\_SEED = 20261216}) qua 14~mốc phiên bản thuộc 6~pha phát triển (từ v1 đến v19~Final). Tất cả các phiên bản đều đạt 100\% thắng trước Random trên cả ba tổ hợp.}
+\label{fig:progression}
+\end{figure*}
+
+% =====================================================================
+\section{Kết quả thực nghiệm}
+\label{sec:results}
+\subsection{Hiệu năng chính thức qua các mốc phiên bản}
+Bảng~\ref{tab:official} tổng hợp đầy đủ các chỉ số chính thức trước Staff Base Policy (trích xuất trực tiếp từ các tệp \texttt{results\_A.json} và log chạy Kaggle). Toàn bộ các phiên bản từ v1 đến v19 đều thắng 100\% (120/120 ván) trước Random, vì vậy hiệu năng thực chất được phân định bởi ba bài kiểm tra gặp Staff Base Policy (đặc biệt là khả năng tổng quát Easy$\rightarrow$Hard, độ quyết đoán kết thúc ván và tỉ số K/D).
+
+\begin{table*}[t]
+\centering
+\caption{Kết quả đánh giá chính thức gặp Staff Base Policy (\texttt{EVAL\_SEED = 20261216}) của các mốc phiên bản tiêu biểu. Thời gian tính theo tổng giây huấn luyện và xuất cả Easy + Hard (giới hạn 3600\,s).}
+\label{tab:official}
+\small
+\begin{tabular}{@{}lcccccccccc@{}}
+\toprule
+\multirow{2}{*}{Phiên bản} & \multirow{2}{*}{Thời gian (s)} & \multicolumn{3}{c}{Easy$\rightarrow$Easy (20 ván)} & \multicolumn{3}{c}{Hard$\rightarrow$Hard (50 ván)} & \multicolumn{3}{c}{Easy$\rightarrow$Hard (50 ván)} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(lr){9-11}
+ & & Thắng & K/D & Len & Thắng & K/D & Len & Thắng & K/D & Len \\
+\midrule
+v1 Random-only & 3302.7 & 5\% & 0.71 & 85 & 12\% & 0.76 & 115 & 0\% & 0.63 & 99 \\
+v3 Hard Self-Play & 3298.4 & 0\% & 0.36 & 31 & 50\% & 1.02 & 446 & 0\% & 0.34 & 68 \\
+v3 Easy+Hard SP & 3296.9 & 45\% & 1.00 & 124 & \textbf{100\%} & 1.56 & 64 & 32\% & 0.96 & 261 \\
+Opt-v8 (SP 50\% Easy) & 3477.4 & 20\% & 0.77 & 349 & \textbf{100\%} & 2.17 & 51 & 10\% & 0.80 & 443 \\
+Heur v1 (40/30/30) & 3296.8 & 70\% & 1.04 & 283 & 0\% & 0.44 & 448 & 50\% & 0.98 & 319 \\
+Heur v2 (100\% Heur) & 3296.9 & 0\% & 0.66 & 469 & 32\% & 1.70 & 500 & 6\% & 0.60 & 411 \\
+Heur v4 (ghép E-v1/H-v2) & 3297.7 & 95\% & \textbf{2.27} & 206 & 6\% & 0.79 & 472 & 62\% & 1.51 & 352 \\
+PFSP v8 (4-worker) & 3300.4 & \textbf{100\%} & 1.30 & 499 & 92\% & 1.81 & 456 & 60\% & 1.08 & 471 \\
+PFSP v10 (4-heur panel) & 3185.8 & \textbf{100\%} & 1.33 & 278 & 74\% & 1.08 & 415 & \textbf{90\%} & 1.44 & 332 \\
+PFSP v11 (\texttt{Compact} H) & 3174.9 & 55\% & 1.04 & 383 & 92\% & 1.93 & 367 & 50\% & 0.98 & 372 \\
+v12 Commander (local) & 3202.4 & 60\% & 1.06 & 479 & \textbf{100\%} & 2.50 & 132 & 44\% & 0.99 & 430 \\
+\textbf{v18 Run~1 (Kaggle)} & 3168.7 & \textbf{100\%} & 1.97 & 332 & \textbf{100\%} & 2.08 & 453 & 88\% & 1.50 & 433 \\
+v18 Run~2 (tái chạy) & 3152.7 & 55\% & 1.07 & 500 & 92\% & 2.01 & 375 & 76\% & 1.33 & 444 \\
+\textbf{v19 Final (Kaggle)} & \textbf{3149.5} & 90\% & 1.87 & \textbf{243} & \textbf{100\%} & \textbf{2.87} & \textbf{146} & 76\% & \textbf{1.51} & \textbf{373} \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+Bốn kết luận thực nghiệm nổi bật rút ra từ Bảng~\ref{tab:official}:
+\begin{enumerate}
+\item \textbf{Đa dạng hóa đối thủ tạo bước nhảy lớn nhất:} Chỉ đấu Random (v1) hoàn toàn bất lực trước Base (5\%/12\%/0\%). Bổ sung self-play đưa Hard lên 100\% (v3), còn kết hợp curriculum heuristic + PFSP đưa Easy lên 100\% và chuyển giao Easy$\rightarrow$Hard lên 88--90\% (v10, v18~Run~1).
+\item \textbf{Hiệu quả của \texttt{CompactMAPPOActor} và đa tiến trình:} Hình~\ref{fig:throughput} cho thấy việc chuyển từ 1~môi trường (130--155~steps/s) sang 4~worker song song + AMP FP16 (295--305~steps/s ở v9--v11) và 8~môi trường với \texttt{CompactMAPPOActor} (368--420~steps/s ở v18; 336~steps/s ở v19 do bật \texttt{cudnn.deterministic=True} và chạy \emph{CautiousCommander}) giúp tăng thông lượng gấp $2.5$--$3\times$ trong cùng giới hạn 60~phút. Dù bước thu thập ít hơn v18~Run~2 (500k vs 614k), chất lượng tối ưu ở v19 đẩy K/D Hard$\rightarrow$Hard lên kỷ lục \textbf{2.87}. Trong phép thử đối chiếu trực tiếp trên Hard (144~ván chẩn đoán), \texttt{CompactMAPPOActor} thắng 24/24 trước 4~heuristic so với 15/24 của actor giãn và giảm trung vị thời gian suy luận trên CPU từ $9.56$\,ms xuống $2.24$\,ms.
+\item \textbf{Đòn bẩy chiến thuật từ \emph{Commander} và bước nhảy ổn định ở v19:} \emph{Commander} giúp v12 đạt K/D $2.50$ trên Hard và v18~Run~1 đạt bộ tỉ lệ thắng đỉnh (100\%/100\%/88\%). Tuy nhiên, v18~Run~2 bộc lộ phương sai nặng (Easy tụt về 55\%, kéo dài 500~bước). Khi bổ sung \emph{CautiousCommander} và khóa tiến độ theo số bước ở \textbf{v19~Final}, mô hình đạt \textbf{50--0--0 (100\%) trên Hard$\rightarrow$Hard} với Kill 99.9\%, Death chỉ \textbf{34.9\%} (thấp nhất lịch sử, $S_B = 0.965$), K/D kỷ lục \textbf{2.87}, đồng thời khôi phục Easy$\rightarrow$Easy lên \textbf{90\%} (18--1--1, K/D 1.87) và giảm mạnh độ dài ván ở mọi tổ hợp (243 / 146 / 373~bước).
+\item \textbf{Đánh đổi nhỏ giữa độ quyết đoán và chuyển giao Easy$\rightarrow$Hard:} Dù v19 vượt trội trên Hard và giảm 60--230~bước mỗi ván so với v18, Easy$\rightarrow$Hard của v19 đạt 76\% (K/D 1.51, len 373) so với 88\% (K/D 1.50, len 433) của v18~Run~1 --- phản ánh việc Easy~v19 dừng ở 250k bước và giao tranh trực diện sớm hơn trên địa hình chướng ngại dày đặc chưa từng thấy của Hard.
+\end{enumerate}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_throughput.pdf}
+\caption{Tốc độ thu thập trên Hard (steps/s) và tỉ số K/D Hard$\rightarrow$Hard gặp Base qua các thế hệ từ 1-env (v1--Opt-v8) đến 4-worker (v9--v11), 8-env (v18) và bản ổn định hóa v19~Final (đạt kỷ lục K/D $2.87$).}
+\label{fig:throughput}
+\end{figure}
+
+\subsection{Phân tích phân kỳ v18 và hiệu quả ổn định hóa của v19}
+\label{sec:v18comp}
+Để làm rõ vì sao v18~Run~2 sụt điểm nghiêm trọng khi chỉ chuẩn hóa lại format các cell đánh giá, chúng tôi đối chiếu mã băm SHA-256 của từng cell và toàn bộ log của ba lượt chạy Kaggle Tesla~T4 (v18~Run~1, v18~Run~2 và v19~Final, cùng PyTorch 2.11.0+cu130). Toàn bộ cell huấn luyện của v18~Run~1 và Run~2 trùng khớp từng byte. Hình~\ref{fig:divergence} đối chiếu trực tiếp hai lượt v18 với v19~Final và chỉ ra ba kết quả định lượng then chốt:
+\begin{itemize}
+\item \textbf{Tốc độ máy lệch $\sim 15\%$ làm lịch học v18 tách nhánh ngay từ vòng~1:} v18~Run~2 chạy trên VM Kaggle nhanh hơn (306.488 bước Easy ở 460.1/s; 614.424 bước Hard ở 420.4/s so với 262.760 và 532.496 bước của Run~1). Ngay tại \texttt{it=1}, \texttt{vloss} đã lệch nhẹ ($0.9251$ vs $0.9252$ ở Easy; $0.3559$ vs $0.3560$ ở Hard), rồi khuếch đại qua \texttt{Categorical.sample()} thành hai quỹ đạo khác hẳn từ \texttt{it=15}.
+\item \textbf{Sụp đổ đồng loạt sau mốc 0.40 ở v18 được khắc phục ở v19:} Hình~\ref{fig:divergence}a cho thấy Easy ở \emph{cả hai lượt v18} đều sụp về 0\% thắng từ mốc 0.55 đến 1.00 và phải quay về mốc 0.40 duy nhất. Trái lại, \textbf{Easy~v19} duy trì điểm panel rất cao liên tục qua các mốc $0.40\rightarrow 0.55\rightarrow 0.70$ ($0.9325 \rightarrow 0.9340 \rightarrow 0.9255$, thắng 100\%), và ngay cả khi tụt nhẹ ở 0.85 ($0.5337$) cũng \emph{phục hồi thành công} về $0.8935$ (93.8\% thắng) ở 1.00 nhờ rollback kèm giảm LR. Tương tự trên \textbf{Hard~v19}, thay vì rơi dần về $0.185$ như v18~Run~2, sau một nhịp rollback ở 0.55 ($0.5741$), mô hình bứt phá vượt đỉnh cũ lên \textbf{$0.9024$ tại mốc 0.70} (93.8\% thắng, 6.2\% hoà, độ dài chỉ 75.4~bước) --- minh chứng thực nghiệm rằng cơ chế ổn định hóa cho phép chính sách thực sự tiếp tục tiến bộ sau mốc 0.40.
+\item \textbf{Hết thiên lệch thụ động và chọn nhiệt độ tự nhiên $T=1.0$:} Mốc 0.40 của v18~Run~2 tuy đạt $0.920$ trước \emph{Commander} nhưng mang lối đánh chờ phản công, khiến độ dài ván tăng vọt lên 423/349~bước trước Random và 500~bước trước Easy~Base. Hình~\ref{fig:divergence}b cho thấy \textbf{v19~Final} cắt giảm độ dài ván sâu nhất ở mọi phép thử: \textbf{169} và \textbf{149~bước} trước Random, \textbf{243~bước} trước Easy~Base ($-51\%$ so với v18~Run~2), và đặc biệt chỉ \textbf{146~bước} trước Hard~Base ($-68\%$ so với v18~Run~1). Đồng thời, khi hiệu chỉnh trên 24~ván held-out, cả Easy~v19 ($T{=}1.0$: $0.9342$ vs đỉnh $T{=}0.35$: $0.9379$) và Hard~v19 ($T{=}1.0$: $0.9278$ vs đỉnh $T{=}0.35$: $0.9342$) đều nằm trong biên $0.01$ nên tự động chọn \textbf{$T=1.0$} thay vì $T=0.15$ quá tham lam.
+\end{itemize}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.95\textwidth]{fig_v18_divergence.pdf}
+\caption{Đối chiếu quỹ đạo chọn checkpoint và độ dài ván giữa v18~Run~1, v18~Run~2 và v19~Final trên Kaggle T4. (a)~Trong khi v18 sụp hoàn toàn sau mốc 0.40, v19 giữ ổn định Easy tới mốc 0.70 (và phục hồi tại 1.00) đồng thời đẩy Hard vượt đỉnh tại mốc 0.70 ($0.9024$). (b)~Độ dài ván trung bình của v19 giảm mạnh nhất ở cả 5~tổ hợp Base và Random, triệt tiêu hoàn toàn trạng thái thụ động chạm trần 500~bước.}
+\label{fig:divergence}
+\end{figure*}
+
+\subsection{Đánh giá tổng quát hóa của v19 trên 16~heuristic (không huấn luyện lại)}
+\label{sec:heur_bench}
+Để kiểm tra xem MAPPO~v19 có bị quá khớp vào hai heuristic huấn luyện (\emph{commander} và \emph{cautious}) hay thực sự tổng quát trước các chiến thuật đa dạng cho Subtask~B, chúng tôi tổ chức bộ thử nghiệm độc lập trên CPU gồm toàn bộ \textbf{16~heuristic đã phát triển trong dự án} cùng \emph{Staff Base Policy} trên 20~hạt giống validation hoàn toàn tách biệt với \texttt{EVAL\_SEED} (\texttt{31415000..31415019}, tổng 34~cặp đấu = \textbf{680~ván}). Trong 16~heuristic, có \textbf{14~đối thủ hoàn toàn chưa từng xuất hiện khi huấn luyện v19}, chia thành bộ chuẩn 7~đối thủ chiến thuật \textbf{H7} (\texttt{aggr@0.1}, \texttt{teacher}, \texttt{commander}, \texttt{crescent}, \texttt{lanchester}, \texttt{hedgehog}, \texttt{zoneeco}) và 9~heuristic mở rộng (\texttt{aggressive}, \texttt{zone}, \texttt{formation}, \texttt{flank}, \texttt{green\_kiting}, \texttt{hold}, \texttt{greenhold}, \texttt{pincer}, \texttt{cautious}). Hình~\ref{fig:heuristics} và Bảng~\ref{tab:h7} trình bày kết quả chi tiết.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.97\textwidth]{fig_v19_heuristics.pdf}
+\caption{Bản đồ nhiệt điểm $S_B$ (\texttt{term}) của \textbf{MAPPO~v19 Easy} và \textbf{v19 Hard} khi đối đầu trực tiếp (không huấn luyện lại) với toàn bộ 16~heuristic đã phát triển trong dự án và Staff Base Policy trên 20~hạt giống độc lập (\texttt{31415000..31415019}, 680~ván). Chỉ \texttt{commander} và \texttt{cautious} có mặt trong league huấn luyện; 14~heuristic còn lại đều hoàn toàn mới.}
+\label{fig:heuristics}
+\end{figure*}
+
+\begin{table}[t]
+\centering
+\caption{Kết quả v19 trên bộ 7~đối thủ H7, nhóm 9~heuristic mở rộng và Base (20~seed validation, điểm $S_B$ theo (\ref{eq:sb})).}
+\label{tab:h7}
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\resizebox{\columnwidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+\multirow{2}{*}{Đối thủ} & \multicolumn{3}{c}{v19 Easy} & \multicolumn{3}{c}{v19 Hard} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+ & Thắng & K/D & $S_B$ & Thắng & K/D & $S_B$ \\
+\midrule
+\texttt{aggr@0.1} & 100\% & 1.67 & 0.940 & 100\% & 1.59 & 0.937 \\
+\texttt{teacher} & 100\% & 1.83 & 0.945 & 100\% & 1.45 & 0.931 \\
+\texttt{commander}$^*$ & 100\% & 1.25 & 0.920 & 95\% & 1.17 & 0.875 \\
+\texttt{crescent} & 95\% & 1.11 & 0.869 & 65\% & 1.04 & 0.624 \\
+\texttt{lanchester} & 50\%$^\dagger$ & 1.02 & 0.522 & 10\% & 0.89 & 0.170 \\
+\texttt{hedgehog} & 35\% & 0.96 & 0.376 & 10\%$^\dagger$ & 0.86 & 0.186 \\
+\texttt{zoneeco} & 100\% & 1.17 & 0.914 & 95\% & 1.38 & 0.888 \\
+\midrule
+\textbf{TB H7 (7)} & \textbf{82.9\%} & --- & \textbf{0.784} & \textbf{67.9\%} & --- & \textbf{0.659} \\
+\textbf{9 heur. khác} & \textbf{100\%} & 1.29--9.94 & \textbf{0.943} & \textbf{99.4\%} & 1.30--6.38 & \textbf{0.937} \\
+\textbf{TB 16 heur.} & \textbf{92.5\%} & --- & \textbf{0.873} & \textbf{85.6\%} & --- & \textbf{0.815} \\
+\midrule
+\texttt{base\_policy} & 90\% & 1.92 & 0.867 & \textbf{100\%} & \textbf{2.89} & \textbf{0.965} \\
+\bottomrule
+\end{tabular}%
+}
+\vspace{2pt}
+\parbox{\columnwidth}{\scriptsize\raggedright $^*$Có mặt khi train (cùng \texttt{cautious} trong 9~heuristic khác); 14/16 heuristic còn lại hoàn toàn mới. $^\dagger$Có 5\% ván hoà. \texttt{base\_policy} đo trên 20~seed validation.}
+\end{table}
+
+Ba phát hiện quan trọng từ phép thử tổng quát hóa 680~ván:
+\begin{enumerate}
+\item \textbf{Tổng quát hóa zero-shot mạnh trên 13/16 heuristic:} Cả v19~Easy và v19~Hard đều đạt \textbf{95--100\% thắng} trước toàn bộ 9~heuristic mở rộng (bao gồm các chiến thuật hoàn toàn mới như gọng kìm \texttt{pincer}, vu hồi \texttt{flank}, giữ vùng xanh \texttt{greenhold}, đánh du kích hồi máu \texttt{green\_kiting} với K/D 6.38--9.94, dàn đội hình \texttt{formation} và thủ cố định \texttt{hold}) cùng 4/7 đối thủ H7 (\texttt{aggr@0.1}, \texttt{teacher}, \texttt{commander}, \texttt{zoneeco}). Đáng chú ý, điểm trung bình toàn bộ 16~heuristic đạt \textbf{$S_B = 0.873$} (Easy) và \textbf{$0.815$} (Hard), đồng thời \texttt{base\_policy} trên 20~seed validation (Easy 90\%, K/D 1.92; Hard 100\%, K/D 2.89, len 146) trùng khớp gần như tuyệt đối với 240~ván chính thức --- xác nhận không có hiện tượng ăn may theo seed.
+\item \textbf{Easy~v19 đa năng hơn Hard~v19 trước các đội hình chiến thuật mới:} Trên cùng bộ H7, Easy~v19 đạt $S_B = 0.784$ so với $0.659$ của Hard~v19 (đặc biệt vượt trội trước \texttt{crescent}: 95\% vs 65\%; \texttt{lanchester}: 50\% vs 10\%; \texttt{hedgehog}: 35\% vs 10\%). Nguyên nhân là địa hình thoáng của bản đồ Easy buộc chính sách học khả năng cơ động và bọc sườn rộng hơn, trong khi Hard~v19 tối ưu rất sâu cho giao tranh kẽ chướng ngại và dứt điểm nhanh Base.
+\item \textbf{Nhận diện rõ hai điểm mù chiến thuật còn lại:} Cả hai mô hình v19 chỉ gặp khó thực sự trước đúng hai đối thủ phản công kỷ luật chưa từng gặp là \texttt{lanchester} (tính ưu thế quân số cục bộ trước khi áp sát và rút quân yếu HP về tuyến sau) và \texttt{hedgehog} (co cụm dày giữ khoảng cách, ép địch tự lao vào hỏa lực tập trung). Dù vậy, ngay cả trong các trận thua hai đối thủ này, v19 vẫn tiêu diệt tới \textbf{83.8--96.3\%} quân địch (K/D $0.86$--$1.02$), tức chỉ thua sát nút ở giai đoạn cuối trận chứ không bị áp đảo.
+\end{enumerate}
+
+% =====================================================================
+\section{Phân tích điểm yếu và nguyên nhân gốc}
+\label{sec:weaknesses}
+Từ chuỗi thí nghiệm Pha~1--6 (bao gồm cả bộ chẩn đoán 16~heuristic trên v19), chúng tôi đúc kết 6~điểm yếu cốt lõi --- trong đó W1--W4 đã được giải quyết ở v19, còn W5--W6 định hướng cho vòng phát triển tiếp theo:
+
+\textbf{W1 -- Lịch huấn luyện phụ thuộc thời gian thực và tính không tất định của GPU.} Trong v18, tiến độ \texttt{progress()} được tính theo \texttt{time.monotonic()}, kéo theo mọi hệ số (learning rate, entropy, reward shaping, xác suất self-play, thời điểm chọn checkpoint) đều biến thiên theo tải CPU của máy chủ Kaggle. Kết hợp với \texttt{cudnn.benchmark=True}, hai lần chạy cùng seed không thể tái lập cùng một quỹ đạo học.
+
+\textbf{W2 -- Sụp đổ chính sách (policy collapse) và vòng lặp rollback sau mốc 0.40.} Log các lần sụp ở cả Easy và Hard đều có chung dấu hiệu: \texttt{approx\_kl} tăng vọt lên $0.012$--$0.020$ (vì \texttt{target\_kl=0.025} chỉ dừng ở ngưỡng $0.0375$), \texttt{clip\_fraction} vượt $10$--$13\%$, entropy bật ngược lên $1.6$--$2.0$ và \texttt{vloss} rơi về $0.0004$--$0.0017$ khi các trận chuyển sang bế tắc 500~bước. Cơ chế rollback của v18 chỉ khôi phục trọng số về 0.40 nhưng vẫn giữ \texttt{progress} tiến tiếp vào vùng nhiễu bằng~0 và shaping đã suy giảm sâu (\texttt{search\_penalty} còn 20\% ở Easy, \texttt{step\_reward=0} ở Hard), khiến mô hình lặp lại đúng chu kỳ sụp đổ ở các mốc 0.70, 0.85 và 1.00.
+
+\textbf{W3 -- Quá khớp vào một đối thủ lao lên duy nhất.} Cả nhánh Heuristic~v2 (gặp \emph{aggressive}+\emph{zone}) lẫn v18~Run~2 (chỉ gặp \emph{Commander} với nhiễu giảm về~0) đều chứng minh: nếu đối thủ huấn luyện và đối thủ chọn checkpoint luôn chủ động tiến lên (tỉ lệ tiến mở trận $\sim 89\%$), tác tử có thể đạt điểm rất cao bằng lối đánh chờ phản công. Khi gặp Staff Base Policy (chỉ tiến $\sim 37\%$ trong 20~bước đầu theo chẩn đoán mở trận của dự án), hai đội không tiếp xúc đủ sớm và ván đấu kéo dài tới 500~bước.
+
+\textbf{W4 -- Chọn nhiệt độ suy luận quá tham lam ($T=0.15$).} Trong v18, hàm \texttt{calibrate\_temperature} dùng \texttt{min(t ...)} trong biên $0.001$. Ở Hard~Run~2, dù $T=0.30$ đạt điểm cao nhất ($0.9242$) và $T=0.45$ đạt $0.9236$, thuật toán vẫn chọn $T=0.15$ ($0.9234$, khuếch đại logits $6.67\times$). Chính sách gần như tất định này dễ mắc kẹt vào vòng lặp di chuyển khi đối mặt với đội hình chưa từng gặp của Staff Base Policy, trong khi Hard~Run~1 chọn $T=0.45$ lại thắng 100\% không hoà ván nào.
+
+\textbf{W5 -- Phương sai cao giữa các lượt chạy.} Hiện tượng không sửa code nhưng kết quả sụt sâu xuất hiện lặp lại cả ở Heuristic v4$\rightarrow$v5 (Easy tụt $95\%\rightarrow 0\%$) lẫn v18 Run~1$\rightarrow$Run~2 (Easy tụt $100\%\rightarrow 55\%$). Dù v19 đã khóa lịch theo số bước và bật cuDNN tất định, cần tiếp tục kiểm chứng phương sai trên nhiều seed độc lập.
+
+\textbf{W6 -- Điểm mù trước đội hình phản công kỷ luật có rút quân (\texttt{lanchester}, \texttt{hedgehog}).} Dù v19 thắng 95--100\% trên 13/16 heuristic, cả Easy lẫn Hard vẫn suy giảm khi gặp \texttt{lanchester} (rút quân yếu HP và chỉ giao tranh khi có ưu thế quân số cục bộ) và \texttt{hedgehog} (phòng ngự khối đặc phản công). Nguyên nhân là league huấn luyện v19 chưa chứa đối thủ nào có cơ chế rút lui bảo toàn HP và phản công theo khối, khiến v19 thường chủ động lao vào sớm khi chưa tập trung đủ quân.
+
+% =====================================================================
+\section{Kiến trúc và thuật toán đề xuất (MAPPO~v18$\rightarrow$v19)}
+\label{sec:method}
+Hệ thống theo mô hình huấn luyện tập trung, thực thi phân tán (CTDE)~\cite{lowe2017maddpg,yu2022mappo}. Hình~\ref{fig:arch} minh họa luồng xử lý của Actor phân tán (xuất TorchScript) và Critic tập trung (chỉ dùng khi huấn luyện).
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, node distance=3mm,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=5.8mm, inner sep=2.2pt},
+  act/.style={box, fill=blue!8}, cri/.style={box, fill=orange!12}, ar/.style={-{Latex[length=1.5mm]}}]
+\node[box] (o) {Quan sát $o_i$\\$13{\times}13{\times}7$};
+\node[act, right=4mm of o] (fe) {12 kênh cục bộ\\(+killable, wounded,\\HP/vùng tâm)};
+\node[act, right=4mm of fe] (cnn) {Stride-2 CNN\\(24$\to$32) + center tap\\+ 13 ô đích $\to$ 128};
+\node[act, below=3mm of cnn] (mask) {Logits $/ T$ + Mask\\$\to \pi_\theta(a_i|o_i)$ \textbf{(export)}};
+
+\node[box, below=12mm of o] (st) {Trạng thái $s_t$\\$45{\times}45{\times}7$ + $t/500$};
+\node[cri, right=4mm of st] (pool) {Avg+Max Pool\\$15{\times}15{\times}14$\\+ 5 scalar toàn đội};
+\node[cri, right=4mm of pool] (cv) {Local CNN + $3{\times}3$\\+ Global CNN $\to$ 128\\+ PopArt $\to V_\phi$};
+
+\draw[ar] (o) -- (fe); \draw[ar] (fe) -- (cnn); \draw[ar] (cnn) -- (mask);
+\draw[ar] (st) -- (pool); \draw[ar] (pool) -- (cv);
+\draw[ar] (o.south) |- ([yshift=3.5mm]cv.north west) -- (cv.north west);
+
+\begin{scope}[on background layer]
+\node[draw=blue!55, dashed, rounded corners, fit=(o)(fe)(cnn)(mask), inner sep=2.5pt, label={[blue!60!black]above:Actor phân tán (\texttt{CompactMAPPOActor})}] {};
+\node[draw=orange!75, dashed, rounded corners, fit=(st)(pool)(cv), inner sep=2.5pt, label={[orange!60!black]below:Critic tập trung (\texttt{CentralCritic}, chỉ lúc train)}] {};
+\end{scope}
+\end{tikzpicture}
+\caption{Kiến trúc CTDE của MAPPO~v18/v19. Phần Actor (xanh) chỉ đọc quan sát cục bộ $o_i$ và chứa sẵn mặt nạ hành động hợp lệ cùng tham số nhiệt độ $T$ khi xuất thành tệp \texttt{.pt}.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Kiến trúc mạng}
+\textbf{Actor phân tán (\texttt{CompactMAPPOActor}).} Từ quan sát cục bộ $13\times 13\times 7$, mạng tự suy ra 5~kênh đặc trưng cục bộ bổ sung (địch sắp chết với $\mathrm{HP}\le 0.21$, đồng đội bị thương $\mathrm{HP}<0.79$, và bộ 3~trạng thái bản thân ở ô tâm: HP, vùng đỏ, vùng xanh được trải đều) tạo đầu vào 12~kênh. Hai lớp tích chập stride-2 ($12\rightarrow 24\rightarrow 32$ kênh) rút gọn không gian về $4\times 4$, nối trực tiếp với đặc trưng tâm tầng~1 (24~chiều), 13~ô đích của hành động di chuyển ($13\times 7$ chiều) và trạng thái bản thân qua lớp ẩn 128 có \texttt{LayerNorm}. Lớp đầu ra chia cho bộ đệm nhiệt độ $T$ và áp dụng \textbf{action mask nội tại}~\cite{huang2022mask} (gán $-10^4$ cho bước đi bị chặn và hướng đánh không có địch). Do chỉ dùng $o_i$, toàn bộ phép biến đổi và mặt nạ được đóng gói nguyên vẹn vào TorchScript.
+
+\textbf{Critic tập trung (\texttt{CentralCritic}).} Critic kết hợp ba nguồn thông tin: (1) đặc trưng cục bộ từ CNN stride-2 và mảnh $3\times 3$ quanh ô tâm của $o_i$; (2) đặc trưng toàn cục từ trạng thái $45\times 45\times 7$ sau khi gộp đồng thời \texttt{AvgPool2d(3)} và \texttt{MaxPool2d(3)} về $15\times 15\times 14$ rồi qua CNN toàn cục; và (3) 5~đại lượng tóm tắt chính xác toàn đội gồm tiến độ thời gian $t/500$, tỉ lệ quân sống hai đội, chênh lệch quân sống và chênh lệch tổng HP (tính trực tiếp từ nhánh \texttt{AvgPool} mà không mất thông tin). Đầu ra giá trị được chuẩn hóa bằng EMA PopArt~\cite{van2016popart} để thích ứng khi phân bố phần thưởng đổi theo curriculum.
+
+\subsection{Hàm mục tiêu và định hình phần thưởng}
+Thuật toán dùng PPO~\cite{schulman2017ppo} với GAE~\cite{schulman2016gae} ($\gamma=0.99$, $\lambda=0.95$) có xử lý bootstrap riêng khi ván kết thúc do hết giờ (truncation) và không lan truyền GAE qua ranh giới reset. Loss tối ưu dùng PPO-clip ($\epsilon=0.2$), Huber loss có value clipping ($\epsilon_v=0.5$) cho critic và thưởng entropy suy giảm tuyến tính. Phần thưởng định hình cho tác tử $i$ đang sống ở bước $t$ là:
+\begin{equation}
+\begin{aligned}
+r_i &= 0.85\,r_i^{\text{env}} + 0.15\,\bar{r}^{\text{team}} + c_{\text{surv}}\frac{\Delta m}{9} \\
+&\quad + c_{\text{zone}}\,r_i^{\text{zone}} - c_{\text{search}}\,\mathbb{I}_{\text{no\_enemy}\wedge\text{healthy}} + c_{\text{app}}(\gamma\phi'_i - \phi_i),
+\end{aligned}
+\label{eq:reward}
+\end{equation}
+trong đó $\Delta m$ là biến thiên hiệu số quân sống hai đội, $\phi_i = 1 - d_{\min}/(2R)$ là thế năng khoảng cách Manhattan tới địch gần nhất trong tầm nhìn (chỉ cộng trên các chuyển trạng thái còn sống để giữ đúng tính chất PBRS), và cuối ván cộng thêm thưởng biên quân số $c_{\text{term}}\,(m_{\text{end}}/81)$ nhằm khuyến khích dứt điểm thay vì kéo dài 500~bước.
+
+\subsection{Cơ chế ổn định hóa ở MAPPO~v19}
+Để giải quyết tận gốc bốn nguyên nhân W1--W4 đã phân tích ở Mục~\ref{sec:weaknesses}, MAPPO~v19 thực hiện bốn chỉnh sửa đồng bộ (tóm tắt ở Bảng~\ref{tab:v18v19} và Thuật toán~\ref{alg:mappo}):
+\begin{enumerate}
+\item \textbf{Khóa tiến độ theo số bước cố định + cuDNN tất định (sửa W1):} Đặt \texttt{TARGET\_STEPS} bằng 250.000 (Easy) và 500.000 (Hard) --- đều nằm gọn trong ngân sách 20~phút / 38~phút ngay cả trên VM T4 chậm nhất đã đo ($\sim 368$ steps/s). Tiến độ $p = \min(1, \text{env\_steps}/\text{target\_steps})$ và các mốc kiểm tra không còn phụ thuộc tốc độ máy, trong khi hạn thời gian thực vẫn được giữ làm chốt chặn an toàn $\le 60$~phút. Bật \texttt{cudnn.benchmark=False} và \texttt{cudnn.deterministic=True}.
+\item \textbf{Siết vùng tin cậy PPO và giữ sàn shaping (sửa W2):} Giảm tốc độ học khởi điểm (\texttt{actor\_lr} $3\times 10^{-4}\rightarrow 6\times 10^{-5}$, \texttt{critic\_lr} $6\times 10^{-4}\rightarrow 10^{-4}$), siết \texttt{target\_kl=0.012} (dừng sớm ở $0.018$), nâng sàn entropy lên $0.004$, giảm $\beta_{\text{PopArt}}=0.99$ để bám kịp dịch chuyển phân bố, đặt sàn \texttt{ROLLBACK\_LR\_FLOOR=0.25}, giữ sàn \texttt{search\_penalty} $\ge 50\%$, \texttt{approach} $\ge 0.012$, và bổ sung phạt bước nhẹ $-0.001$ cho Hard.
+\item \textbf{Đa dạng hóa đối thủ bằng \emph{CautiousCommander} và bảng chọn lọc hai chiều (sửa W3):} Xây dựng \texttt{CautiousCommanderPolicy} kế thừa logic dồn hỏa lực của \emph{Commander} khi thấy địch, nhưng khi chưa thấy địch chỉ tiến lên với xác suất 40\% và ưu tiên giữ vùng xanh/vị trí. League giữ sàn nhiễu $0.08$, pha 75\% \emph{Commander} + 25\% \emph{CautiousCommander} cùng 18--45\% PFSP self-play. Bảng chọn lọc chấm song song trên cả hai đối thủ (8~seed mỗi loại = 16~ván, không tăng chi phí thời gian) kèm thưởng kết thúc nhanh $5\%\,(1 - \bar{L}/500)$:
+\begin{equation}
+S_{\text{sel}} = 0.75\,(W + 0.5D) + 0.20\,M_{\text{alive}} + 0.05\Big(1 - \frac{\bar{L}}{500}\Big).
+\label{eq:sel}
+\end{equation}
+\item \textbf{Hiệu chỉnh nhiệt độ mượt (sửa W4):} Loại ứng viên quá tham lam $T=0.15$, thu gọn tập ứng viên về $\{1.0, 0.70, 0.50, 0.35\}$ và chọn \textbf{nhiệt độ lớn nhất} trong biên $0.01$ so với điểm cao nhất.
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{Đối chiếu các thay đổi ổn định hóa giữa MAPPO~v18 và v19.}
+\label{tab:v18v19}
+\footnotesize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabularx}{\columnwidth}{@{}l>{\raggedright\arraybackslash}X>{\raggedright\arraybackslash}X@{}}
+\toprule
+Thành phần & MAPPO v18 & MAPPO v19 \\
+\midrule
+Tiến độ $p$ & \texttt{time.monotonic()} & \texttt{env\_steps} (250k/500k) \\
+cuDNN & \texttt{benchmark=True} & \texttt{deterministic=True} \\
+LR (act./cri.) & $4\text{e-}4 / 1\text{e-}3$ & $3\text{e-}4 / 6\text{e-}4$ \\
+\texttt{target\_kl}/\texttt{ent} & $0.025$ / $0.0015$ & $0.012$ / $0.004$ \\
+Sàn nhiễu & $0.00$ & $0.08$ \\
+Heuristic & Chỉ \emph{commander} & 75\% \emph{cmd} + 25\% \emph{cautious} \\
+Panel chọn lọc & 16~\emph{commander} & 8~\emph{cmd} + 8~\emph{cautious} (+5\% tốc độ) \\
+Nhiệt độ $T$ & $\min(t)$ trên $1.0..0.15$ & $\max(t)$ trên $1.0..0.35$ (biên $0.01$) \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{algorithm}[t]
+\caption{Huấn luyện MAPPO~v19 cho một bản đồ}
+\label{alg:mappo}
+\begin{algorithmic}[1]
+\Require ngân sách $B$ giây; mục tiêu $S_{\text{target}}$ bước; $K{=}8$ env (4~worker $\times$ 2); $T{=}32$; các mốc $M{=}\{0.40, 0.55, 0.70, 0.85, 1.00\}$
+\State khởi tạo từ đầu $\pi_\theta$, $V_\phi$, PopArt, \texttt{lr\_scale}$\leftarrow 1.0$, $s^\star \leftarrow -\infty$
+\For{từng mốc $m \in M$}
+  \State $S_m \leftarrow \lfloor m \cdot S_{\text{target}} \rfloor$; tính hạn an toàn $t_{\text{cap}}$ từ $B$
+  \While{$\text{env\_steps} < S_m$ \textbf{and} $\text{time} < t_{\text{cap}}$}
+    \State $p \leftarrow \min(1, \text{env\_steps}/S_{\text{target}})$
+    \State thu rollout $T{\times}K$ với đối thủ từ PFSP league (75\% \emph{cmd}, 25\% \emph{cautious}, nhiễu $\ge 0.08$, anchors + pool)
+    \State tính reward định hình (\ref{eq:reward}) và GAE có bootstrap truncation
+    \State cập nhật PopArt và PPO (4~epoch, dừng sớm nếu $\mathrm{KL}>1.5\cdot 0.012$, AMP FP16)
+    \State lưu snapshot định kỳ vào pool nếu đạt ngưỡng chất lượng
+  \EndWhile
+  \State chấm $s$ theo (\ref{eq:sel}) trên 8~\emph{commander} + 8~\emph{cautious} (seed riêng)
+  \If{$s > s^\star$}
+    \State lưu $\theta^\star$, ghim anchor vào league, $s^\star \leftarrow s$
+  \ElsIf{$m < 1.0$ \textbf{and} $s < s^\star - 0.15$}
+    \State khôi phục $\theta^\star$, xóa optimizer/pool, \texttt{lr\_scale}$\leftarrow\max(0.75\cdot\text{lr\_scale}, 0.25)$, reset env self-play
+  \EndIf
+\EndFor
+\State khôi phục $\theta^\star$; hiệu chỉnh $T \in \{1.0, 0.70, 0.50, 0.35\}$ trên 24~ván held-out, chọn $T^\star = \max\{t : s(t) \ge \max s - 0.01\}$
+\State \Return $\pi_{\theta^\star, T^\star} \to$ xuất TorchScript \texttt{mappo\_<setting>.pt}
+\end{algorithmic}
+\end{algorithm}
+
+Toàn bộ các thành phần của MAPPO~v19 đã được kiểm chứng trọn vẹn ở hai mức: (i)~kiểm thử đơn vị cục bộ (\texttt{CautiousCommanderPolicy} hợp lệ 100\% theo \texttt{action\_mask\_np}, tấn công 100\% khi kề địch, giữ vị trí $\sim 58.6\%$ khi chưa thấy địch; xuất TorchScript hợp lệ ở cả batch 81 và 17 với logits hữu hạn và mặt nạ chính xác; các cell Section 3, 8, 9, 10 khớp nguyên văn 100\% với notebook chuẩn); và (ii)~huấn luyện đầy đủ trên Kaggle T4 trong 52,5~phút cùng đánh giá 240~ván chính thức + 680~ván trên 16~heuristic như đã báo cáo ở Mục~\ref{sec:results}.
+
+% =====================================================================
+\section{Kết luận và hướng tiếp theo}
+Quá trình phát triển nhánh policy-based MARL (\texttt{A\_policy\_based.ipynb}) cho thấy trong ngân sách 60~phút trên Kaggle, ba yếu tố quyết định hiệu năng là: (1)~thông lượng thu thập kết hợp kiến trúc gọn có action mask nội tại (\texttt{CompactMAPPOActor} + 4~worker chia sẻ bộ nhớ); (2)~cân bằng đối thủ chiến thuật giữa chủ động tấn công và phòng thủ phản công kết hợp PFSP self-play; và (3)~tính ổn định của quá trình tối ưu (lịch học cố định theo số bước, giới hạn KL chặt và hiệu chỉnh nhiệt độ không quá tham lam).
+
+Từ mốc nền v1 (5\%/12\%/0\% gặp Base), hệ thống đã tiến hóa qua v18~Run~1 (100\%/100\%/88\%) tới bản ổn định hóa hoàn chỉnh \textbf{MAPPO~v19~Final}: hoàn tất trong 52,5~phút, chấm dứt sụp đổ sau mốc 0.40, rút ngắn mạnh độ dài ván, đạt \textbf{90\% / 100\% / 76\%} trước Base với kỷ lục \textbf{Hard$\rightarrow$Hard K/D = 2.87} (mất chỉ 34.9\% quân, $S_B = 0.965$) và thắng 95--100\% trước 13/16 heuristic (kể cả 11~đối thủ hoàn toàn mới, $S_B$ trung bình 0.873 Easy / 0.815 Hard). Các hướng cải tiến tiếp theo bao gồm:
+\begin{itemize}
+\item Đưa \texttt{lanchester} (rút quân yếu HP) và \texttt{crescent} vào tỉ lệ nhỏ trong league huấn luyện, đồng thời giữ \texttt{hedgehog} và \texttt{zoneeco} hoàn toàn tách biệt làm tập kiểm tra tổng quát hóa nhằm khắc phục trực tiếp điểm yếu W6 cho Subtask~B;
+\item Chạy MAPPO~v19 trên nhiều hạt giống khởi tạo độc lập để định lượng độ lệch chuẩn giữa các lượt chạy so với v18;
+\item Khảo sát điều chỉnh hệ số entropy thích ứng theo mục tiêu để kéo dài tiến bộ sau mốc 0.70 trên Hard mà không cần rollback.
+\end{itemize}
+
+\begin{thebibliography}{99}
+\bibitem{zheng2018magent} L. Zheng \emph{et al.}, ``MAgent: A many-agent reinforcement learning platform for artificial collective intelligence,'' in \emph{Proc. AAAI}, 2018.
+\bibitem{schulman2017ppo} J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, ``Proximal policy optimization algorithms,'' arXiv:1707.06347, 2017.
+\bibitem{schulman2016gae} J. Schulman, P. Moritz, S. Levine, M. Jordan, and P. Abbeel, ``High-dimensional continuous control using generalized advantage estimation,'' in \emph{Proc. ICLR}, 2016.
+\bibitem{yu2022mappo} C. Yu \emph{et al.}, ``The surprising effectiveness of PPO in cooperative multi-agent games,'' in \emph{Proc. NeurIPS Datasets and Benchmarks}, 2022.
+\bibitem{lowe2017maddpg} R. Lowe \emph{et al.}, ``Multi-agent actor-critic for mixed cooperative-competitive environments,'' in \emph{Proc. NeurIPS}, 2017.
+\bibitem{huang2022mask} S. Huang and S. Onta\~n\'on, ``A closer look at invalid action masking in policy gradient algorithms,'' in \emph{Proc. FLAIRS}, 2022.
+\bibitem{van2016popart} H. van Hasselt, A. Guez, M. Hessel, V. Mnih, and D. Silver, ``Learning values across many orders of magnitude,'' in \emph{Proc. NeurIPS}, 2016.
+\bibitem{vinyals2019alphastar} O. Vinyals \emph{et al.}, ``Grandmaster level in StarCraft II using multi-agent reinforcement learning,'' \emph{Nature}, vol. 575, pp. 350--354, 2019.
+\end{thebibliography}
+
+\end{document}

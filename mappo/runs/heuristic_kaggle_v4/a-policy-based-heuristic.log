@@ -1,0 +1,1540 @@
+[{"stream_name":"stderr","time":7.450985421,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.451030253,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.45103634,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.451040417,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.023581978,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.023608525,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.023613051,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.023618112,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.69245563,"data":"Installing Battle-Zones from: /kaggle/input/datasets/kimanh2002/battle-zones\n"}
+,{"stream_name":"stdout","time":42.634422242,"data":"battle_zones 1.0.0 | torch 2.11.0+cu130 | device cuda Tesla T4\n"}
+,{"stream_name":"stdout","time":48.705704722,"data":"random vs random [easy] win  40.0% | draw   0.0% | loss  60.0% | kill   1.0% | death   1.0% | K/D 1.00 | len 500\n"}
+,{"stream_name":"stdout","time":54.437730932,"data":"random vs random [hard] win  60.0% | draw   0.0% | loss  40.0% | kill   2.7% | death   2.5% | K/D 1.10 | len 500\n"}
+,{"stream_name":"stdout","time":54.492527706,"data":"Training opponent schedules: {'easy': {'source_version': 1, 'warmup_steps': 10240, 'random_probability': 0.4, 'self_play_probability': 0.3, 'heuristic_probability': 0.3, 'snapshot_interval_steps': 8192, 'pool_size': 3}, 'hard': {'source_version': 2, 'warmup_steps': 0, 'random_probability': 0.0, 'self_play_probability': 0.0, 'heuristic_probability': 1.0}}\n"}
+,{"stream_name":"stdout","time":54.49255706,"data":"Heuristic configuration: {'modes': ('aggressive', 'zone'), 'noise': 0.15}\n"}
+,{"stream_name":"stdout","time":54.492580788,"data":"Team survival reward per net casualty: {'easy': 0.0, 'hard': 0.0}\n"}
+,{"stream_name":"stdout","time":60.183308478,"data":"[easy] first training opponent: random\n"}
+,{"stream_name":"stdout","time":75.2584461,"data":"[MAPPO easy] it=10 steps=1280 eps=2 win10=0.00 death10=5.6% critic_loss=0.0045 ent=2.791 kl=0.0106 clip_frac=13.9%\n"}
+,{"stream_name":"stdout","time":75.258496025,"data":"[easy vs random] recent wins 0/2 | K/D 0.44\n"}
+,{"stream_name":"stdout","time":85.165807432,"data":"[MAPPO easy] it=20 steps=2560 eps=5 win10=0.00 death10=11.1% critic_loss=0.0101 ent=2.506 kl=0.0078 clip_frac=7.2%\n"}
+,{"stream_name":"stdout","time":85.165837979,"data":"[easy vs random] recent wins 0/5 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":94.768032728,"data":"[MAPPO easy] it=30 steps=3840 eps=7 win10=0.29 death10=11.6% critic_loss=0.0267 ent=2.559 kl=0.0122 clip_frac=15.5%\n"}
+,{"stream_name":"stdout","time":94.768081051,"data":"[easy vs random] recent wins 2/7 | K/D 0.55\n"}
+,{"stream_name":"stdout","time":104.177074221,"data":"[MAPPO easy] it=40 steps=5120 eps=10 win10=0.50 death10=12.3% critic_loss=0.2776 ent=2.410 kl=0.0123 clip_frac=16.5%\n"}
+,{"stream_name":"stdout","time":104.177114241,"data":"[easy vs random] recent wins 5/10 | K/D 1.49\n"}
+,{"stream_name":"stdout","time":113.605007684,"data":"[MAPPO easy] it=50 steps=6400 eps=12 win10=0.70 death10=13.3% critic_loss=0.0032 ent=2.446 kl=0.0100 clip_frac=16.4%\n"}
+,{"stream_name":"stdout","time":113.605053842,"data":"[easy vs random] recent wins 7/12 | K/D 2.42\n"}
+,{"stream_name":"stdout","time":122.935780265,"data":"[MAPPO easy] it=60 steps=7680 eps=15 win10=1.00 death10=10.4% critic_loss=0.9055 ent=2.048 kl=0.0078 clip_frac=8.9%\n"}
+,{"stream_name":"stdout","time":122.935805795,"data":"[easy vs random] recent wins 10/15 | K/D 3.96\n"}
+,{"stream_name":"stdout","time":132.386474318,"data":"[MAPPO easy] it=70 steps=8960 eps=20 win10=1.00 death10=5.8% critic_loss=1.8099 ent=1.746 kl=0.0105 clip_frac=13.4%\n"}
+,{"stream_name":"stdout","time":132.386512874,"data":"[easy vs random] recent wins 15/20 | K/D 6.20\n"}
+,{"stream_name":"stdout","time":142.094875068,"data":"[easy self-play] snapshot at step 10240; pool size 1\n"}
+,{"stream_name":"stdout","time":142.094922116,"data":"[MAPPO easy] it=80 steps=10240 eps=28 win10=1.00 death10=3.3% critic_loss=1.9726 ent=1.513 kl=0.0060 clip_frac=7.9%\n"}
+,{"stream_name":"stdout","time":142.09492916,"data":"[easy vs random] recent wins 20/20 | K/D 17.15\n"}
+,{"stream_name":"stdout","time":150.599685185,"data":"[MAPPO easy] it=90 steps=11520 eps=36 win10=0.70 death10=38.8% critic_loss=0.0061 ent=1.873 kl=0.0127 clip_frac=15.9%\n"}
+,{"stream_name":"stdout","time":150.599747105,"data":"[easy vs random] recent wins 20/20 | K/D 26.25\n"}
+,{"stream_name":"stdout","time":150.599756093,"data":"[easy vs self_play] recent wins 1/3 | K/D 0.91\n"}
+,{"stream_name":"stdout","time":150.599761287,"data":"[easy vs heur_zone] recent wins 0/1 | K/D 0.05\n"}
+,{"stream_name":"stdout","time":159.000021744,"data":"[MAPPO easy] it=100 steps=12800 eps=41 win10=0.50 death10=58.0% critic_loss=0.0016 ent=2.004 kl=0.0093 clip_frac=10.9%\n"}
+,{"stream_name":"stdout","time":159.000049101,"data":"[easy vs random] recent wins 20/20 | K/D 27.32\n"}
+,{"stream_name":"stdout","time":159.000054257,"data":"[easy vs self_play] recent wins 1/4 | K/D 0.78\n"}
+,{"stream_name":"stdout","time":159.000058457,"data":"[easy vs heur_aggressive] recent wins 0/1 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":159.000062779,"data":"[easy vs heur_zone] recent wins 0/2 | K/D 0.04\n"}
+,{"stream_name":"stdout","time":166.255290429,"data":"[MAPPO easy] it=110 steps=14080 eps=46 win10=0.40 death10=60.9% critic_loss=0.4015 ent=1.032 kl=0.0189 clip_frac=14.2%\n"}
+,{"stream_name":"stdout","time":166.255331081,"data":"[easy vs random] recent wins 20/20 | K/D 28.91\n"}
+,{"stream_name":"stdout","time":166.255337957,"data":"[easy vs self_play] recent wins 1/5 | K/D 0.65\n"}
+,{"stream_name":"stdout","time":166.255343187,"data":"[easy vs heur_aggressive] recent wins 0/3 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":166.255347903,"data":"[easy vs heur_zone] recent wins 0/2 | K/D 0.04\n"}
+,{"stream_name":"stdout","time":174.959324851,"data":"[MAPPO easy] it=120 steps=15360 eps=51 win10=0.50 death10=52.0% critic_loss=0.0018 ent=1.969 kl=0.0226 clip_frac=26.2%\n"}
+,{"stream_name":"stdout","time":174.959366356,"data":"[easy vs random] recent wins 20/20 | K/D 29.40\n"}
+,{"stream_name":"stdout","time":174.959372899,"data":"[easy vs self_play] recent wins 1/6 | K/D 0.59\n"}
+,{"stream_name":"stdout","time":174.95937745,"data":"[easy vs heur_aggressive] recent wins 0/3 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":174.959382079,"data":"[easy vs heur_zone] recent wins 0/3 | K/D 0.03\n"}
+,{"stream_name":"stdout","time":182.885603258,"data":"[MAPPO easy] it=130 steps=16640 eps=55 win10=0.40 death10=61.0% critic_loss=0.7918 ent=1.960 kl=0.0063 clip_frac=4.9%\n"}
+,{"stream_name":"stdout","time":182.885647715,"data":"[easy vs random] recent wins 20/20 | K/D 29.38\n"}
+,{"stream_name":"stdout","time":182.885653698,"data":"[easy vs self_play] recent wins 1/7 | K/D 0.55\n"}
+,{"stream_name":"stdout","time":182.885658444,"data":"[easy vs heur_aggressive] recent wins 0/4 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":182.88568329,"data":"[easy vs heur_zone] recent wins 0/4 | K/D 0.03\n"}
+,{"stream_name":"stdout","time":190.425757498,"data":"[MAPPO easy] it=140 steps=17920 eps=61 win10=0.20 death10=79.3% critic_loss=0.9764 ent=1.820 kl=0.0069 clip_frac=8.5%\n"}
+,{"stream_name":"stdout","time":190.425785825,"data":"[easy vs random] recent wins 20/20 | K/D 29.38\n"}
+,{"stream_name":"stdout","time":190.425791053,"data":"[easy vs self_play] recent wins 1/8 | K/D 0.53\n"}
+,{"stream_name":"stdout","time":190.425795161,"data":"[easy vs heur_aggressive] recent wins 0/5 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":190.425798638,"data":"[easy vs heur_zone] recent wins 0/7 | K/D 0.02\n"}
+,{"stream_name":"stdout","time":192.939601687,"data":"[easy self-play] snapshot at step 18432; pool size 2\n"}
+,{"stream_name":"stdout","time":198.504587866,"data":"[MAPPO easy] it=150 steps=19200 eps=70 win10=0.60 death10=48.9% critic_loss=2.0159 ent=1.528 kl=0.0078 clip_frac=9.6%\n"}
+,{"stream_name":"stdout","time":198.504623482,"data":"[easy vs random] recent wins 20/20 | K/D 32.98\n"}
+,{"stream_name":"stdout","time":198.504628239,"data":"[easy vs self_play] recent wins 2/10 | K/D 0.59\n"}
+,{"stream_name":"stdout","time":198.504631576,"data":"[easy vs heur_aggressive] recent wins 0/7 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":198.504635008,"data":"[easy vs heur_zone] recent wins 0/8 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":206.697195912,"data":"[MAPPO easy] it=160 steps=20480 eps=73 win10=0.70 death10=47.9% critic_loss=0.0387 ent=2.054 kl=0.0068 clip_frac=1.4%\n"}
+,{"stream_name":"stdout","time":206.697233839,"data":"[easy vs random] recent wins 20/20 | K/D 32.26\n"}
+,{"stream_name":"stdout","time":206.697238851,"data":"[easy vs self_play] recent wins 3/11 | K/D 0.63\n"}
+,{"stream_name":"stdout","time":206.697242802,"data":"[easy vs heur_aggressive] recent wins 0/7 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":206.697246533,"data":"[easy vs heur_zone] recent wins 0/8 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":215.707812148,"data":"[MAPPO easy] it=170 steps=21760 eps=86 win10=0.40 death10=60.7% critic_loss=2.0975 ent=1.454 kl=0.0080 clip_frac=7.3%\n"}
+,{"stream_name":"stdout","time":215.707858608,"data":"[easy vs random] recent wins 20/20 | K/D 39.34\n"}
+,{"stream_name":"stdout","time":215.707866924,"data":"[easy vs self_play] recent wins 3/15 | K/D 0.57\n"}
+,{"stream_name":"stdout","time":215.707875562,"data":"[easy vs heur_aggressive] recent wins 0/9 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":215.707878972,"data":"[easy vs heur_zone] recent wins 0/10 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":223.072504807,"data":"[MAPPO easy] it=180 steps=23040 eps=92 win10=0.50 death10=50.7% critic_loss=0.5318 ent=2.117 kl=0.0129 clip_frac=16.7%\n"}
+,{"stream_name":"stdout","time":223.072536194,"data":"[easy vs random] recent wins 20/20 | K/D 42.47\n"}
+,{"stream_name":"stdout","time":223.072542494,"data":"[easy vs self_play] recent wins 3/16 | K/D 0.58\n"}
+,{"stream_name":"stdout","time":223.072547954,"data":"[easy vs heur_aggressive] recent wins 0/10 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":223.072553288,"data":"[easy vs heur_zone] recent wins 0/11 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":230.633428637,"data":"[MAPPO easy] it=190 steps=24320 eps=97 win10=0.60 death10=57.7% critic_loss=2.4094 ent=1.883 kl=0.0118 clip_frac=15.1%\n"}
+,{"stream_name":"stdout","time":230.633482329,"data":"[easy vs random] recent wins 20/20 | K/D 55.72\n"}
+,{"stream_name":"stdout","time":230.633487953,"data":"[easy vs self_play] recent wins 5/18 | K/D 0.63\n"}
+,{"stream_name":"stdout","time":230.63349223,"data":"[easy vs heur_aggressive] recent wins 0/10 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":230.633517951,"data":"[easy vs heur_zone] recent wins 0/12 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":239.289150464,"data":"[MAPPO easy] it=200 steps=25600 eps=102 win10=0.70 death10=48.3% critic_loss=2.4625 ent=1.362 kl=0.0078 clip_frac=10.3%\n"}
+,{"stream_name":"stdout","time":239.289184291,"data":"[easy vs random] recent wins 20/20 | K/D 53.87\n"}
+,{"stream_name":"stdout","time":239.289189067,"data":"[easy vs self_play] recent wins 5/19 | K/D 0.61\n"}
+,{"stream_name":"stdout","time":239.289192583,"data":"[easy vs heur_aggressive] recent wins 0/11 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":239.289196183,"data":"[easy vs heur_zone] recent wins 0/12 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":245.8529857,"data":"[easy self-play] snapshot at step 26624; pool size 3\n"}
+,{"stream_name":"stdout","time":247.210667897,"data":"[MAPPO easy] it=210 steps=26880 eps=107 win10=0.70 death10=37.2% critic_loss=0.0034 ent=2.388 kl=0.0039 clip_frac=3.9%\n"}
+,{"stream_name":"stdout","time":247.210707544,"data":"[easy vs random] recent wins 20/20 | K/D 53.87\n"}
+,{"stream_name":"stdout","time":247.210714875,"data":"[easy vs self_play] recent wins 5/20 | K/D 0.60\n"}
+,{"stream_name":"stdout","time":247.210719754,"data":"[easy vs heur_aggressive] recent wins 0/11 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":247.210724449,"data":"[easy vs heur_zone] recent wins 0/12 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":254.761489379,"data":"[MAPPO easy] it=220 steps=28160 eps=110 win10=0.60 death10=46.8% critic_loss=0.1021 ent=2.311 kl=0.0106 clip_frac=15.6%\n"}
+,{"stream_name":"stdout","time":254.761517132,"data":"[easy vs random] recent wins 20/20 | K/D 53.87\n"}
+,{"stream_name":"stdout","time":254.76152276,"data":"[easy vs self_play] recent wins 5/20 | K/D 0.60\n"}
+,{"stream_name":"stdout","time":254.761527641,"data":"[easy vs heur_aggressive] recent wins 0/13 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":254.761532348,"data":"[easy vs heur_zone] recent wins 0/13 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":262.635491872,"data":"[MAPPO easy] it=230 steps=29440 eps=116 win10=0.50 death10=57.2% critic_loss=0.0010 ent=1.862 kl=0.0097 clip_frac=18.8%\n"}
+,{"stream_name":"stdout","time":262.635530147,"data":"[easy vs random] recent wins 20/20 | K/D 43.51\n"}
+,{"stream_name":"stdout","time":262.635536993,"data":"[easy vs self_play] recent wins 5/20 | K/D 0.59\n"}
+,{"stream_name":"stdout","time":262.635542272,"data":"[easy vs heur_aggressive] recent wins 0/14 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":262.635547067,"data":"[easy vs heur_zone] recent wins 0/13 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":269.952743678,"data":"[MAPPO easy] it=240 steps=30720 eps=122 win10=0.30 death10=72.0% critic_loss=0.2613 ent=0.383 kl=0.0030 clip_frac=2.7%\n"}
+,{"stream_name":"stdout","time":269.952794793,"data":"[easy vs random] recent wins 20/20 | K/D 32.86\n"}
+,{"stream_name":"stdout","time":269.952800326,"data":"[easy vs self_play] recent wins 5/20 | K/D 0.53\n"}
+,{"stream_name":"stdout","time":269.952804678,"data":"[easy vs heur_aggressive] recent wins 0/16 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":269.952808675,"data":"[easy vs heur_zone] recent wins 0/13 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":277.857979168,"data":"[MAPPO easy] it=250 steps=32000 eps=124 win10=0.20 death10=81.6% critic_loss=0.0015 ent=1.929 kl=0.0095 clip_frac=9.3%\n"}
+,{"stream_name":"stdout","time":277.858019952,"data":"[easy vs random] recent wins 20/20 | K/D 32.86\n"}
+,{"stream_name":"stdout","time":277.858026215,"data":"[easy vs self_play] recent wins 5/20 | K/D 0.50\n"}
+,{"stream_name":"stdout","time":277.858030922,"data":"[easy vs heur_aggressive] recent wins 0/16 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":277.858054634,"data":"[easy vs heur_zone] recent wins 0/13 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":287.45850441,"data":"[MAPPO easy] it=260 steps=33280 eps=133 win10=0.60 death10=41.5% critic_loss=0.0002 ent=2.152 kl=0.0053 clip_frac=3.5%\n"}
+,{"stream_name":"stdout","time":287.458538403,"data":"[easy vs random] recent wins 20/20 | K/D 29.76\n"}
+,{"stream_name":"stdout","time":287.458544695,"data":"[easy vs self_play] recent wins 5/20 | K/D 0.50\n"}
+,{"stream_name":"stdout","time":287.458549358,"data":"[easy vs heur_aggressive] recent wins 0/17 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":287.458553873,"data":"[easy vs heur_zone] recent wins 0/15 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":294.584215646,"data":"[MAPPO easy] it=270 steps=34560 eps=136 win10=0.50 death10=56.5% critic_loss=3.5696 ent=1.266 kl=0.0177 clip_frac=23.5%\n"}
+,{"stream_name":"stdout","time":294.584268784,"data":"[easy vs random] recent wins 20/20 | K/D 29.76\n"}
+,{"stream_name":"stdout","time":294.584274558,"data":"[easy vs self_play] recent wins 5/20 | K/D 0.51\n"}
+,{"stream_name":"stdout","time":294.58427889,"data":"[easy vs heur_aggressive] recent wins 0/17 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":294.584283061,"data":"[easy vs heur_zone] recent wins 0/15 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":296.117879744,"data":"[easy self-play] snapshot at step 34816; pool size 3\n"}
+,{"stream_name":"stdout","time":303.382223325,"data":"[MAPPO easy] it=280 steps=35840 eps=143 win10=0.50 death10=67.4% critic_loss=0.0006 ent=2.074 kl=0.0103 clip_frac=18.9%\n"}
+,{"stream_name":"stdout","time":303.382261584,"data":"[easy vs random] recent wins 20/20 | K/D 29.22\n"}
+,{"stream_name":"stdout","time":303.382266049,"data":"[easy vs self_play] recent wins 6/20 | K/D 0.57\n"}
+,{"stream_name":"stdout","time":303.382269288,"data":"[easy vs heur_aggressive] recent wins 0/18 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":303.382272417,"data":"[easy vs heur_zone] recent wins 0/17 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":312.27274127,"data":"[MAPPO easy] it=290 steps=37120 eps=152 win10=0.60 death10=50.6% critic_loss=0.0011 ent=2.148 kl=0.0049 clip_frac=2.2%\n"}
+,{"stream_name":"stdout","time":312.272779462,"data":"[easy vs random] recent wins 20/20 | K/D 30.92\n"}
+,{"stream_name":"stdout","time":312.272785524,"data":"[easy vs self_play] recent wins 8/20 | K/D 0.66\n"}
+,{"stream_name":"stdout","time":312.272790043,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":312.272794426,"data":"[easy vs heur_zone] recent wins 0/19 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":320.441761515,"data":"[MAPPO easy] it=300 steps=38400 eps=161 win10=0.50 death10=58.0% critic_loss=1.7774 ent=1.321 kl=0.0065 clip_frac=8.6%\n"}
+,{"stream_name":"stdout","time":320.441795631,"data":"[easy vs random] recent wins 20/20 | K/D 29.78\n"}
+,{"stream_name":"stdout","time":320.441802194,"data":"[easy vs self_play] recent wins 8/20 | K/D 0.74\n"}
+,{"stream_name":"stdout","time":320.441807241,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":320.441812361,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":329.553855112,"data":"[MAPPO easy] it=310 steps=39680 eps=168 win10=0.80 death10=28.6% critic_loss=0.0130 ent=2.151 kl=0.0080 clip_frac=9.8%\n"}
+,{"stream_name":"stdout","time":329.553895969,"data":"[easy vs random] recent wins 20/20 | K/D 33.00\n"}
+,{"stream_name":"stdout","time":329.553921788,"data":"[easy vs self_play] recent wins 9/20 | K/D 0.79\n"}
+,{"stream_name":"stdout","time":329.553929025,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":329.553948432,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":337.53985879,"data":"[MAPPO easy] it=320 steps=40960 eps=175 win10=0.80 death10=31.5% critic_loss=0.0013 ent=2.029 kl=0.0531 clip_frac=64.1%\n"}
+,{"stream_name":"stdout","time":337.539914792,"data":"[easy vs random] recent wins 20/20 | K/D 49.09\n"}
+,{"stream_name":"stdout","time":337.539920838,"data":"[easy vs self_play] recent wins 11/20 | K/D 0.99\n"}
+,{"stream_name":"stdout","time":337.539925179,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":337.539929256,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":345.496474047,"data":"[MAPPO easy] it=330 steps=42240 eps=181 win10=0.60 death10=54.9% critic_loss=0.0005 ent=2.051 kl=0.0179 clip_frac=37.8%\n"}
+,{"stream_name":"stdout","time":345.496516361,"data":"[easy vs random] recent wins 20/20 | K/D 46.29\n"}
+,{"stream_name":"stdout","time":345.496522197,"data":"[easy vs self_play] recent wins 12/20 | K/D 1.07\n"}
+,{"stream_name":"stdout","time":345.496526024,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":345.496529554,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":350.994578592,"data":"[easy self-play] snapshot at step 43008; pool size 3\n"}
+,{"stream_name":"stdout","time":354.000677586,"data":"[MAPPO easy] it=340 steps=43520 eps=189 win10=0.70 death10=42.1% critic_loss=0.0013 ent=1.974 kl=0.0105 clip_frac=16.8%\n"}
+,{"stream_name":"stdout","time":354.000718948,"data":"[easy vs random] recent wins 20/20 | K/D 49.09\n"}
+,{"stream_name":"stdout","time":354.000726376,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":354.000740409,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":354.000745798,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":362.031167808,"data":"[MAPPO easy] it=350 steps=44800 eps=193 win10=0.60 death10=45.2% critic_loss=0.0004 ent=2.028 kl=0.0142 clip_frac=25.8%\n"}
+,{"stream_name":"stdout","time":362.031203968,"data":"[easy vs random] recent wins 20/20 | K/D 46.29\n"}
+,{"stream_name":"stdout","time":362.031207969,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":362.031210885,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":362.031213974,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":370.733318854,"data":"[MAPPO easy] it=360 steps=46080 eps=205 win10=0.30 death10=71.7% critic_loss=7.8353 ent=1.647 kl=0.0027 clip_frac=0.0%\n"}
+,{"stream_name":"stdout","time":370.733354263,"data":"[easy vs random] recent wins 20/20 | K/D 54.00\n"}
+,{"stream_name":"stdout","time":370.733360745,"data":"[easy vs self_play] recent wins 14/20 | K/D 1.44\n"}
+,{"stream_name":"stdout","time":370.733365043,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":370.733369239,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":379.787684807,"data":"[MAPPO easy] it=370 steps=47360 eps=209 win10=0.70 death10=40.0% critic_loss=0.9996 ent=1.855 kl=0.0067 clip_frac=4.7%\n"}
+,{"stream_name":"stdout","time":379.78772648,"data":"[easy vs random] recent wins 20/20 | K/D 50.59\n"}
+,{"stream_name":"stdout","time":379.78773288,"data":"[easy vs self_play] recent wins 14/20 | K/D 1.41\n"}
+,{"stream_name":"stdout","time":379.78773832,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":379.787757941,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":388.630778786,"data":"[MAPPO easy] it=380 steps=48640 eps=215 win10=1.00 death10=13.1% critic_loss=0.0823 ent=2.292 kl=0.0101 clip_frac=20.1%\n"}
+,{"stream_name":"stdout","time":388.630807923,"data":"[easy vs random] recent wins 20/20 | K/D 55.83\n"}
+,{"stream_name":"stdout","time":388.630814286,"data":"[easy vs self_play] recent wins 14/20 | K/D 1.39\n"}
+,{"stream_name":"stdout","time":388.630819546,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":388.630824763,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":396.979771796,"data":"[MAPPO easy] it=390 steps=49920 eps=221 win10=0.60 death10=46.7% critic_loss=0.0190 ent=2.216 kl=0.0253 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":396.979826838,"data":"[easy vs random] recent wins 20/20 | K/D 55.79\n"}
+,{"stream_name":"stdout","time":396.979833525,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":396.979838175,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":396.979842653,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":405.346821175,"data":"[easy self-play] snapshot at step 51200; pool size 3\n"}
+,{"stream_name":"stdout","time":405.346860904,"data":"[MAPPO easy] it=400 steps=51200 eps=228 win10=0.50 death10=63.1% critic_loss=3.7964 ent=1.267 kl=0.0071 clip_frac=10.6%\n"}
+,{"stream_name":"stdout","time":405.346868027,"data":"[easy vs random] recent wins 20/20 | K/D 59.93\n"}
+,{"stream_name":"stdout","time":405.346873201,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":405.346878295,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":405.346883309,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":415.741674924,"data":"[MAPPO easy] it=410 steps=52480 eps=245 win10=0.90 death10=17.7% critic_loss=3.7204 ent=0.899 kl=0.0053 clip_frac=5.4%\n"}
+,{"stream_name":"stdout","time":415.741713881,"data":"[easy vs random] recent wins 20/20 | K/D 67.42\n"}
+,{"stream_name":"stdout","time":415.741727401,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.56\n"}
+,{"stream_name":"stdout","time":415.741732049,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":415.741736163,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.02\n"}
+,{"stream_name":"stdout","time":423.13724268,"data":"[MAPPO easy] it=420 steps=53760 eps=252 win10=0.80 death10=33.0% critic_loss=1.2004 ent=1.787 kl=0.0048 clip_frac=4.4%\n"}
+,{"stream_name":"stdout","time":423.137275838,"data":"[easy vs random] recent wins 20/20 | K/D 67.42\n"}
+,{"stream_name":"stdout","time":423.137282849,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.54\n"}
+,{"stream_name":"stdout","time":423.137287851,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.02\n"}
+,{"stream_name":"stdout","time":423.13729255,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.02\n"}
+,{"stream_name":"stdout","time":430.918662542,"data":"[MAPPO easy] it=430 steps=55040 eps=258 win10=0.70 death10=58.4% critic_loss=0.6263 ent=1.907 kl=0.0138 clip_frac=14.1%\n"}
+,{"stream_name":"stdout","time":430.918710822,"data":"[easy vs random] recent wins 20/20 | K/D 73.59\n"}
+,{"stream_name":"stdout","time":430.918717715,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.66\n"}
+,{"stream_name":"stdout","time":430.918739143,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.02\n"}
+,{"stream_name":"stdout","time":430.918743802,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.03\n"}
+,{"stream_name":"stdout","time":439.227325549,"data":"[MAPPO easy] it=440 steps=56320 eps=265 win10=0.40 death10=68.6% critic_loss=3.8674 ent=1.192 kl=0.0053 clip_frac=4.8%\n"}
+,{"stream_name":"stdout","time":439.227363798,"data":"[easy vs random] recent wins 20/20 | K/D 85.21\n"}
+,{"stream_name":"stdout","time":439.227368873,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.74\n"}
+,{"stream_name":"stdout","time":439.227372148,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.02\n"}
+,{"stream_name":"stdout","time":439.227376132,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.04\n"}
+,{"stream_name":"stdout","time":448.090791248,"data":"[MAPPO easy] it=450 steps=57600 eps=275 win10=0.80 death10=31.2% critic_loss=2.8919 ent=1.223 kl=0.0071 clip_frac=8.4%\n"}
+,{"stream_name":"stdout","time":448.090832303,"data":"[easy vs random] recent wins 20/20 | K/D 85.21\n"}
+,{"stream_name":"stdout","time":448.090837894,"data":"[easy vs self_play] recent wins 19/20 | K/D 2.26\n"}
+,{"stream_name":"stdout","time":448.090841994,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.03\n"}
+,{"stream_name":"stdout","time":448.09084634,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.04\n"}
+,{"stream_name":"stdout","time":456.833227273,"data":"[MAPPO easy] it=460 steps=58880 eps=288 win10=0.70 death10=30.5% critic_loss=3.4256 ent=1.085 kl=0.0032 clip_frac=4.7%\n"}
+,{"stream_name":"stdout","time":456.833259336,"data":"[easy vs random] recent wins 20/20 | K/D 85.26\n"}
+,{"stream_name":"stdout","time":456.833267731,"data":"[easy vs self_play] recent wins 19/20 | K/D 2.22\n"}
+,{"stream_name":"stdout","time":456.833270826,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.03\n"}
+,{"stream_name":"stdout","time":456.833273834,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.07\n"}
+,{"stream_name":"stdout","time":461.03495894,"data":"[easy self-play] snapshot at step 59392; pool size 3\n"}
+,{"stream_name":"stdout","time":467.147045971,"data":"[MAPPO easy] it=470 steps=60160 eps=304 win10=0.80 death10=22.6% critic_loss=0.0004 ent=2.172 kl=0.0065 clip_frac=5.5%\n"}
+,{"stream_name":"stdout","time":467.147079992,"data":"[easy vs random] recent wins 20/20 | K/D 101.25\n"}
+,{"stream_name":"stdout","time":467.147093972,"data":"[easy vs self_play] recent wins 19/20 | K/D 2.44\n"}
+,{"stream_name":"stdout","time":467.147097912,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.04\n"}
+,{"stream_name":"stdout","time":467.147101447,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.08\n"}
+,{"stream_name":"stdout","time":475.81143634,"data":"[MAPPO easy] it=480 steps=61440 eps=318 win10=0.60 death10=40.6% critic_loss=2.6060 ent=1.124 kl=0.0097 clip_frac=7.7%\n"}
+,{"stream_name":"stdout","time":475.811475302,"data":"[easy vs random] recent wins 20/20 | K/D 108.00\n"}
+,{"stream_name":"stdout","time":475.811481979,"data":"[easy vs self_play] recent wins 17/20 | K/D 1.99\n"}
+,{"stream_name":"stdout","time":475.811486989,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.04\n"}
+,{"stream_name":"stdout","time":475.811491891,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.10\n"}
+,{"stream_name":"stdout","time":484.242842898,"data":"[MAPPO easy] it=490 steps=62720 eps=329 win10=0.60 death10=41.4% critic_loss=0.0008 ent=1.978 kl=0.0063 clip_frac=0.0%\n"}
+,{"stream_name":"stdout","time":484.242883291,"data":"[easy vs random] recent wins 20/20 | K/D 108.00\n"}
+,{"stream_name":"stdout","time":484.242890455,"data":"[easy vs self_play] recent wins 18/20 | K/D 2.08\n"}
+,{"stream_name":"stdout","time":484.24292402,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.06\n"}
+,{"stream_name":"stdout","time":484.242930299,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.11\n"}
+,{"stream_name":"stdout","time":493.808862577,"data":"[MAPPO easy] it=500 steps=64000 eps=333 win10=1.00 death10=1.9% critic_loss=0.0004 ent=2.228 kl=0.0078 clip_frac=8.5%\n"}
+,{"stream_name":"stdout","time":493.808893133,"data":"[easy vs random] recent wins 20/20 | K/D 95.18\n"}
+,{"stream_name":"stdout","time":493.80891543,"data":"[easy vs self_play] recent wins 18/20 | K/D 2.08\n"}
+,{"stream_name":"stdout","time":493.808921708,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.06\n"}
+,{"stream_name":"stdout","time":493.808926815,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.11\n"}
+,{"stream_name":"stdout","time":502.450243769,"data":"[MAPPO easy] it=510 steps=65280 eps=345 win10=0.70 death10=50.5% critic_loss=4.6229 ent=0.681 kl=0.0106 clip_frac=7.3%\n"}
+,{"stream_name":"stdout","time":502.450286087,"data":"[easy vs random] recent wins 20/20 | K/D 134.83\n"}
+,{"stream_name":"stdout","time":502.450290368,"data":"[easy vs self_play] recent wins 18/20 | K/D 2.23\n"}
+,{"stream_name":"stdout","time":502.450293596,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.07\n"}
+,{"stream_name":"stdout","time":502.450296561,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.11\n"}
+,{"stream_name":"stdout","time":509.361027969,"data":"[MAPPO easy] it=520 steps=66560 eps=350 win10=0.60 death10=47.4% critic_loss=1.1061 ent=1.538 kl=0.0120 clip_frac=15.6%\n"}
+,{"stream_name":"stdout","time":509.361064962,"data":"[easy vs random] recent wins 20/20 | K/D 147.09\n"}
+,{"stream_name":"stdout","time":509.361084008,"data":"[easy vs self_play] recent wins 18/20 | K/D 2.46\n"}
+,{"stream_name":"stdout","time":509.361089123,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.08\n"}
+,{"stream_name":"stdout","time":509.361094124,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.11\n"}
+,{"stream_name":"stdout","time":516.282034789,"data":"[easy self-play] snapshot at step 67584; pool size 3\n"}
+,{"stream_name":"stdout","time":518.301038032,"data":"[MAPPO easy] it=530 steps=67840 eps=361 win10=0.80 death10=41.4% critic_loss=3.5374 ent=0.683 kl=0.0020 clip_frac=2.3%\n"}
+,{"stream_name":"stdout","time":518.301074923,"data":"[easy vs random] recent wins 20/20 | K/D 231.14\n"}
+,{"stream_name":"stdout","time":518.301094415,"data":"[easy vs self_play] recent wins 18/20 | K/D 2.22\n"}
+,{"stream_name":"stdout","time":518.301100112,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.08\n"}
+,{"stream_name":"stdout","time":518.301104904,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.13\n"}
+,{"stream_name":"stdout","time":527.041548759,"data":"[MAPPO easy] it=540 steps=69120 eps=375 win10=0.60 death10=52.3% critic_loss=3.6561 ent=1.017 kl=0.0055 clip_frac=5.6%\n"}
+,{"stream_name":"stdout","time":527.041580814,"data":"[easy vs random] recent wins 20/20 | K/D 404.50\n"}
+,{"stream_name":"stdout","time":527.041587489,"data":"[easy vs self_play] recent wins 18/20 | K/D 2.01\n"}
+,{"stream_name":"stdout","time":527.041592268,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.09\n"}
+,{"stream_name":"stdout","time":527.04159658,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.14\n"}
+,{"stream_name":"stdout","time":535.912860746,"data":"[MAPPO easy] it=550 steps=70400 eps=381 win10=0.80 death10=47.8% critic_loss=3.8127 ent=0.990 kl=0.0034 clip_frac=4.0%\n"}
+,{"stream_name":"stdout","time":535.912923488,"data":"[easy vs random] recent wins 20/20 | K/D 404.75\n"}
+,{"stream_name":"stdout","time":535.912931901,"data":"[easy vs self_play] recent wins 20/20 | K/D 2.07\n"}
+,{"stream_name":"stdout","time":535.912954653,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.10\n"}
+,{"stream_name":"stdout","time":535.912960402,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.14\n"}
+,{"stream_name":"stdout","time":542.765251381,"data":"[MAPPO easy] it=560 steps=71680 eps=385 win10=0.80 death10=55.3% critic_loss=0.0012 ent=2.143 kl=0.0131 clip_frac=18.8%\n"}
+,{"stream_name":"stdout","time":542.765287766,"data":"[easy vs random] recent wins 20/20 | K/D 539.67\n"}
+,{"stream_name":"stdout","time":542.765292839,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.87\n"}
+,{"stream_name":"stdout","time":542.765296439,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.10\n"}
+,{"stream_name":"stdout","time":542.765299994,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.14\n"}
+,{"stream_name":"stdout","time":552.181076548,"data":"[MAPPO easy] it=570 steps=72960 eps=405 win10=0.40 death10=66.7% critic_loss=2.8155 ent=0.868 kl=0.0048 clip_frac=6.6%\n"}
+,{"stream_name":"stdout","time":552.181110371,"data":"[easy vs random] recent wins 20/20 | K/D 809.50\n"}
+,{"stream_name":"stdout","time":552.181116136,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.66\n"}
+,{"stream_name":"stdout","time":552.181120451,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.15\n"}
+,{"stream_name":"stdout","time":552.181124874,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":559.175961289,"data":"[MAPPO easy] it=580 steps=74240 eps=411 win10=0.30 death10=81.1% critic_loss=4.3658 ent=0.979 kl=0.0105 clip_frac=14.7%\n"}
+,{"stream_name":"stdout","time":559.175991993,"data":"[easy vs random] recent wins 20/20 | K/D 809.50\n"}
+,{"stream_name":"stdout","time":559.175998129,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.59\n"}
+,{"stream_name":"stdout","time":559.1760031,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":559.176008511,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":568.187339458,"data":"[MAPPO easy] it=590 steps=75520 eps=416 win10=0.50 death10=64.4% critic_loss=2.5456 ent=1.251 kl=0.0099 clip_frac=10.7%\n"}
+,{"stream_name":"stdout","time":568.187380378,"data":"[easy vs random] recent wins 20/20 | K/D 539.33\n"}
+,{"stream_name":"stdout","time":568.187387595,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.51\n"}
+,{"stream_name":"stdout","time":568.187393199,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":568.187398536,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":570.281768786,"data":"[easy self-play] snapshot at step 75776; pool size 3\n"}
+,{"stream_name":"stdout","time":578.351664317,"data":"[MAPPO easy] it=600 steps=76800 eps=426 win10=0.70 death10=38.4% critic_loss=1.7296 ent=1.515 kl=0.0061 clip_frac=5.3%\n"}
+,{"stream_name":"stdout","time":578.351701795,"data":"[easy vs random] recent wins 20/20 | K/D 269.50\n"}
+,{"stream_name":"stdout","time":578.351707968,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.46\n"}
+,{"stream_name":"stdout","time":578.351712499,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":578.351716777,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":586.839153825,"data":"[MAPPO easy] it=610 steps=78080 eps=434 win10=0.70 death10=45.6% critic_loss=2.4184 ent=1.224 kl=0.0131 clip_frac=8.7%\n"}
+,{"stream_name":"stdout","time":586.839193444,"data":"[easy vs random] recent wins 20/20 | K/D 161.60\n"}
+,{"stream_name":"stdout","time":586.839199715,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.39\n"}
+,{"stream_name":"stdout","time":586.839220808,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":586.839224849,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":595.455019689,"data":"[MAPPO easy] it=620 steps=79360 eps=446 win10=0.90 death10=47.8% critic_loss=3.3201 ent=0.758 kl=0.0054 clip_frac=7.7%\n"}
+,{"stream_name":"stdout","time":595.455054901,"data":"[easy vs random] recent wins 20/20 | K/D 134.75\n"}
+,{"stream_name":"stdout","time":595.455061477,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.38\n"}
+,{"stream_name":"stdout","time":595.455066141,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":595.455070644,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":603.53011647,"data":"[MAPPO easy] it=630 steps=80640 eps=452 win10=1.00 death10=41.4% critic_loss=1.9992 ent=1.448 kl=0.0067 clip_frac=8.1%\n"}
+,{"stream_name":"stdout","time":603.53017813,"data":"[easy vs random] recent wins 20/20 | K/D 115.57\n"}
+,{"stream_name":"stdout","time":603.530184947,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.39\n"}
+,{"stream_name":"stdout","time":603.530190512,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":603.530195552,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":612.013302839,"data":"[MAPPO easy] it=640 steps=81920 eps=464 win10=0.60 death10=46.8% critic_loss=3.4384 ent=1.126 kl=0.0060 clip_frac=8.7%\n"}
+,{"stream_name":"stdout","time":612.013329502,"data":"[easy vs random] recent wins 20/20 | K/D 147.09\n"}
+,{"stream_name":"stdout","time":612.013335318,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.38\n"}
+,{"stream_name":"stdout","time":612.013340233,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":612.013344905,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":620.099414866,"data":"[MAPPO easy] it=650 steps=83200 eps=470 win10=0.80 death10=50.9% critic_loss=2.1883 ent=1.412 kl=0.0138 clip_frac=15.4%\n"}
+,{"stream_name":"stdout","time":620.099455071,"data":"[easy vs random] recent wins 20/20 | K/D 147.18\n"}
+,{"stream_name":"stdout","time":620.099461408,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.34\n"}
+,{"stream_name":"stdout","time":620.09946663,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":620.099471199,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.16\n"}
+,{"stream_name":"stdout","time":624.81773872,"data":"[easy self-play] snapshot at step 83968; pool size 3\n"}
+,{"stream_name":"stdout","time":628.26671791,"data":"[MAPPO easy] it=660 steps=84480 eps=479 win10=0.70 death10=54.4% critic_loss=0.0006 ent=2.226 kl=0.0088 clip_frac=14.1%\n"}
+,{"stream_name":"stdout","time":628.266776901,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":628.266785442,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.42\n"}
+,{"stream_name":"stdout","time":628.266791062,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":628.266796205,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":636.958018592,"data":"[MAPPO easy] it=670 steps=85760 eps=481 win10=0.60 death10=57.2% critic_loss=0.0003 ent=2.102 kl=0.0082 clip_frac=9.5%\n"}
+,{"stream_name":"stdout","time":636.958058459,"data":"[easy vs random] recent wins 20/20 | K/D 231.29\n"}
+,{"stream_name":"stdout","time":636.958082332,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.42\n"}
+,{"stream_name":"stdout","time":636.958087026,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":636.958091017,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":645.435522636,"data":"[MAPPO easy] it=680 steps=87040 eps=491 win10=0.60 death10=39.6% critic_loss=5.9796 ent=0.484 kl=0.0107 clip_frac=9.9%\n"}
+,{"stream_name":"stdout","time":645.435565132,"data":"[easy vs random] recent wins 20/20 | K/D 231.14\n"}
+,{"stream_name":"stdout","time":645.435569941,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":645.435575002,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":645.435582394,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":653.506983218,"data":"[MAPPO easy] it=690 steps=88320 eps=500 win10=0.60 death10=63.3% critic_loss=1.7108 ent=1.671 kl=0.0027 clip_frac=3.1%\n"}
+,{"stream_name":"stdout","time":653.50701942,"data":"[easy vs random] recent wins 20/20 | K/D 269.67\n"}
+,{"stream_name":"stdout","time":653.50702517,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":653.507029163,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":653.507032934,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":662.430121601,"data":"[MAPPO easy] it=700 steps=89600 eps=514 win10=0.80 death10=40.5% critic_loss=0.0005 ent=2.195 kl=0.0110 clip_frac=14.1%\n"}
+,{"stream_name":"stdout","time":662.430160756,"data":"[easy vs random] recent wins 20/20 | K/D 231.14\n"}
+,{"stream_name":"stdout","time":662.430166065,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":662.430170917,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":662.430175527,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":670.967493423,"data":"[MAPPO easy] it=710 steps=90880 eps=525 win10=0.70 death10=43.7% critic_loss=2.4729 ent=1.245 kl=0.0097 clip_frac=9.5%\n"}
+,{"stream_name":"stdout","time":670.967542015,"data":"[easy vs random] recent wins 20/20 | K/D 179.89\n"}
+,{"stream_name":"stdout","time":670.967548918,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.15\n"}
+,{"stream_name":"stdout","time":670.967554012,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":670.96755894,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":678.227153748,"data":"[easy self-play] snapshot at step 92160; pool size 3\n"}
+,{"stream_name":"stdout","time":678.227192632,"data":"[MAPPO easy] it=720 steps=92160 eps=532 win10=0.60 death10=61.9% critic_loss=3.4192 ent=1.091 kl=0.0137 clip_frac=15.4%\n"}
+,{"stream_name":"stdout","time":678.227199099,"data":"[easy vs random] recent wins 20/20 | K/D 179.89\n"}
+,{"stream_name":"stdout","time":678.227203821,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.14\n"}
+,{"stream_name":"stdout","time":678.227208452,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":678.227213355,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":685.485274716,"data":"[MAPPO easy] it=730 steps=93440 eps=538 win10=0.50 death10=81.0% critic_loss=3.6541 ent=1.009 kl=0.0057 clip_frac=7.9%\n"}
+,{"stream_name":"stdout","time":685.48531577,"data":"[easy vs random] recent wins 20/20 | K/D 179.89\n"}
+,{"stream_name":"stdout","time":685.485341028,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":685.485345636,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":685.485349388,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":693.086795462,"data":"[MAPPO easy] it=740 steps=94720 eps=549 win10=0.50 death10=67.0% critic_loss=1.6271 ent=1.758 kl=0.0033 clip_frac=1.2%\n"}
+,{"stream_name":"stdout","time":693.086824485,"data":"[easy vs random] recent wins 20/20 | K/D 202.38\n"}
+,{"stream_name":"stdout","time":693.086829644,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.13\n"}
+,{"stream_name":"stdout","time":693.086833658,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":693.086837778,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":701.748700353,"data":"[MAPPO easy] it=750 steps=96000 eps=564 win10=0.70 death10=43.7% critic_loss=0.0022 ent=1.904 kl=0.0165 clip_frac=28.9%\n"}
+,{"stream_name":"stdout","time":701.74874352,"data":"[easy vs random] recent wins 20/20 | K/D 202.38\n"}
+,{"stream_name":"stdout","time":701.74875094,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.16\n"}
+,{"stream_name":"stdout","time":701.748756574,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":701.748761394,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.17\n"}
+,{"stream_name":"stdout","time":710.803765012,"data":"[MAPPO easy] it=760 steps=97280 eps=580 win10=0.60 death10=51.2% critic_loss=4.0069 ent=0.581 kl=0.0047 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":710.803806143,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":710.803812242,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.21\n"}
+,{"stream_name":"stdout","time":710.803817425,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":710.803822353,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":719.227888521,"data":"[MAPPO easy] it=770 steps=98560 eps=586 win10=0.90 death10=44.8% critic_loss=1.8115 ent=1.231 kl=0.0097 clip_frac=10.9%\n"}
+,{"stream_name":"stdout","time":719.227936859,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":719.227948772,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.38\n"}
+,{"stream_name":"stdout","time":719.227951841,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":719.227955148,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":727.688145006,"data":"[MAPPO easy] it=780 steps=99840 eps=596 win10=0.70 death10=61.0% critic_loss=0.0017 ent=2.234 kl=0.0088 clip_frac=12.5%\n"}
+,{"stream_name":"stdout","time":727.688172287,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":727.688178847,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.51\n"}
+,{"stream_name":"stdout","time":727.688183964,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":727.688188369,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.19\n"}
+,{"stream_name":"stdout","time":730.891448106,"data":"[easy self-play] snapshot at step 100352; pool size 3\n"}
+,{"stream_name":"stdout","time":735.469666472,"data":"[MAPPO easy] it=790 steps=101120 eps=600 win10=0.80 death10=68.6% critic_loss=0.0006 ent=2.281 kl=0.0021 clip_frac=0.7%\n"}
+,{"stream_name":"stdout","time":735.469706412,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":735.469728033,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.59\n"}
+,{"stream_name":"stdout","time":735.469732329,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":735.469735971,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":743.911645706,"data":"[MAPPO easy] it=800 steps=102400 eps=607 win10=0.80 death10=50.0% critic_loss=0.0012 ent=2.303 kl=0.0090 clip_frac=15.2%\n"}
+,{"stream_name":"stdout","time":743.911680877,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":743.911686323,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.63\n"}
+,{"stream_name":"stdout","time":743.911690607,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.18\n"}
+,{"stream_name":"stdout","time":743.91169448,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":753.637946553,"data":"[MAPPO easy] it=810 steps=103680 eps=626 win10=0.90 death10=34.8% critic_loss=3.2290 ent=0.710 kl=0.0084 clip_frac=6.6%\n"}
+,{"stream_name":"stdout","time":753.637987588,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":753.637993256,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.63\n"}
+,{"stream_name":"stdout","time":753.637997156,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.19\n"}
+,{"stream_name":"stdout","time":753.63800114,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":763.173116467,"data":"[MAPPO easy] it=820 steps=104960 eps=638 win10=0.90 death10=38.1% critic_loss=1.5266 ent=1.520 kl=0.0104 clip_frac=9.7%\n"}
+,{"stream_name":"stdout","time":763.173156495,"data":"[easy vs random] recent wins 20/20 | K/D 405.00\n"}
+,{"stream_name":"stdout","time":763.173164637,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":763.173167564,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.19\n"}
+,{"stream_name":"stdout","time":763.173182573,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":771.575093436,"data":"[MAPPO easy] it=830 steps=106240 eps=649 win10=0.70 death10=50.6% critic_loss=3.5858 ent=0.678 kl=0.0062 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":771.57513059,"data":"[easy vs random] recent wins 20/20 | K/D 810.00\n"}
+,{"stream_name":"stdout","time":771.575137155,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.50\n"}
+,{"stream_name":"stdout","time":771.575142016,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":771.575146908,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":779.90771074,"data":"[MAPPO easy] it=840 steps=107520 eps=661 win10=0.60 death10=46.5% critic_loss=2.5722 ent=0.630 kl=0.0018 clip_frac=1.9%\n"}
+,{"stream_name":"stdout","time":779.907751079,"data":"[easy vs random] recent wins 20/20 | K/D 540.00\n"}
+,{"stream_name":"stdout","time":779.907755864,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.52\n"}
+,{"stream_name":"stdout","time":779.90775877,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":779.90776236,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":785.379721667,"data":"[easy self-play] snapshot at step 108544; pool size 3\n"}
+,{"stream_name":"stdout","time":787.018400984,"data":"[MAPPO easy] it=850 steps=108800 eps=667 win10=0.30 death10=69.4% critic_loss=3.4231 ent=0.650 kl=0.0025 clip_frac=2.5%\n"}
+,{"stream_name":"stdout","time":787.018454851,"data":"[easy vs random] recent wins 20/20 | K/D 540.00\n"}
+,{"stream_name":"stdout","time":787.01846151,"data":"[easy vs self_play] recent wins 17/20 | K/D 1.44\n"}
+,{"stream_name":"stdout","time":787.018466353,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":787.01847011,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":796.11960931,"data":"[MAPPO easy] it=860 steps=110080 eps=671 win10=0.50 death10=56.8% critic_loss=0.6221 ent=1.950 kl=0.0009 clip_frac=1.0%\n"}
+,{"stream_name":"stdout","time":796.119638505,"data":"[easy vs random] recent wins 20/20 | K/D 405.00\n"}
+,{"stream_name":"stdout","time":796.11964728,"data":"[easy vs self_play] recent wins 17/20 | K/D 1.50\n"}
+,{"stream_name":"stdout","time":796.119649895,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":796.119652486,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":804.499261059,"data":"[MAPPO easy] it=870 steps=111360 eps=683 win10=0.40 death10=60.2% critic_loss=0.0004 ent=2.123 kl=0.0115 clip_frac=15.9%\n"}
+,{"stream_name":"stdout","time":804.499304414,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":804.499313833,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.33\n"}
+,{"stream_name":"stdout","time":804.499317078,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":804.499320291,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":813.169137445,"data":"[MAPPO easy] it=880 steps=112640 eps=695 win10=0.70 death10=43.3% critic_loss=0.0011 ent=2.153 kl=0.0086 clip_frac=12.9%\n"}
+,{"stream_name":"stdout","time":813.169176653,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":813.169185228,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.33\n"}
+,{"stream_name":"stdout","time":813.169194924,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":813.1692144,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":820.247370694,"data":"[MAPPO easy] it=890 steps=113920 eps=701 win10=0.70 death10=44.8% critic_loss=0.0008 ent=1.775 kl=0.0051 clip_frac=4.9%\n"}
+,{"stream_name":"stdout","time":820.247417993,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":820.247423736,"data":"[easy vs self_play] recent wins 14/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":820.24744212,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":820.247446768,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":829.024685806,"data":"[MAPPO easy] it=900 steps=115200 eps=713 win10=0.60 death10=51.5% critic_loss=3.7885 ent=0.552 kl=0.0031 clip_frac=3.4%\n"}
+,{"stream_name":"stdout","time":829.024716136,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":829.024722566,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":829.024728156,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":829.024745548,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":838.642751469,"data":"[MAPPO easy] it=910 steps=116480 eps=722 win10=0.90 death10=10.1% critic_loss=0.0007 ent=1.895 kl=0.0142 clip_frac=23.2%\n"}
+,{"stream_name":"stdout","time":838.642794526,"data":"[easy vs random] recent wins 20/20 | K/D 405.00\n"}
+,{"stream_name":"stdout","time":838.642834847,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":838.642839205,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":838.642843276,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":840.26854615,"data":"[easy self-play] snapshot at step 116736; pool size 3\n"}
+,{"stream_name":"stdout","time":846.842518536,"data":"[MAPPO easy] it=920 steps=117760 eps=731 win10=0.80 death10=34.0% critic_loss=0.0089 ent=1.728 kl=0.0133 clip_frac=20.3%\n"}
+,{"stream_name":"stdout","time":846.842557724,"data":"[easy vs random] recent wins 20/20 | K/D 810.00\n"}
+,{"stream_name":"stdout","time":846.842563664,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.19\n"}
+,{"stream_name":"stdout","time":846.842568105,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":846.842572381,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":856.054942126,"data":"[MAPPO easy] it=930 steps=119040 eps=751 win10=0.60 death10=45.8% critic_loss=3.0554 ent=0.783 kl=0.0190 clip_frac=8.9%\n"}
+,{"stream_name":"stdout","time":856.054974386,"data":"[easy vs random] recent wins 20/20 | K/D 1620.00\n"}
+,{"stream_name":"stdout","time":856.05497852,"data":"[easy vs self_play] recent wins 14/20 | K/D 1.15\n"}
+,{"stream_name":"stdout","time":856.054981971,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":856.054989487,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":863.673153489,"data":"[MAPPO easy] it=940 steps=120320 eps=762 win10=0.40 death10=66.8% critic_loss=0.0025 ent=1.233 kl=0.0184 clip_frac=27.3%\n"}
+,{"stream_name":"stdout","time":863.673185675,"data":"[easy vs random] recent wins 20/20 | K/D 1620.00\n"}
+,{"stream_name":"stdout","time":863.673190386,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":863.673194235,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":863.673198094,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":872.26524597,"data":"[MAPPO easy] it=950 steps=121600 eps=776 win10=0.50 death10=61.1% critic_loss=2.5359 ent=0.949 kl=0.0088 clip_frac=6.6%\n"}
+,{"stream_name":"stdout","time":872.265284083,"data":"[easy vs random] recent wins 20/20 | K/D 405.00\n"}
+,{"stream_name":"stdout","time":872.265292735,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":872.265298781,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":872.265315239,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":881.367988458,"data":"[MAPPO easy] it=960 steps=122880 eps=791 win10=0.80 death10=33.6% critic_loss=0.1412 ent=1.334 kl=0.0070 clip_frac=8.7%\n"}
+,{"stream_name":"stdout","time":881.368029468,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":881.368035874,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":881.36804041,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":881.368044636,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":888.983489722,"data":"[MAPPO easy] it=970 steps=124160 eps=794 win10=0.70 death10=43.3% critic_loss=0.0005 ent=1.503 kl=0.0301 clip_frac=39.8%\n"}
+,{"stream_name":"stdout","time":888.983529867,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":888.983553198,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.24\n"}
+,{"stream_name":"stdout","time":888.983557209,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":888.98356249,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":893.486015497,"data":"[easy self-play] snapshot at step 124928; pool size 3\n"}
+,{"stream_name":"stdout","time":897.167707581,"data":"[MAPPO easy] it=980 steps=125440 eps=805 win10=0.70 death10=45.7% critic_loss=4.0820 ent=0.836 kl=0.0059 clip_frac=7.5%\n"}
+,{"stream_name":"stdout","time":897.167734635,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":897.16773949,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.14\n"}
+,{"stream_name":"stdout","time":897.167743313,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":897.167746617,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":906.627625715,"data":"[MAPPO easy] it=990 steps=126720 eps=831 win10=0.50 death10=50.2% critic_loss=2.6221 ent=0.792 kl=0.0052 clip_frac=5.7%\n"}
+,{"stream_name":"stdout","time":906.627669917,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":906.627676924,"data":"[easy vs self_play] recent wins 11/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":906.627682104,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":906.627687153,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":916.502777634,"data":"[MAPPO easy] it=1000 steps=128000 eps=849 win10=0.50 death10=54.6% critic_loss=4.0705 ent=0.877 kl=0.0062 clip_frac=7.8%\n"}
+,{"stream_name":"stdout","time":916.502814627,"data":"[easy vs random] recent wins 20/20 | K/D 404.75\n"}
+,{"stream_name":"stdout","time":916.502820953,"data":"[easy vs self_play] recent wins 11/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":916.502825903,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":916.502830629,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":924.500294755,"data":"[MAPPO easy] it=1010 steps=129280 eps=862 win10=0.60 death10=63.5% critic_loss=3.5273 ent=1.207 kl=0.0040 clip_frac=4.1%\n"}
+,{"stream_name":"stdout","time":924.500332241,"data":"[easy vs random] recent wins 20/20 | K/D 404.75\n"}
+,{"stream_name":"stdout","time":924.500338209,"data":"[easy vs self_play] recent wins 11/20 | K/D 1.06\n"}
+,{"stream_name":"stdout","time":924.50034321,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":924.500348052,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":933.610467505,"data":"[MAPPO easy] it=1020 steps=130560 eps=873 win10=0.90 death10=25.8% critic_loss=0.0034 ent=1.817 kl=0.0106 clip_frac=10.9%\n"}
+,{"stream_name":"stdout","time":933.610500609,"data":"[easy vs random] recent wins 20/20 | K/D 539.67\n"}
+,{"stream_name":"stdout","time":933.610507171,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.19\n"}
+,{"stream_name":"stdout","time":933.610512074,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":933.610516806,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":941.775099331,"data":"[MAPPO easy] it=1030 steps=131840 eps=883 win10=0.80 death10=37.9% critic_loss=3.1581 ent=1.225 kl=0.0108 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":941.775162436,"data":"[easy vs random] recent wins 20/20 | K/D 809.50\n"}
+,{"stream_name":"stdout","time":941.775169224,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.34\n"}
+,{"stream_name":"stdout","time":941.775172916,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":941.775176615,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":952.091724522,"data":"[easy self-play] snapshot at step 133120; pool size 3\n"}
+,{"stream_name":"stdout","time":952.091756109,"data":"[MAPPO easy] it=1040 steps=133120 eps=906 win10=0.80 death10=31.4% critic_loss=3.3443 ent=0.771 kl=0.0025 clip_frac=3.0%\n"}
+,{"stream_name":"stdout","time":952.091760768,"data":"[easy vs random] recent wins 20/20 | K/D 162.00\n"}
+,{"stream_name":"stdout","time":952.091764401,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":952.091767877,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":952.0917713,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":961.909019509,"data":"[MAPPO easy] it=1050 steps=134400 eps=924 win10=0.80 death10=38.0% critic_loss=2.3135 ent=1.318 kl=0.0090 clip_frac=8.2%\n"}
+,{"stream_name":"stdout","time":961.909048851,"data":"[easy vs random] recent wins 20/20 | K/D 147.27\n"}
+,{"stream_name":"stdout","time":961.909054805,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":961.90905882,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":961.909062628,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":970.717709982,"data":"[MAPPO easy] it=1060 steps=135680 eps=935 win10=0.60 death10=57.9% critic_loss=4.5503 ent=0.685 kl=0.0071 clip_frac=7.5%\n"}
+,{"stream_name":"stdout","time":970.717736464,"data":"[easy vs random] recent wins 20/20 | K/D 161.90\n"}
+,{"stream_name":"stdout","time":970.71774961,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":970.717752674,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":970.717755273,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":980.556553622,"data":"[MAPPO easy] it=1070 steps=136960 eps=952 win10=1.00 death10=29.0% critic_loss=2.9838 ent=0.765 kl=0.0064 clip_frac=6.7%\n"}
+,{"stream_name":"stdout","time":980.556600365,"data":"[easy vs random] recent wins 20/20 | K/D 269.83\n"}
+,{"stream_name":"stdout","time":980.556604677,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":980.556607746,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":980.556610792,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":989.687543016,"data":"[MAPPO easy] it=1080 steps=138240 eps=971 win10=0.50 death10=55.4% critic_loss=4.8595 ent=0.590 kl=0.0113 clip_frac=10.4%\n"}
+,{"stream_name":"stdout","time":989.687581362,"data":"[easy vs random] recent wins 20/20 | K/D 323.80\n"}
+,{"stream_name":"stdout","time":989.687585237,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":989.687588152,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.28\n"}
+,{"stream_name":"stdout","time":989.687590969,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":999.838789154,"data":"[MAPPO easy] it=1090 steps=139520 eps=994 win10=0.80 death10=28.5% critic_loss=4.0224 ent=0.865 kl=0.0069 clip_frac=8.0%\n"}
+,{"stream_name":"stdout","time":999.838853546,"data":"[easy vs random] recent wins 20/20 | K/D 810.00\n"}
+,{"stream_name":"stdout","time":999.838859909,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.50\n"}
+,{"stream_name":"stdout","time":999.838863732,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":999.838867445,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1009.855064054,"data":"[MAPPO easy] it=1100 steps=140800 eps=1012 win10=0.70 death10=42.6% critic_loss=3.3635 ent=0.692 kl=0.0075 clip_frac=8.5%\n"}
+,{"stream_name":"stdout","time":1009.85509317,"data":"[easy vs random] recent wins 20/20 | K/D 405.00\n"}
+,{"stream_name":"stdout","time":1009.855097877,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.48\n"}
+,{"stream_name":"stdout","time":1009.855101929,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1009.855105794,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1013.853986156,"data":"[easy self-play] snapshot at step 141312; pool size 3\n"}
+,{"stream_name":"stdout","time":1019.740317774,"data":"[MAPPO easy] it=1110 steps=142080 eps=1036 win10=0.50 death10=50.2% critic_loss=1.9234 ent=0.920 kl=0.0041 clip_frac=3.8%\n"}
+,{"stream_name":"stdout","time":1019.740403221,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1019.740411457,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.48\n"}
+,{"stream_name":"stdout","time":1019.740416744,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1019.740421471,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.28\n"}
+,{"stream_name":"stdout","time":1027.573764804,"data":"[MAPPO easy] it=1120 steps=143360 eps=1044 win10=0.80 death10=42.6% critic_loss=0.0011 ent=2.000 kl=0.0226 clip_frac=32.8%\n"}
+,{"stream_name":"stdout","time":1027.573800582,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1027.573807164,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.56\n"}
+,{"stream_name":"stdout","time":1027.573811538,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1027.57381603,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.28\n"}
+,{"stream_name":"stdout","time":1037.170181598,"data":"[MAPPO easy] it=1130 steps=144640 eps=1064 win10=0.70 death10=38.9% critic_loss=3.3348 ent=0.829 kl=0.0071 clip_frac=7.8%\n"}
+,{"stream_name":"stdout","time":1037.170218952,"data":"[easy vs random] recent wins 20/20 | K/D 202.50\n"}
+,{"stream_name":"stdout","time":1037.170225199,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.75\n"}
+,{"stream_name":"stdout","time":1037.170229797,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1037.170234683,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.28\n"}
+,{"stream_name":"stdout","time":1047.40977602,"data":"[MAPPO easy] it=1140 steps=145920 eps=1086 win10=0.80 death10=43.0% critic_loss=3.9488 ent=0.459 kl=0.0066 clip_frac=8.6%\n"}
+,{"stream_name":"stdout","time":1047.409809651,"data":"[easy vs random] recent wins 20/20 | K/D 202.50\n"}
+,{"stream_name":"stdout","time":1047.409813447,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.84\n"}
+,{"stream_name":"stdout","time":1047.409816485,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1047.409819416,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1057.660515023,"data":"[MAPPO easy] it=1150 steps=147200 eps=1110 win10=0.60 death10=55.3% critic_loss=4.0929 ent=0.765 kl=0.0094 clip_frac=5.5%\n"}
+,{"stream_name":"stdout","time":1057.660572344,"data":"[easy vs random] recent wins 20/20 | K/D 1620.00\n"}
+,{"stream_name":"stdout","time":1057.660576765,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.89\n"}
+,{"stream_name":"stdout","time":1057.660579115,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1057.660581694,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.28\n"}
+,{"stream_name":"stdout","time":1067.096544944,"data":"[MAPPO easy] it=1160 steps=148480 eps=1130 win10=0.70 death10=34.7% critic_loss=4.4894 ent=0.570 kl=0.0035 clip_frac=2.6%\n"}
+,{"stream_name":"stdout","time":1067.096589174,"data":"[easy vs random] recent wins 20/20 | K/D 810.00\n"}
+,{"stream_name":"stdout","time":1067.096593815,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.87\n"}
+,{"stream_name":"stdout","time":1067.096611551,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1067.096616463,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.29\n"}
+,{"stream_name":"stdout","time":1075.102086283,"data":"[easy self-play] snapshot at step 149504; pool size 3\n"}
+,{"stream_name":"stdout","time":1077.160596401,"data":"[MAPPO easy] it=1170 steps=149760 eps=1153 win10=0.70 death10=45.6% critic_loss=4.1379 ent=0.556 kl=0.0080 clip_frac=9.8%\n"}
+,{"stream_name":"stdout","time":1077.160633021,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1077.160636585,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.82\n"}
+,{"stream_name":"stdout","time":1077.160639241,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1077.160641878,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.29\n"}
+,{"stream_name":"stdout","time":1087.112251494,"data":"[MAPPO easy] it=1180 steps=151040 eps=1180 win10=0.40 death10=69.6% critic_loss=1.6476 ent=0.453 kl=0.0094 clip_frac=8.6%\n"}
+,{"stream_name":"stdout","time":1087.112286337,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1087.112290659,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":1087.112294012,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1087.112297017,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1097.018661818,"data":"[MAPPO easy] it=1190 steps=152320 eps=1204 win10=0.80 death10=24.9% critic_loss=2.5744 ent=0.601 kl=0.0042 clip_frac=5.1%\n"}
+,{"stream_name":"stdout","time":1097.018704152,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1097.01870804,"data":"[easy vs self_play] recent wins 17/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":1097.018711074,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1097.018714029,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":1107.115930583,"data":"[MAPPO easy] it=1200 steps=153600 eps=1229 win10=0.50 death10=63.0% critic_loss=4.4540 ent=0.504 kl=0.0051 clip_frac=6.1%\n"}
+,{"stream_name":"stdout","time":1107.115979889,"data":"[easy vs random] recent wins 20/20 | K/D 405.00\n"}
+,{"stream_name":"stdout","time":1107.115984601,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.45\n"}
+,{"stream_name":"stdout","time":1107.115988145,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1107.115992812,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":1117.174154839,"data":"[MAPPO easy] it=1210 steps=154880 eps=1250 win10=0.70 death10=36.7% critic_loss=2.6725 ent=0.631 kl=0.0047 clip_frac=4.5%\n"}
+,{"stream_name":"stdout","time":1117.174192467,"data":"[easy vs random] recent wins 20/20 | K/D 810.00\n"}
+,{"stream_name":"stdout","time":1117.174197537,"data":"[easy vs self_play] recent wins 14/20 | K/D 1.27\n"}
+,{"stream_name":"stdout","time":1117.174201217,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1117.174204803,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":1126.432803996,"data":"[MAPPO easy] it=1220 steps=156160 eps=1264 win10=0.40 death10=60.1% critic_loss=4.1177 ent=1.430 kl=0.0027 clip_frac=2.9%\n"}
+,{"stream_name":"stdout","time":1126.43284375,"data":"[easy vs random] recent wins 20/20 | K/D 540.00\n"}
+,{"stream_name":"stdout","time":1126.432849978,"data":"[easy vs self_play] recent wins 11/20 | K/D 1.05\n"}
+,{"stream_name":"stdout","time":1126.432854683,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1126.432859382,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":1135.670574619,"data":"[MAPPO easy] it=1230 steps=157440 eps=1286 win10=0.50 death10=50.2% critic_loss=3.3559 ent=0.459 kl=0.0072 clip_frac=7.7%\n"}
+,{"stream_name":"stdout","time":1135.670618795,"data":"[easy vs random] recent wins 20/20 | K/D 540.00\n"}
+,{"stream_name":"stdout","time":1135.670623416,"data":"[easy vs self_play] recent wins 5/20 | K/D 0.78\n"}
+,{"stream_name":"stdout","time":1135.670626618,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":1135.670629824,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":1137.551678244,"data":"[easy self-play] snapshot at step 157696; pool size 3\n"}
+,{"stream_name":"stdout","time":1145.618018491,"data":"[MAPPO easy] it=1240 steps=158720 eps=1310 win10=0.70 death10=38.8% critic_loss=3.9200 ent=0.619 kl=0.0089 clip_frac=7.7%\n"}
+,{"stream_name":"stdout","time":1145.61806698,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":1145.618073134,"data":"[easy vs self_play] recent wins 4/20 | K/D 0.72\n"}
+,{"stream_name":"stdout","time":1145.618078061,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":1145.618082883,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1154.122000465,"data":"[MAPPO easy] it=1250 steps=160000 eps=1329 win10=0.20 death10=80.1% critic_loss=0.0649 ent=2.023 kl=0.0074 clip_frac=7.2%\n"}
+,{"stream_name":"stdout","time":1154.122028422,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":1154.122034045,"data":"[easy vs self_play] recent wins 3/20 | K/D 0.69\n"}
+,{"stream_name":"stdout","time":1154.122038082,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1154.12204264,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1161.861612243,"data":"[MAPPO easy] it=1260 steps=161280 eps=1343 win10=0.40 death10=60.1% critic_loss=3.7240 ent=0.986 kl=0.0031 clip_frac=3.4%\n"}
+,{"stream_name":"stdout","time":1161.861641666,"data":"[easy vs random] recent wins 20/20 | K/D 202.50\n"}
+,{"stream_name":"stdout","time":1161.861648285,"data":"[easy vs self_play] recent wins 5/20 | K/D 0.75\n"}
+,{"stream_name":"stdout","time":1161.861653181,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1161.861657795,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":1170.65000582,"data":"[MAPPO easy] it=1270 steps=162560 eps=1361 win10=0.70 death10=59.4% critic_loss=3.5785 ent=0.705 kl=0.0052 clip_frac=5.9%\n"}
+,{"stream_name":"stdout","time":1170.65004052,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1170.650045309,"data":"[easy vs self_play] recent wins 9/20 | K/D 0.94\n"}
+,{"stream_name":"stdout","time":1170.650048516,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":1170.650051712,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":1180.118689402,"data":"[MAPPO easy] it=1280 steps=163840 eps=1385 win10=0.80 death10=42.2% critic_loss=3.2573 ent=0.711 kl=0.0064 clip_frac=6.4%\n"}
+,{"stream_name":"stdout","time":1180.118724876,"data":"[easy vs random] recent wins 20/20 | K/D 810.00\n"}
+,{"stream_name":"stdout","time":1180.118754877,"data":"[easy vs self_play] recent wins 10/20 | K/D 0.97\n"}
+,{"stream_name":"stdout","time":1180.11875931,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1180.118763451,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1189.939596247,"data":"[MAPPO easy] it=1290 steps=165120 eps=1410 win10=0.60 death10=45.6% critic_loss=1.6077 ent=0.668 kl=0.0053 clip_frac=6.5%\n"}
+,{"stream_name":"stdout","time":1189.939625029,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":1189.939630075,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":1189.939633994,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1189.939637999,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1195.26974558,"data":"[easy self-play] snapshot at step 165888; pool size 3\n"}
+,{"stream_name":"stdout","time":1199.106792669,"data":"[MAPPO easy] it=1300 steps=166400 eps=1429 win10=0.80 death10=35.6% critic_loss=3.4307 ent=0.885 kl=0.0036 clip_frac=4.4%\n"}
+,{"stream_name":"stdout","time":1199.106835526,"data":"[easy vs random] recent wins 20/20 | K/D 180.00\n"}
+,{"stream_name":"stdout","time":1199.106842154,"data":"[easy vs self_play] recent wins 13/20 | K/D 1.10\n"}
+,{"stream_name":"stdout","time":1199.106847348,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1199.106852374,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1208.808262226,"data":"[MAPPO easy] it=1310 steps=167680 eps=1454 win10=0.90 death10=26.5% critic_loss=3.6283 ent=0.579 kl=0.0106 clip_frac=10.1%\n"}
+,{"stream_name":"stdout","time":1208.808300788,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":1208.808312415,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":1208.808315897,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1208.808319036,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1218.734257971,"data":"[MAPPO easy] it=1320 steps=168960 eps=1479 win10=0.80 death10=32.6% critic_loss=2.9959 ent=0.925 kl=0.0197 clip_frac=12.6%\n"}
+,{"stream_name":"stdout","time":1218.734300347,"data":"[easy vs random] recent wins 20/20 | K/D 162.00\n"}
+,{"stream_name":"stdout","time":1218.734308033,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.33\n"}
+,{"stream_name":"stdout","time":1218.734313082,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1218.734318164,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1228.53842481,"data":"[MAPPO easy] it=1330 steps=170240 eps=1504 win10=0.50 death10=62.0% critic_loss=1.3905 ent=1.079 kl=0.0415 clip_frac=12.8%\n"}
+,{"stream_name":"stdout","time":1228.538455242,"data":"[easy vs random] recent wins 20/20 | K/D 162.00\n"}
+,{"stream_name":"stdout","time":1228.538492572,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.52\n"}
+,{"stream_name":"stdout","time":1228.538498896,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1228.53850433,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.19\n"}
+,{"stream_name":"stdout","time":1238.316936822,"data":"[MAPPO easy] it=1340 steps=171520 eps=1522 win10=0.80 death10=35.4% critic_loss=0.0009 ent=1.984 kl=0.0129 clip_frac=19.5%\n"}
+,{"stream_name":"stdout","time":1238.316986089,"data":"[easy vs random] recent wins 20/20 | K/D 124.62\n"}
+,{"stream_name":"stdout","time":1238.316991641,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":1238.316995961,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1238.317000088,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1247.407675194,"data":"[MAPPO easy] it=1350 steps=172800 eps=1542 win10=0.60 death10=51.2% critic_loss=2.7087 ent=0.639 kl=0.0021 clip_frac=2.5%\n"}
+,{"stream_name":"stdout","time":1247.407711598,"data":"[easy vs random] recent wins 20/20 | K/D 101.25\n"}
+,{"stream_name":"stdout","time":1247.407718263,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.59\n"}
+,{"stream_name":"stdout","time":1247.407730863,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1247.407735088,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1256.960717067,"data":"[easy self-play] snapshot at step 174080; pool size 3\n"}
+,{"stream_name":"stdout","time":1256.960755677,"data":"[MAPPO easy] it=1360 steps=174080 eps=1565 win10=0.60 death10=43.6% critic_loss=3.9815 ent=0.765 kl=0.0117 clip_frac=9.5%\n"}
+,{"stream_name":"stdout","time":1256.960761951,"data":"[easy vs random] recent wins 20/20 | K/D 162.00\n"}
+,{"stream_name":"stdout","time":1256.960766792,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":1256.960771276,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1256.960776769,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1266.520731838,"data":"[MAPPO easy] it=1370 steps=175360 eps=1584 win10=0.60 death10=49.9% critic_loss=1.1923 ent=1.587 kl=0.0072 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":1266.520762782,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1266.520769765,"data":"[easy vs self_play] recent wins 17/20 | K/D 1.50\n"}
+,{"stream_name":"stdout","time":1266.520779416,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":1266.520783117,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":1274.811034629,"data":"[MAPPO easy] it=1380 steps=176640 eps=1602 win10=0.60 death10=61.4% critic_loss=4.4351 ent=0.441 kl=0.0054 clip_frac=5.1%\n"}
+,{"stream_name":"stdout","time":1274.811078014,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":1274.81108456,"data":"[easy vs self_play] recent wins 14/20 | K/D 1.30\n"}
+,{"stream_name":"stdout","time":1274.811089438,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1274.811112492,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":1283.973444883,"data":"[MAPPO easy] it=1390 steps=177920 eps=1622 win10=0.70 death10=57.8% critic_loss=3.9616 ent=0.599 kl=0.0038 clip_frac=4.6%\n"}
+,{"stream_name":"stdout","time":1283.973483423,"data":"[easy vs random] recent wins 20/20 | K/D 202.50\n"}
+,{"stream_name":"stdout","time":1283.973487013,"data":"[easy vs self_play] recent wins 14/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":1283.973489392,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1283.973491896,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":1293.313097575,"data":"[MAPPO easy] it=1400 steps=179200 eps=1645 win10=0.80 death10=36.8% critic_loss=3.7540 ent=0.788 kl=0.0064 clip_frac=6.6%\n"}
+,{"stream_name":"stdout","time":1293.31313308,"data":"[easy vs random] recent wins 20/20 | K/D 202.50\n"}
+,{"stream_name":"stdout","time":1293.313139171,"data":"[easy vs self_play] recent wins 15/20 | K/D 1.27\n"}
+,{"stream_name":"stdout","time":1293.313143251,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":1293.313147513,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":1303.269772051,"data":"[MAPPO easy] it=1410 steps=180480 eps=1673 win10=0.40 death10=71.1% critic_loss=2.1135 ent=0.689 kl=0.0075 clip_frac=9.2%\n"}
+,{"stream_name":"stdout","time":1303.269807398,"data":"[easy vs random] recent wins 20/20 | K/D 405.00\n"}
+,{"stream_name":"stdout","time":1303.269813724,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":1303.269818671,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1303.269824163,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.24\n"}
+,{"stream_name":"stdout","time":1313.405431022,"data":"[MAPPO easy] it=1420 steps=181760 eps=1702 win10=0.70 death10=36.7% critic_loss=2.9157 ent=0.738 kl=0.0064 clip_frac=5.9%\n"}
+,{"stream_name":"stdout","time":1313.405471206,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":1313.405477419,"data":"[easy vs self_play] recent wins 18/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":1313.405482179,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":1313.405486774,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":1317.565630059,"data":"[easy self-play] snapshot at step 182272; pool size 3\n"}
+,{"stream_name":"stdout","time":1323.743991807,"data":"[MAPPO easy] it=1430 steps=183040 eps=1726 win10=0.70 death10=52.8% critic_loss=3.3799 ent=0.703 kl=0.0070 clip_frac=6.0%\n"}
+,{"stream_name":"stdout","time":1323.74402902,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":1323.744034717,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.98\n"}
+,{"stream_name":"stdout","time":1323.744063916,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1323.744081018,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":1334.066787505,"data":"[MAPPO easy] it=1440 steps=184320 eps=1749 win10=0.70 death10=46.2% critic_loss=3.5799 ent=0.839 kl=0.0039 clip_frac=4.0%\n"}
+,{"stream_name":"stdout","time":1334.066841361,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":1334.066847925,"data":"[easy vs self_play] recent wins 20/20 | K/D 2.19\n"}
+,{"stream_name":"stdout","time":1334.066853187,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1334.066869867,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.22\n"}
+,{"stream_name":"stdout","time":1343.548844372,"data":"[MAPPO easy] it=1450 steps=185600 eps=1774 win10=0.40 death10=63.5% critic_loss=2.7440 ent=0.605 kl=0.0106 clip_frac=12.6%\n"}
+,{"stream_name":"stdout","time":1343.548889435,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":1343.54889598,"data":"[easy vs self_play] recent wins 20/20 | K/D 2.12\n"}
+,{"stream_name":"stdout","time":1343.548917493,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1343.548922586,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1351.956331557,"data":"[MAPPO easy] it=1460 steps=186880 eps=1791 win10=0.70 death10=47.8% critic_loss=2.8574 ent=1.017 kl=0.0067 clip_frac=10.5%\n"}
+,{"stream_name":"stdout","time":1351.956362067,"data":"[easy vs random] recent wins 20/20 | K/D 202.50\n"}
+,{"stream_name":"stdout","time":1351.956367819,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.89\n"}
+,{"stream_name":"stdout","time":1351.956372067,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.20\n"}
+,{"stream_name":"stdout","time":1351.956376192,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1361.636712468,"data":"[MAPPO easy] it=1470 steps=188160 eps=1817 win10=0.30 death10=70.0% critic_loss=3.9366 ent=0.728 kl=0.0126 clip_frac=6.5%\n"}
+,{"stream_name":"stdout","time":1361.636745653,"data":"[easy vs random] recent wins 20/20 | K/D 180.00\n"}
+,{"stream_name":"stdout","time":1361.636750753,"data":"[easy vs self_play] recent wins 17/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":1361.636755228,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1361.636759282,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1371.726251546,"data":"[MAPPO easy] it=1480 steps=189440 eps=1844 win10=0.50 death10=59.5% critic_loss=3.1865 ent=0.535 kl=0.0058 clip_frac=7.4%\n"}
+,{"stream_name":"stdout","time":1371.726278748,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1371.726284488,"data":"[easy vs self_play] recent wins 17/20 | K/D 1.73\n"}
+,{"stream_name":"stdout","time":1371.726289336,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1371.726294167,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":1380.207162132,"data":"[easy self-play] snapshot at step 190464; pool size 3\n"}
+,{"stream_name":"stdout","time":1382.161820126,"data":"[MAPPO easy] it=1490 steps=190720 eps=1864 win10=1.00 death10=15.2% critic_loss=3.3257 ent=0.726 kl=0.0059 clip_frac=6.3%\n"}
+,{"stream_name":"stdout","time":1382.16186178,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":1382.161868327,"data":"[easy vs self_play] recent wins 17/20 | K/D 1.94\n"}
+,{"stream_name":"stdout","time":1382.161873031,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.21\n"}
+,{"stream_name":"stdout","time":1382.161877924,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":1392.120203506,"data":"[MAPPO easy] it=1500 steps=192000 eps=1890 win10=0.40 death10=66.7% critic_loss=2.9045 ent=0.471 kl=0.0056 clip_frac=5.5%\n"}
+,{"stream_name":"stdout","time":1392.120240576,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1392.120246638,"data":"[easy vs self_play] recent wins 19/20 | K/D 2.31\n"}
+,{"stream_name":"stdout","time":1392.120251567,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.23\n"}
+,{"stream_name":"stdout","time":1392.120275035,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1402.310828329,"data":"[MAPPO easy] it=1510 steps=193280 eps=1915 win10=0.70 death10=42.0% critic_loss=3.8990 ent=0.833 kl=0.0080 clip_frac=6.7%\n"}
+,{"stream_name":"stdout","time":1402.310856205,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":1402.310860979,"data":"[easy vs self_play] recent wins 20/20 | K/D 2.46\n"}
+,{"stream_name":"stdout","time":1402.310864491,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.25\n"}
+,{"stream_name":"stdout","time":1402.310868128,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.26\n"}
+,{"stream_name":"stdout","time":1410.661240695,"data":"[MAPPO easy] it=1520 steps=194560 eps=1933 win10=0.60 death10=50.0% critic_loss=3.1008 ent=0.764 kl=0.0131 clip_frac=8.0%\n"}
+,{"stream_name":"stdout","time":1410.661278191,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":1410.661283836,"data":"[easy vs self_play] recent wins 19/20 | K/D 2.16\n"}
+,{"stream_name":"stdout","time":1410.661287927,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1410.661292085,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1420.678485678,"data":"[MAPPO easy] it=1530 steps=195840 eps=1959 win10=0.80 death10=33.3% critic_loss=2.0032 ent=1.240 kl=0.0108 clip_frac=6.6%\n"}
+,{"stream_name":"stdout","time":1420.678533027,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":1420.678539705,"data":"[easy vs self_play] recent wins 19/20 | K/D 2.16\n"}
+,{"stream_name":"stdout","time":1420.67854409,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.28\n"}
+,{"stream_name":"stdout","time":1420.678548333,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.29\n"}
+,{"stream_name":"stdout","time":1429.96246227,"data":"[MAPPO easy] it=1540 steps=197120 eps=1977 win10=0.70 death10=45.6% critic_loss=1.2263 ent=1.502 kl=0.0133 clip_frac=10.5%\n"}
+,{"stream_name":"stdout","time":1429.962499088,"data":"[easy vs random] recent wins 20/20 | K/D 405.00\n"}
+,{"stream_name":"stdout","time":1429.962504666,"data":"[easy vs self_play] recent wins 19/20 | K/D 2.31\n"}
+,{"stream_name":"stdout","time":1429.962509033,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.30\n"}
+,{"stream_name":"stdout","time":1429.96251327,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.30\n"}
+,{"stream_name":"stdout","time":1439.805412171,"data":"[MAPPO easy] it=1550 steps=198400 eps=1994 win10=0.60 death10=43.2% critic_loss=0.0018 ent=2.074 kl=0.0171 clip_frac=18.8%\n"}
+,{"stream_name":"stdout","time":1439.805442848,"data":"[easy vs random] recent wins 20/20 | K/D 1620.00\n"}
+,{"stream_name":"stdout","time":1439.805449905,"data":"[easy vs self_play] recent wins 19/20 | K/D 2.31\n"}
+,{"stream_name":"stdout","time":1439.805454803,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.31\n"}
+,{"stream_name":"stdout","time":1439.805459382,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.30\n"}
+,{"stream_name":"stdout","time":1441.690337419,"data":"[easy self-play] snapshot at step 198656; pool size 3\n"}
+,{"stream_name":"stdout","time":1449.014344639,"data":"[MAPPO easy] it=1560 steps=199680 eps=2014 win10=0.70 death10=37.8% critic_loss=2.8401 ent=0.521 kl=0.0132 clip_frac=12.0%\n"}
+,{"stream_name":"stdout","time":1449.014385667,"data":"[easy vs random] recent wins 20/20 | K/D 539.67\n"}
+,{"stream_name":"stdout","time":1449.014392368,"data":"[easy vs self_play] recent wins 20/20 | K/D 2.68\n"}
+,{"stream_name":"stdout","time":1449.014414832,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.33\n"}
+,{"stream_name":"stdout","time":1449.014419216,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.31\n"}
+,{"stream_name":"stdout","time":1458.584369655,"data":"[MAPPO easy] it=1570 steps=200960 eps=2038 win10=0.70 death10=37.9% critic_loss=3.7464 ent=0.581 kl=0.0136 clip_frac=9.8%\n"}
+,{"stream_name":"stdout","time":1458.584432572,"data":"[easy vs random] recent wins 20/20 | K/D 810.00\n"}
+,{"stream_name":"stdout","time":1458.584439856,"data":"[easy vs self_play] recent wins 20/20 | K/D 2.30\n"}
+,{"stream_name":"stdout","time":1458.584444174,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.34\n"}
+,{"stream_name":"stdout","time":1458.584448465,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.31\n"}
+,{"stream_name":"stdout","time":1467.266762934,"data":"[MAPPO easy] it=1580 steps=202240 eps=2057 win10=0.50 death10=67.7% critic_loss=1.7956 ent=0.559 kl=0.0059 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":1467.266807755,"data":"[easy vs random] recent wins 20/20 | K/D 1620.00\n"}
+,{"stream_name":"stdout","time":1467.266827096,"data":"[easy vs self_play] recent wins 20/20 | K/D 2.15\n"}
+,{"stream_name":"stdout","time":1467.266832254,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.35\n"}
+,{"stream_name":"stdout","time":1467.266837162,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.32\n"}
+,{"stream_name":"stdout","time":1476.415733145,"data":"[MAPPO easy] it=1590 steps=203520 eps=2077 win10=0.60 death10=51.1% critic_loss=4.0184 ent=0.561 kl=0.0096 clip_frac=9.5%\n"}
+,{"stream_name":"stdout","time":1476.415762693,"data":"[easy vs random] recent wins 20/20 | K/D 810.00\n"}
+,{"stream_name":"stdout","time":1476.415770164,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.97\n"}
+,{"stream_name":"stdout","time":1476.415775038,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.34\n"}
+,{"stream_name":"stdout","time":1476.415779718,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.33\n"}
+,{"stream_name":"stdout","time":1486.105705748,"data":"[MAPPO easy] it=1600 steps=204800 eps=2099 win10=0.80 death10=37.8% critic_loss=4.1540 ent=0.557 kl=0.0098 clip_frac=9.6%\n"}
+,{"stream_name":"stdout","time":1486.105744883,"data":"[easy vs random] recent wins 20/20 | K/D 405.00\n"}
+,{"stream_name":"stdout","time":1486.105748844,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.85\n"}
+,{"stream_name":"stdout","time":1486.105751942,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.33\n"}
+,{"stream_name":"stdout","time":1486.105754875,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.32\n"}
+,{"stream_name":"stdout","time":1495.761670835,"data":"[MAPPO easy] it=1610 steps=206080 eps=2120 win10=0.60 death10=56.2% critic_loss=2.6714 ent=0.904 kl=0.0115 clip_frac=9.5%\n"}
+,{"stream_name":"stdout","time":1495.761712055,"data":"[easy vs random] recent wins 20/20 | K/D 270.00\n"}
+,{"stream_name":"stdout","time":1495.761729758,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.89\n"}
+,{"stream_name":"stdout","time":1495.761735408,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.32\n"}
+,{"stream_name":"stdout","time":1495.76174071,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.32\n"}
+,{"stream_name":"stdout","time":1501.630034052,"data":"[easy self-play] snapshot at step 206848; pool size 3\n"}
+,{"stream_name":"stdout","time":1505.641873194,"data":"[MAPPO easy] it=1620 steps=207360 eps=2130 win10=0.90 death10=34.7% critic_loss=0.4816 ent=1.607 kl=0.0145 clip_frac=21.0%\n"}
+,{"stream_name":"stdout","time":1505.641938635,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":1505.641946182,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.85\n"}
+,{"stream_name":"stdout","time":1505.641971299,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.32\n"}
+,{"stream_name":"stdout","time":1505.641974345,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.32\n"}
+,{"stream_name":"stdout","time":1513.857263719,"data":"[MAPPO easy] it=1630 steps=208640 eps=2140 win10=0.70 death10=63.0% critic_loss=3.3291 ent=0.914 kl=0.0055 clip_frac=5.4%\n"}
+,{"stream_name":"stdout","time":1513.85729257,"data":"[easy vs random] recent wins 20/20 | K/D 180.00\n"}
+,{"stream_name":"stdout","time":1513.85729762,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.73\n"}
+,{"stream_name":"stdout","time":1513.85730216,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.32\n"}
+,{"stream_name":"stdout","time":1513.857305495,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.31\n"}
+,{"stream_name":"stdout","time":1523.625615212,"data":"[MAPPO easy] it=1640 steps=209920 eps=2158 win10=0.80 death10=26.0% critic_loss=3.8341 ent=0.960 kl=0.0398 clip_frac=8.0%\n"}
+,{"stream_name":"stdout","time":1523.625654751,"data":"[easy vs random] recent wins 20/20 | K/D 202.50\n"}
+,{"stream_name":"stdout","time":1523.625660503,"data":"[easy vs self_play] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":1523.625664253,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.31\n"}
+,{"stream_name":"stdout","time":1523.625667917,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.29\n"}
+,{"stream_name":"stdout","time":1533.216154565,"data":"[MAPPO easy] it=1650 steps=211200 eps=2175 win10=0.70 death10=36.3% critic_loss=0.6805 ent=1.182 kl=0.0061 clip_frac=7.6%\n"}
+,{"stream_name":"stdout","time":1533.21619819,"data":"[easy vs random] recent wins 20/20 | K/D 202.50\n"}
+,{"stream_name":"stdout","time":1533.216204956,"data":"[easy vs self_play] recent wins 19/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":1533.216210232,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.30\n"}
+,{"stream_name":"stdout","time":1533.216214847,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.29\n"}
+,{"stream_name":"stdout","time":1542.25912968,"data":"[MAPPO easy] it=1660 steps=212480 eps=2183 win10=0.60 death10=49.3% critic_loss=0.2308 ent=1.251 kl=0.0086 clip_frac=10.7%\n"}
+,{"stream_name":"stdout","time":1542.259170099,"data":"[easy vs random] recent wins 20/20 | K/D 231.43\n"}
+,{"stream_name":"stdout","time":1542.259176899,"data":"[easy vs self_play] recent wins 17/20 | K/D 1.45\n"}
+,{"stream_name":"stdout","time":1542.259181802,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.29\n"}
+,{"stream_name":"stdout","time":1542.259186548,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.29\n"}
+,{"stream_name":"stdout","time":1552.477156786,"data":"[MAPPO easy] it=1670 steps=213760 eps=2199 win10=0.70 death10=43.2% critic_loss=0.5822 ent=2.019 kl=0.0083 clip_frac=10.7%\n"}
+,{"stream_name":"stdout","time":1552.477189442,"data":"[easy vs random] recent wins 20/20 | K/D 324.00\n"}
+,{"stream_name":"stdout","time":1552.477193499,"data":"[easy vs self_play] recent wins 16/20 | K/D 1.54\n"}
+,{"stream_name":"stdout","time":1552.477196644,"data":"[easy vs heur_aggressive] recent wins 0/20 | K/D 0.29\n"}
+,{"stream_name":"stdout","time":1552.477199744,"data":"[easy vs heur_zone] recent wins 0/20 | K/D 0.28\n"}
+,{"stream_name":"stdout","time":1553.489129537,"data":"MAPPO easy elapsed 1498.7 sec / steps 213888 (142.7 env steps/s)\n"}
+,{"stream_name":"stdout","time":1553.794895732,"data":"[hard] first training opponent: heur_zone\n"}
+,{"stream_name":"stdout","time":1563.11328221,"data":"[MAPPO hard] it=10 steps=1280 eps=23 win10=0.00 death10=100.0% critic_loss=0.0042 ent=2.847 kl=0.0077 clip_frac=9.8%\n"}
+,{"stream_name":"stdout","time":1563.11334921,"data":"[hard vs heur_aggressive] recent wins 0/11 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":1563.113354667,"data":"[hard vs heur_zone] recent wins 0/12 | K/D 0.00\n"}
+,{"stream_name":"stdout","time":1572.767817432,"data":"[MAPPO hard] it=20 steps=2560 eps=46 win10=0.00 death10=100.0% critic_loss=0.4402 ent=2.291 kl=0.0111 clip_frac=17.9%\n"}
+,{"stream_name":"stdout","time":1572.767869162,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":1572.767876906,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.01\n"}
+,{"stream_name":"stdout","time":1582.537816765,"data":"[MAPPO hard] it=30 steps=3840 eps=70 win10=0.00 death10=100.0% critic_loss=1.5385 ent=1.958 kl=0.0111 clip_frac=24.5%\n"}
+,{"stream_name":"stdout","time":1582.537847276,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.12\n"}
+,{"stream_name":"stdout","time":1582.537852912,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.13\n"}
+,{"stream_name":"stdout","time":1592.150794009,"data":"[MAPPO hard] it=40 steps=5120 eps=94 win10=0.00 death10=100.0% critic_loss=1.5603 ent=1.596 kl=0.0076 clip_frac=9.0%\n"}
+,{"stream_name":"stdout","time":1592.150832741,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.30\n"}
+,{"stream_name":"stdout","time":1592.150838841,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.27\n"}
+,{"stream_name":"stdout","time":1601.567370356,"data":"[MAPPO hard] it=50 steps=6400 eps=117 win10=0.00 death10=100.0% critic_loss=1.9787 ent=1.525 kl=0.0041 clip_frac=4.8%\n"}
+,{"stream_name":"stdout","time":1601.567405661,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.40\n"}
+,{"stream_name":"stdout","time":1601.567416949,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.40\n"}
+,{"stream_name":"stdout","time":1610.94342758,"data":"[MAPPO hard] it=60 steps=7680 eps=140 win10=0.00 death10=100.0% critic_loss=2.1450 ent=1.308 kl=0.0068 clip_frac=8.6%\n"}
+,{"stream_name":"stdout","time":1610.943472086,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.48\n"}
+,{"stream_name":"stdout","time":1610.94347637,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.46\n"}
+,{"stream_name":"stdout","time":1619.810985164,"data":"[MAPPO hard] it=70 steps=8960 eps=161 win10=0.00 death10=100.0% critic_loss=0.0140 ent=1.994 kl=0.0769 clip_frac=71.1%\n"}
+,{"stream_name":"stdout","time":1619.811014276,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.55\n"}
+,{"stream_name":"stdout","time":1619.811020356,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.52\n"}
+,{"stream_name":"stdout","time":1628.986388632,"data":"[MAPPO hard] it=80 steps=10240 eps=185 win10=0.00 death10=100.0% critic_loss=2.3951 ent=1.173 kl=0.0038 clip_frac=3.6%\n"}
+,{"stream_name":"stdout","time":1628.986429355,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.61\n"}
+,{"stream_name":"stdout","time":1628.986434623,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.57\n"}
+,{"stream_name":"stdout","time":1638.305295725,"data":"[MAPPO hard] it=90 steps=11520 eps=209 win10=0.00 death10=100.0% critic_loss=3.2055 ent=1.150 kl=0.0071 clip_frac=8.4%\n"}
+,{"stream_name":"stdout","time":1638.305341598,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.61\n"}
+,{"stream_name":"stdout","time":1638.30534636,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.59\n"}
+,{"stream_name":"stdout","time":1647.403995306,"data":"[MAPPO hard] it=100 steps=12800 eps=233 win10=0.00 death10=100.0% critic_loss=3.0371 ent=1.107 kl=0.0028 clip_frac=2.0%\n"}
+,{"stream_name":"stdout","time":1647.404035354,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.65\n"}
+,{"stream_name":"stdout","time":1647.404041254,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.60\n"}
+,{"stream_name":"stdout","time":1656.654978462,"data":"[MAPPO hard] it=110 steps=14080 eps=256 win10=0.00 death10=100.0% critic_loss=2.7139 ent=1.064 kl=0.0035 clip_frac=2.5%\n"}
+,{"stream_name":"stdout","time":1656.655006305,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.67\n"}
+,{"stream_name":"stdout","time":1656.655010757,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.62\n"}
+,{"stream_name":"stdout","time":1665.284443225,"data":"[MAPPO hard] it=120 steps=15360 eps=276 win10=0.00 death10=100.0% critic_loss=2.9944 ent=1.046 kl=0.0053 clip_frac=4.3%\n"}
+,{"stream_name":"stdout","time":1665.284485661,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.68\n"}
+,{"stream_name":"stdout","time":1665.284489289,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.66\n"}
+,{"stream_name":"stdout","time":1674.111570898,"data":"[MAPPO hard] it=130 steps=16640 eps=297 win10=0.00 death10=100.0% critic_loss=2.7631 ent=1.002 kl=0.0047 clip_frac=4.0%\n"}
+,{"stream_name":"stdout","time":1674.111607395,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.72\n"}
+,{"stream_name":"stdout","time":1674.111613132,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.66\n"}
+,{"stream_name":"stdout","time":1682.578304241,"data":"[MAPPO hard] it=140 steps=17920 eps=316 win10=0.00 death10=100.0% critic_loss=3.2660 ent=0.901 kl=0.0084 clip_frac=13.5%\n"}
+,{"stream_name":"stdout","time":1682.578364797,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.75\n"}
+,{"stream_name":"stdout","time":1682.57837188,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.67\n"}
+,{"stream_name":"stdout","time":1690.986683299,"data":"[MAPPO hard] it=150 steps=19200 eps=334 win10=0.00 death10=100.0% critic_loss=3.7505 ent=0.974 kl=0.0080 clip_frac=9.5%\n"}
+,{"stream_name":"stdout","time":1690.986710973,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.76\n"}
+,{"stream_name":"stdout","time":1690.986717662,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.73\n"}
+,{"stream_name":"stdout","time":1699.038657667,"data":"[MAPPO hard] it=160 steps=20480 eps=351 win10=0.00 death10=100.0% critic_loss=3.5162 ent=0.986 kl=0.0044 clip_frac=4.6%\n"}
+,{"stream_name":"stdout","time":1699.038695738,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.79\n"}
+,{"stream_name":"stdout","time":1699.038701949,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.77\n"}
+,{"stream_name":"stdout","time":1706.101833648,"data":"[MAPPO hard] it=170 steps=21760 eps=362 win10=0.00 death10=100.0% critic_loss=3.4445 ent=1.047 kl=0.0082 clip_frac=9.5%\n"}
+,{"stream_name":"stdout","time":1706.10187243,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.82\n"}
+,{"stream_name":"stdout","time":1706.101878761,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.79\n"}
+,{"stream_name":"stdout","time":1713.654039754,"data":"[MAPPO hard] it=180 steps=23040 eps=376 win10=0.00 death10=100.0% critic_loss=2.1487 ent=1.156 kl=0.0013 clip_frac=0.3%\n"}
+,{"stream_name":"stdout","time":1713.654077319,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.83\n"}
+,{"stream_name":"stdout","time":1713.654088748,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.78\n"}
+,{"stream_name":"stdout","time":1720.951743453,"data":"[MAPPO hard] it=190 steps=24320 eps=388 win10=0.00 death10=100.0% critic_loss=5.0744 ent=0.971 kl=0.0073 clip_frac=9.1%\n"}
+,{"stream_name":"stdout","time":1720.951794762,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.84\n"}
+,{"stream_name":"stdout","time":1720.951799275,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.80\n"}
+,{"stream_name":"stdout","time":1728.732251003,"data":"[MAPPO hard] it=200 steps=25600 eps=403 win10=0.00 death10=100.0% critic_loss=2.2078 ent=1.042 kl=0.0060 clip_frac=5.8%\n"}
+,{"stream_name":"stdout","time":1728.732288007,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.85\n"}
+,{"stream_name":"stdout","time":1728.73229352,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.80\n"}
+,{"stream_name":"stdout","time":1735.663169704,"data":"[MAPPO hard] it=210 steps=26880 eps=413 win10=0.00 death10=100.0% critic_loss=3.7563 ent=1.018 kl=0.0111 clip_frac=16.1%\n"}
+,{"stream_name":"stdout","time":1735.663205517,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.86\n"}
+,{"stream_name":"stdout","time":1735.663211086,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.79\n"}
+,{"stream_name":"stdout","time":1743.263885056,"data":"[MAPPO hard] it=220 steps=28160 eps=425 win10=0.00 death10=100.0% critic_loss=2.7829 ent=1.029 kl=0.0042 clip_frac=4.5%\n"}
+,{"stream_name":"stdout","time":1743.263943924,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.86\n"}
+,{"stream_name":"stdout","time":1743.263950763,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.81\n"}
+,{"stream_name":"stdout","time":1750.787566433,"data":"[MAPPO hard] it=230 steps=29440 eps=438 win10=0.00 death10=100.0% critic_loss=3.4953 ent=1.113 kl=0.0098 clip_frac=12.6%\n"}
+,{"stream_name":"stdout","time":1750.787611362,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.88\n"}
+,{"stream_name":"stdout","time":1750.787617533,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.83\n"}
+,{"stream_name":"stdout","time":1757.464439336,"data":"[MAPPO hard] it=240 steps=30720 eps=447 win10=0.00 death10=100.0% critic_loss=0.0797 ent=1.000 kl=0.0003 clip_frac=0.0%\n"}
+,{"stream_name":"stdout","time":1757.464482055,"data":"[hard vs heur_aggressive] recent wins 0/20 | K/D 0.90\n"}
+,{"stream_name":"stdout","time":1757.464495653,"data":"[hard vs heur_zone] recent wins 0/20 | K/D 0.84\n"}
+,{"stream_name":"stdout","time":1764.175508552,"data":"[MAPPO hard] it=250 steps=32000 eps=456 win10=0.40 death10=97.4% critic_loss=2.6053 ent=1.275 kl=0.0062 clip_frac=6.8%\n"}
+,{"stream_name":"stdout","time":1764.175542351,"data":"[hard vs heur_aggressive] recent wins 3/20 | K/D 0.95\n"}
+,{"stream_name":"stdout","time":1764.175549178,"data":"[hard vs heur_zone] recent wins 1/20 | K/D 0.86\n"}
+,{"stream_name":"stdout","time":1771.722083127,"data":"[MAPPO hard] it=260 steps=33280 eps=468 win10=0.50 death10=92.8% critic_loss=3.9981 ent=1.242 kl=0.0050 clip_frac=6.2%\n"}
+,{"stream_name":"stdout","time":1771.722121194,"data":"[hard vs heur_aggressive] recent wins 4/20 | K/D 0.96\n"}
+,{"stream_name":"stdout","time":1771.722128457,"data":"[hard vs heur_zone] recent wins 5/20 | K/D 0.96\n"}
+,{"stream_name":"stdout","time":1778.682134582,"data":"[MAPPO hard] it=270 steps=34560 eps=477 win10=0.80 death10=89.8% critic_loss=0.6201 ent=1.321 kl=0.0278 clip_frac=31.9%\n"}
+,{"stream_name":"stdout","time":1778.682186626,"data":"[hard vs heur_aggressive] recent wins 8/20 | K/D 1.00\n"}
+,{"stream_name":"stdout","time":1778.682193799,"data":"[hard vs heur_zone] recent wins 8/20 | K/D 1.01\n"}
+,{"stream_name":"stdout","time":1785.560150547,"data":"[MAPPO hard] it=280 steps=35840 eps=486 win10=0.50 death10=94.4% critic_loss=3.9043 ent=1.313 kl=0.0059 clip_frac=7.7%\n"}
+,{"stream_name":"stdout","time":1785.560192303,"data":"[hard vs heur_aggressive] recent wins 12/20 | K/D 1.03\n"}
+,{"stream_name":"stdout","time":1785.560198216,"data":"[hard vs heur_zone] recent wins 8/20 | K/D 1.02\n"}
+,{"stream_name":"stdout","time":1793.088326754,"data":"[MAPPO hard] it=290 steps=37120 eps=499 win10=1.00 death10=86.5% critic_loss=3.3303 ent=1.421 kl=0.0082 clip_frac=7.5%\n"}
+,{"stream_name":"stdout","time":1793.088371113,"data":"[hard vs heur_aggressive] recent wins 15/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":1793.088375418,"data":"[hard vs heur_zone] recent wins 12/20 | K/D 1.07\n"}
+,{"stream_name":"stdout","time":1799.935697056,"data":"[MAPPO hard] it=300 steps=38400 eps=508 win10=1.00 death10=84.1% critic_loss=0.0014 ent=1.969 kl=0.0605 clip_frac=68.4%\n"}
+,{"stream_name":"stdout","time":1799.935726478,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":1799.93573156,"data":"[hard vs heur_zone] recent wins 14/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":1805.952007356,"data":"[MAPPO hard] it=310 steps=39680 eps=514 win10=0.90 death10=92.5% critic_loss=0.0038 ent=1.649 kl=0.0400 clip_frac=38.3%\n"}
+,{"stream_name":"stdout","time":1805.952037666,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.10\n"}
+,{"stream_name":"stdout","time":1805.952043073,"data":"[hard vs heur_zone] recent wins 14/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":1812.944588447,"data":"[MAPPO hard] it=320 steps=40960 eps=524 win10=0.00 death10=99.8% critic_loss=0.0022 ent=1.671 kl=0.0240 clip_frac=48.4%\n"}
+,{"stream_name":"stdout","time":1812.944627631,"data":"[hard vs heur_aggressive] recent wins 13/20 | K/D 1.01\n"}
+,{"stream_name":"stdout","time":1812.944631211,"data":"[hard vs heur_zone] recent wins 12/20 | K/D 1.01\n"}
+,{"stream_name":"stdout","time":1819.806308175,"data":"[MAPPO hard] it=330 steps=42240 eps=534 win10=0.00 death10=100.0% critic_loss=3.9450 ent=1.144 kl=0.0082 clip_frac=8.9%\n"}
+,{"stream_name":"stdout","time":1819.806351135,"data":"[hard vs heur_aggressive] recent wins 9/20 | K/D 0.95\n"}
+,{"stream_name":"stdout","time":1819.806358447,"data":"[hard vs heur_zone] recent wins 10/20 | K/D 0.96\n"}
+,{"stream_name":"stdout","time":1825.712640911,"data":"[MAPPO hard] it=340 steps=43520 eps=539 win10=0.20 death10=97.3% critic_loss=0.0007 ent=1.494 kl=0.0233 clip_frac=51.2%\n"}
+,{"stream_name":"stdout","time":1825.712680858,"data":"[hard vs heur_aggressive] recent wins 7/20 | K/D 0.92\n"}
+,{"stream_name":"stdout","time":1825.712685049,"data":"[hard vs heur_zone] recent wins 9/20 | K/D 0.96\n"}
+,{"stream_name":"stdout","time":1831.61349505,"data":"[MAPPO hard] it=350 steps=44800 eps=544 win10=0.30 death10=94.7% critic_loss=0.5390 ent=1.456 kl=0.0067 clip_frac=2.9%\n"}
+,{"stream_name":"stdout","time":1831.613527375,"data":"[hard vs heur_aggressive] recent wins 5/20 | K/D 0.91\n"}
+,{"stream_name":"stdout","time":1831.613533765,"data":"[hard vs heur_zone] recent wins 7/20 | K/D 0.93\n"}
+,{"stream_name":"stdout","time":1837.848027177,"data":"[MAPPO hard] it=360 steps=46080 eps=550 win10=0.30 death10=96.3% critic_loss=1.6324 ent=1.021 kl=0.0082 clip_frac=12.4%\n"}
+,{"stream_name":"stdout","time":1837.848068597,"data":"[hard vs heur_aggressive] recent wins 4/20 | K/D 0.90\n"}
+,{"stream_name":"stdout","time":1837.848074827,"data":"[hard vs heur_zone] recent wins 5/20 | K/D 0.90\n"}
+,{"stream_name":"stdout","time":1843.871689129,"data":"[MAPPO hard] it=370 steps=47360 eps=555 win10=0.30 death10=98.8% critic_loss=2.6503 ent=1.222 kl=0.0127 clip_frac=16.0%\n"}
+,{"stream_name":"stdout","time":1843.871729672,"data":"[hard vs heur_aggressive] recent wins 4/20 | K/D 0.92\n"}
+,{"stream_name":"stdout","time":1843.871736508,"data":"[hard vs heur_zone] recent wins 2/20 | K/D 0.87\n"}
+,{"stream_name":"stdout","time":1850.525463296,"data":"[MAPPO hard] it=380 steps=48640 eps=562 win10=0.20 death10=98.5% critic_loss=3.8365 ent=1.360 kl=0.0075 clip_frac=9.4%\n"}
+,{"stream_name":"stdout","time":1850.525501476,"data":"[hard vs heur_aggressive] recent wins 5/20 | K/D 0.94\n"}
+,{"stream_name":"stdout","time":1850.525507528,"data":"[hard vs heur_zone] recent wins 2/20 | K/D 0.93\n"}
+,{"stream_name":"stdout","time":1857.657767581,"data":"[MAPPO hard] it=390 steps=49920 eps=574 win10=0.70 death10=93.0% critic_loss=4.1511 ent=1.221 kl=0.0111 clip_frac=12.9%\n"}
+,{"stream_name":"stdout","time":1857.657825387,"data":"[hard vs heur_aggressive] recent wins 9/20 | K/D 1.01\n"}
+,{"stream_name":"stdout","time":1857.657831507,"data":"[hard vs heur_zone] recent wins 5/20 | K/D 0.96\n"}
+,{"stream_name":"stdout","time":1865.694219652,"data":"[MAPPO hard] it=400 steps=51200 eps=589 win10=0.90 death10=84.3% critic_loss=4.2326 ent=1.287 kl=0.0057 clip_frac=7.9%\n"}
+,{"stream_name":"stdout","time":1865.69426856,"data":"[hard vs heur_aggressive] recent wins 16/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":1865.694274065,"data":"[hard vs heur_zone] recent wins 7/20 | K/D 1.00\n"}
+,{"stream_name":"stdout","time":1872.578665976,"data":"[MAPPO hard] it=410 steps=52480 eps=599 win10=0.80 death10=88.8% critic_loss=3.9591 ent=1.179 kl=0.0085 clip_frac=10.4%\n"}
+,{"stream_name":"stdout","time":1872.578708163,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.14\n"}
+,{"stream_name":"stdout","time":1872.578711826,"data":"[hard vs heur_zone] recent wins 10/20 | K/D 1.04\n"}
+,{"stream_name":"stdout","time":1878.468434617,"data":"[MAPPO hard] it=420 steps=53760 eps=604 win10=0.50 death10=91.9% critic_loss=4.2651 ent=1.076 kl=0.0087 clip_frac=7.6%\n"}
+,{"stream_name":"stdout","time":1878.468474122,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.14\n"}
+,{"stream_name":"stdout","time":1878.468480471,"data":"[hard vs heur_zone] recent wins 12/20 | K/D 1.07\n"}
+,{"stream_name":"stdout","time":1884.73969689,"data":"[MAPPO hard] it=430 steps=55040 eps=611 win10=0.60 death10=92.0% critic_loss=0.4329 ent=1.470 kl=0.0104 clip_frac=14.9%\n"}
+,{"stream_name":"stdout","time":1884.739747704,"data":"[hard vs heur_aggressive] recent wins 15/20 | K/D 1.12\n"}
+,{"stream_name":"stdout","time":1884.739752916,"data":"[hard vs heur_zone] recent wins 12/20 | K/D 1.07\n"}
+,{"stream_name":"stdout","time":1890.789841023,"data":"[MAPPO hard] it=440 steps=56320 eps=616 win10=0.60 death10=94.7% critic_loss=4.9007 ent=1.009 kl=0.0025 clip_frac=1.0%\n"}
+,{"stream_name":"stdout","time":1890.789879675,"data":"[hard vs heur_aggressive] recent wins 15/20 | K/D 1.10\n"}
+,{"stream_name":"stdout","time":1890.789887017,"data":"[hard vs heur_zone] recent wins 12/20 | K/D 1.06\n"}
+,{"stream_name":"stdout","time":1897.544185979,"data":"[MAPPO hard] it=450 steps=57600 eps=625 win10=0.90 death10=89.5% critic_loss=3.8609 ent=1.028 kl=0.0112 clip_frac=17.3%\n"}
+,{"stream_name":"stdout","time":1897.544214125,"data":"[hard vs heur_aggressive] recent wins 15/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":1897.54422055,"data":"[hard vs heur_zone] recent wins 14/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":1904.703994729,"data":"[MAPPO hard] it=460 steps=58880 eps=635 win10=1.00 death10=84.9% critic_loss=4.5368 ent=0.885 kl=0.0087 clip_frac=7.4%\n"}
+,{"stream_name":"stdout","time":1904.704035823,"data":"[hard vs heur_aggressive] recent wins 15/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":1904.704042541,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":1911.134623796,"data":"[MAPPO hard] it=470 steps=60160 eps=642 win10=0.90 death10=89.8% critic_loss=3.2807 ent=1.119 kl=0.0046 clip_frac=4.8%\n"}
+,{"stream_name":"stdout","time":1911.134656831,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":1911.134662626,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":1916.812365099,"data":"[MAPPO hard] it=480 steps=61440 eps=645 win10=0.80 death10=92.2% critic_loss=0.0017 ent=1.111 kl=0.0605 clip_frac=97.7%\n"}
+,{"stream_name":"stdout","time":1916.812415474,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":1916.812429749,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.07\n"}
+,{"stream_name":"stdout","time":1923.967718206,"data":"[MAPPO hard] it=490 steps=62720 eps=656 win10=0.00 death10=100.0% critic_loss=1.3126 ent=1.134 kl=0.0021 clip_frac=1.8%\n"}
+,{"stream_name":"stdout","time":1923.967775311,"data":"[hard vs heur_aggressive] recent wins 15/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":1923.967779855,"data":"[hard vs heur_zone] recent wins 12/20 | K/D 1.00\n"}
+,{"stream_name":"stdout","time":1930.181029312,"data":"[MAPPO hard] it=500 steps=64000 eps=662 win10=0.20 death10=97.7% critic_loss=3.0751 ent=0.943 kl=0.0064 clip_frac=8.9%\n"}
+,{"stream_name":"stdout","time":1930.181060709,"data":"[hard vs heur_aggressive] recent wins 14/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":1930.181066412,"data":"[hard vs heur_zone] recent wins 9/20 | K/D 0.96\n"}
+,{"stream_name":"stdout","time":1937.38359067,"data":"[MAPPO hard] it=510 steps=65280 eps=673 win10=0.90 death10=84.3% critic_loss=0.1876 ent=1.623 kl=0.0135 clip_frac=15.4%\n"}
+,{"stream_name":"stdout","time":1937.383626307,"data":"[hard vs heur_aggressive] recent wins 14/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":1937.383631674,"data":"[hard vs heur_zone] recent wins 8/20 | K/D 0.97\n"}
+,{"stream_name":"stdout","time":1943.86796253,"data":"[MAPPO hard] it=520 steps=66560 eps=680 win10=0.70 death10=89.4% critic_loss=3.6416 ent=1.126 kl=0.0039 clip_frac=4.3%\n"}
+,{"stream_name":"stdout","time":1943.868001033,"data":"[hard vs heur_aggressive] recent wins 13/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":1943.868006777,"data":"[hard vs heur_zone] recent wins 9/20 | K/D 0.99\n"}
+,{"stream_name":"stdout","time":1951.102589751,"data":"[MAPPO hard] it=530 steps=67840 eps=690 win10=1.00 death10=79.1% critic_loss=0.1584 ent=1.743 kl=0.0112 clip_frac=13.9%\n"}
+,{"stream_name":"stdout","time":1951.102629776,"data":"[hard vs heur_aggressive] recent wins 14/20 | K/D 1.12\n"}
+,{"stream_name":"stdout","time":1951.102635528,"data":"[hard vs heur_zone] recent wins 14/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":1959.73229833,"data":"[MAPPO hard] it=540 steps=69120 eps=708 win10=1.00 death10=75.4% critic_loss=4.8296 ent=1.262 kl=0.0060 clip_frac=7.4%\n"}
+,{"stream_name":"stdout","time":1959.732342118,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.25\n"}
+,{"stream_name":"stdout","time":1959.732346896,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":1968.200571064,"data":"[MAPPO hard] it=550 steps=70400 eps=725 win10=1.00 death10=77.8% critic_loss=4.3696 ent=1.356 kl=0.0067 clip_frac=7.6%\n"}
+,{"stream_name":"stdout","time":1968.200600773,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.29\n"}
+,{"stream_name":"stdout","time":1968.200607018,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.31\n"}
+,{"stream_name":"stdout","time":1976.296665939,"data":"[MAPPO hard] it=560 steps=71680 eps=740 win10=1.00 death10=77.9% critic_loss=5.3075 ent=1.242 kl=0.0041 clip_frac=4.4%\n"}
+,{"stream_name":"stdout","time":1976.29670317,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.30\n"}
+,{"stream_name":"stdout","time":1976.296710074,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":1984.77105158,"data":"[MAPPO hard] it=570 steps=72960 eps=758 win10=1.00 death10=80.1% critic_loss=4.7878 ent=1.133 kl=0.0059 clip_frac=6.8%\n"}
+,{"stream_name":"stdout","time":1984.771092495,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.29\n"}
+,{"stream_name":"stdout","time":1984.771098922,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.30\n"}
+,{"stream_name":"stdout","time":1991.811592256,"data":"[MAPPO hard] it=580 steps=74240 eps=766 win10=1.00 death10=78.6% critic_loss=2.4764 ent=1.399 kl=0.0102 clip_frac=14.3%\n"}
+,{"stream_name":"stdout","time":1991.811673769,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":1991.811681332,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.29\n"}
+,{"stream_name":"stdout","time":1998.119321865,"data":"[MAPPO hard] it=590 steps=75520 eps=771 win10=0.90 death10=82.5% critic_loss=0.0170 ent=1.879 kl=0.0136 clip_frac=18.8%\n"}
+,{"stream_name":"stdout","time":1998.119357594,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.27\n"}
+,{"stream_name":"stdout","time":1998.119362679,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.24\n"}
+,{"stream_name":"stdout","time":2006.186547663,"data":"[MAPPO hard] it=600 steps=76800 eps=786 win10=1.00 death10=78.0% critic_loss=5.3386 ent=1.181 kl=0.0085 clip_frac=9.1%\n"}
+,{"stream_name":"stdout","time":2006.186578162,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":2006.186583172,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.24\n"}
+,{"stream_name":"stdout","time":2013.576520315,"data":"[MAPPO hard] it=610 steps=78080 eps=797 win10=1.00 death10=74.2% critic_loss=0.0215 ent=2.114 kl=0.0102 clip_frac=8.3%\n"}
+,{"stream_name":"stdout","time":2013.576557055,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.31\n"}
+,{"stream_name":"stdout","time":2013.576562743,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":2020.531099329,"data":"[MAPPO hard] it=620 steps=79360 eps=808 win10=0.90 death10=80.5% critic_loss=3.6521 ent=1.498 kl=0.0054 clip_frac=6.0%\n"}
+,{"stream_name":"stdout","time":2020.531139519,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":2020.531143559,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":2028.970924421,"data":"[MAPPO hard] it=630 steps=80640 eps=825 win10=1.00 death10=78.1% critic_loss=5.0858 ent=1.371 kl=0.0066 clip_frac=8.4%\n"}
+,{"stream_name":"stdout","time":2028.970964813,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.24\n"}
+,{"stream_name":"stdout","time":2028.970969273,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.29\n"}
+,{"stream_name":"stdout","time":2036.245039094,"data":"[MAPPO hard] it=640 steps=81920 eps=836 win10=1.00 death10=81.4% critic_loss=3.1608 ent=1.414 kl=0.0076 clip_frac=7.7%\n"}
+,{"stream_name":"stdout","time":2036.245068656,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2036.245074101,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":2042.807946689,"data":"[MAPPO hard] it=650 steps=83200 eps=844 win10=0.90 death10=79.1% critic_loss=0.0823 ent=2.365 kl=0.0134 clip_frac=18.7%\n"}
+,{"stream_name":"stdout","time":2042.807983722,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.25\n"}
+,{"stream_name":"stdout","time":2042.807987955,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":2048.947799804,"data":"[MAPPO hard] it=660 steps=84480 eps=850 win10=0.60 death10=85.7% critic_loss=0.0405 ent=2.293 kl=0.0192 clip_frac=34.1%\n"}
+,{"stream_name":"stdout","time":2048.947840701,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":2048.947847392,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2054.915217702,"data":"[MAPPO hard] it=670 steps=85760 eps=854 win10=0.60 death10=90.5% critic_loss=2.9360 ent=1.169 kl=0.0132 clip_frac=14.0%\n"}
+,{"stream_name":"stdout","time":2054.915261225,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.19\n"}
+,{"stream_name":"stdout","time":2054.915450428,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2060.859806429,"data":"[MAPPO hard] it=680 steps=87040 eps=859 win10=0.70 death10=94.2% critic_loss=0.0194 ent=2.226 kl=0.0141 clip_frac=24.6%\n"}
+,{"stream_name":"stdout","time":2060.859836893,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.19\n"}
+,{"stream_name":"stdout","time":2060.859841343,"data":"[hard vs heur_zone] recent wins 17/20 | K/D 1.16\n"}
+,{"stream_name":"stdout","time":2067.445657711,"data":"[MAPPO hard] it=690 steps=88320 eps=867 win10=0.80 death10=90.6% critic_loss=0.0039 ent=2.398 kl=0.0137 clip_frac=18.8%\n"}
+,{"stream_name":"stdout","time":2067.445689065,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":2067.445693992,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":2075.057834303,"data":"[MAPPO hard] it=700 steps=89600 eps=881 win10=1.00 death10=80.0% critic_loss=5.5536 ent=1.281 kl=0.0089 clip_frac=11.3%\n"}
+,{"stream_name":"stdout","time":2075.057873472,"data":"[hard vs heur_aggressive] recent wins 15/20 | K/D 1.12\n"}
+,{"stream_name":"stdout","time":2075.057878895,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.12\n"}
+,{"stream_name":"stdout","time":2083.540109665,"data":"[MAPPO hard] it=710 steps=90880 eps=898 win10=1.00 death10=74.0% critic_loss=3.8286 ent=1.422 kl=0.0051 clip_frac=5.4%\n"}
+,{"stream_name":"stdout","time":2083.540150764,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.21\n"}
+,{"stream_name":"stdout","time":2083.540157268,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2091.014878206,"data":"[MAPPO hard] it=720 steps=92160 eps=910 win10=0.80 death10=86.0% critic_loss=0.0202 ent=2.351 kl=0.0065 clip_frac=8.4%\n"}
+,{"stream_name":"stdout","time":2091.014934794,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":2091.014942766,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.24\n"}
+,{"stream_name":"stdout","time":2097.295149964,"data":"[MAPPO hard] it=730 steps=93440 eps=918 win10=0.50 death10=90.1% critic_loss=3.9754 ent=1.445 kl=0.0057 clip_frac=4.9%\n"}
+,{"stream_name":"stdout","time":2097.295182228,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2097.295188519,"data":"[hard vs heur_zone] recent wins 16/20 | K/D 1.19\n"}
+,{"stream_name":"stdout","time":2103.33131157,"data":"[MAPPO hard] it=740 steps=94720 eps=922 win10=0.50 death10=89.4% critic_loss=0.1575 ent=1.658 kl=0.0045 clip_frac=4.1%\n"}
+,{"stream_name":"stdout","time":2103.331348737,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2103.331361082,"data":"[hard vs heur_zone] recent wins 14/20 | K/D 1.15\n"}
+,{"stream_name":"stdout","time":2109.410095297,"data":"[MAPPO hard] it=750 steps=96000 eps=926 win10=0.70 death10=89.5% critic_loss=3.3447 ent=1.192 kl=0.0066 clip_frac=11.1%\n"}
+,{"stream_name":"stdout","time":2109.410134553,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":2109.410140853,"data":"[hard vs heur_zone] recent wins 13/20 | K/D 1.14\n"}
+,{"stream_name":"stdout","time":2116.394636815,"data":"[MAPPO hard] it=760 steps=97280 eps=936 win10=0.80 death10=89.4% critic_loss=2.4034 ent=1.164 kl=0.0084 clip_frac=9.6%\n"}
+,{"stream_name":"stdout","time":2116.394675449,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.12\n"}
+,{"stream_name":"stdout","time":2116.394681563,"data":"[hard vs heur_zone] recent wins 12/20 | K/D 1.10\n"}
+,{"stream_name":"stdout","time":2123.089777137,"data":"[MAPPO hard] it=770 steps=98560 eps=944 win10=1.00 death10=86.7% critic_loss=0.1323 ent=1.702 kl=0.0077 clip_frac=7.7%\n"}
+,{"stream_name":"stdout","time":2123.0898327,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.12\n"}
+,{"stream_name":"stdout","time":2123.089837267,"data":"[hard vs heur_zone] recent wins 12/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":2130.293347144,"data":"[MAPPO hard] it=780 steps=99840 eps=956 win10=0.80 death10=86.9% critic_loss=2.8960 ent=1.296 kl=0.0053 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":2130.293386789,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.13\n"}
+,{"stream_name":"stdout","time":2130.293392291,"data":"[hard vs heur_zone] recent wins 14/20 | K/D 1.10\n"}
+,{"stream_name":"stdout","time":2137.377985788,"data":"[MAPPO hard] it=790 steps=101120 eps=965 win10=0.70 death10=90.0% critic_loss=1.9668 ent=1.434 kl=0.0130 clip_frac=18.0%\n"}
+,{"stream_name":"stdout","time":2137.378018473,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.14\n"}
+,{"stream_name":"stdout","time":2137.37802389,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":2143.844430276,"data":"[MAPPO hard] it=800 steps=102400 eps=972 win10=0.70 death10=92.5% critic_loss=0.0167 ent=2.527 kl=0.0103 clip_frac=7.8%\n"}
+,{"stream_name":"stdout","time":2143.84446635,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.15\n"}
+,{"stream_name":"stdout","time":2143.84447187,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":2150.347345663,"data":"[MAPPO hard] it=810 steps=103680 eps=981 win10=0.70 death10=89.9% critic_loss=4.4709 ent=0.984 kl=0.0047 clip_frac=5.2%\n"}
+,{"stream_name":"stdout","time":2150.347384649,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.14\n"}
+,{"stream_name":"stdout","time":2150.34739077,"data":"[hard vs heur_zone] recent wins 13/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":2157.664039395,"data":"[MAPPO hard] it=820 steps=104960 eps=992 win10=0.80 death10=90.2% critic_loss=0.0048 ent=2.123 kl=0.0207 clip_frac=20.1%\n"}
+,{"stream_name":"stdout","time":2157.66408067,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.13\n"}
+,{"stream_name":"stdout","time":2157.664086721,"data":"[hard vs heur_zone] recent wins 13/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":2165.360657486,"data":"[MAPPO hard] it=830 steps=106240 eps=1006 win10=0.80 death10=88.9% critic_loss=3.3503 ent=1.186 kl=0.0040 clip_frac=3.5%\n"}
+,{"stream_name":"stdout","time":2165.360700897,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.15\n"}
+,{"stream_name":"stdout","time":2165.360724372,"data":"[hard vs heur_zone] recent wins 13/20 | K/D 1.05\n"}
+,{"stream_name":"stdout","time":2172.193689561,"data":"[MAPPO hard] it=840 steps=107520 eps=1015 win10=1.00 death10=83.1% critic_loss=0.0268 ent=2.373 kl=0.0030 clip_frac=0.7%\n"}
+,{"stream_name":"stdout","time":2172.193715833,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":2172.193721623,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.07\n"}
+,{"stream_name":"stdout","time":2179.094641444,"data":"[MAPPO hard] it=850 steps=108800 eps=1023 win10=0.90 death10=88.1% critic_loss=4.8466 ent=1.154 kl=0.0048 clip_frac=5.7%\n"}
+,{"stream_name":"stdout","time":2179.09467845,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":2179.094683885,"data":"[hard vs heur_zone] recent wins 17/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":2186.902110604,"data":"[MAPPO hard] it=860 steps=110080 eps=1036 win10=1.00 death10=78.6% critic_loss=0.0170 ent=2.437 kl=0.0018 clip_frac=0.0%\n"}
+,{"stream_name":"stdout","time":2186.902146755,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.19\n"}
+,{"stream_name":"stdout","time":2186.902171432,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.16\n"}
+,{"stream_name":"stdout","time":2193.130200569,"data":"[MAPPO hard] it=870 steps=111360 eps=1041 win10=1.00 death10=81.5% critic_loss=0.0064 ent=2.305 kl=0.0199 clip_frac=37.5%\n"}
+,{"stream_name":"stdout","time":2193.130249545,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":2193.130257241,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.19\n"}
+,{"stream_name":"stdout","time":2199.346082658,"data":"[MAPPO hard] it=880 steps=112640 eps=1046 win10=0.90 death10=88.4% critic_loss=0.2884 ent=2.083 kl=0.0048 clip_frac=4.1%\n"}
+,{"stream_name":"stdout","time":2199.346121887,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":2199.346126399,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.17\n"}
+,{"stream_name":"stdout","time":2207.71498758,"data":"[MAPPO hard] it=890 steps=113920 eps=1062 win10=1.00 death10=77.9% critic_loss=3.5365 ent=1.217 kl=0.0038 clip_frac=3.6%\n"}
+,{"stream_name":"stdout","time":2207.715016363,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2207.715021828,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":2216.469315834,"data":"[MAPPO hard] it=900 steps=115200 eps=1082 win10=1.00 death10=75.4% critic_loss=4.3687 ent=1.150 kl=0.0048 clip_frac=5.5%\n"}
+,{"stream_name":"stdout","time":2216.469353863,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":2216.469360385,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":2224.830984823,"data":"[MAPPO hard] it=910 steps=116480 eps=1098 win10=1.00 death10=76.5% critic_loss=0.0264 ent=2.129 kl=0.0077 clip_frac=12.8%\n"}
+,{"stream_name":"stdout","time":2224.831026243,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":2224.831032532,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.30\n"}
+,{"stream_name":"stdout","time":2232.951007687,"data":"[MAPPO hard] it=920 steps=117760 eps=1115 win10=0.80 death10=82.7% critic_loss=4.6803 ent=1.028 kl=0.0054 clip_frac=5.4%\n"}
+,{"stream_name":"stdout","time":2232.951060378,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.25\n"}
+,{"stream_name":"stdout","time":2232.951066477,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":2240.489679127,"data":"[MAPPO hard] it=930 steps=119040 eps=1127 win10=0.90 death10=78.6% critic_loss=1.9103 ent=1.767 kl=0.0017 clip_frac=1.2%\n"}
+,{"stream_name":"stdout","time":2240.489705468,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2240.489710767,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.27\n"}
+,{"stream_name":"stdout","time":2247.832729645,"data":"[MAPPO hard] it=940 steps=120320 eps=1140 win10=0.90 death10=84.3% critic_loss=4.8766 ent=1.097 kl=0.0048 clip_frac=5.7%\n"}
+,{"stream_name":"stdout","time":2247.832779539,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2247.832787006,"data":"[hard vs heur_zone] recent wins 17/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2254.78075547,"data":"[MAPPO hard] it=950 steps=121600 eps=1151 win10=0.70 death10=86.0% critic_loss=3.5504 ent=1.208 kl=0.0072 clip_frac=10.9%\n"}
+,{"stream_name":"stdout","time":2254.780795045,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":2254.7807992,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.16\n"}
+,{"stream_name":"stdout","time":2262.580651046,"data":"[MAPPO hard] it=960 steps=122880 eps=1166 win10=0.90 death10=79.1% critic_loss=2.9591 ent=1.365 kl=0.0054 clip_frac=6.8%\n"}
+,{"stream_name":"stdout","time":2262.580711697,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2262.580715799,"data":"[hard vs heur_zone] recent wins 16/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":2270.819679177,"data":"[MAPPO hard] it=970 steps=124160 eps=1183 win10=1.00 death10=83.2% critic_loss=4.5737 ent=1.051 kl=0.0049 clip_frac=5.7%\n"}
+,{"stream_name":"stdout","time":2270.819717977,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.18\n"}
+,{"stream_name":"stdout","time":2270.81972418,"data":"[hard vs heur_zone] recent wins 16/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2277.5867773,"data":"[MAPPO hard] it=980 steps=125440 eps=1192 win10=0.90 death10=81.9% critic_loss=0.0063 ent=2.256 kl=0.0083 clip_frac=5.7%\n"}
+,{"stream_name":"stdout","time":2277.586814857,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2277.586820242,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":2283.583542295,"data":"[MAPPO hard] it=990 steps=126720 eps=1197 win10=0.90 death10=86.2% critic_loss=4.3169 ent=1.114 kl=0.0070 clip_frac=8.9%\n"}
+,{"stream_name":"stdout","time":2283.583578767,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.21\n"}
+,{"stream_name":"stdout","time":2283.583583923,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.21\n"}
+,{"stream_name":"stdout","time":2289.15440987,"data":"[MAPPO hard] it=1000 steps=128000 eps=1200 win10=0.70 death10=89.3% critic_loss=0.2350 ent=1.875 kl=0.0078 clip_frac=12.1%\n"}
+,{"stream_name":"stdout","time":2289.15446824,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.17\n"}
+,{"stream_name":"stdout","time":2289.154474602,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2295.956093908,"data":"[MAPPO hard] it=1010 steps=129280 eps=1207 win10=0.20 death10=96.5% critic_loss=4.2547 ent=0.988 kl=0.0085 clip_frac=12.1%\n"}
+,{"stream_name":"stdout","time":2295.956133703,"data":"[hard vs heur_aggressive] recent wins 15/20 | K/D 1.14\n"}
+,{"stream_name":"stdout","time":2295.956137874,"data":"[hard vs heur_zone] recent wins 14/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":2302.858197488,"data":"[MAPPO hard] it=1020 steps=130560 eps=1217 win10=0.40 death10=91.7% critic_loss=5.3377 ent=0.962 kl=0.0062 clip_frac=7.1%\n"}
+,{"stream_name":"stdout","time":2302.858228927,"data":"[hard vs heur_aggressive] recent wins 13/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":2302.858234502,"data":"[hard vs heur_zone] recent wins 11/20 | K/D 1.04\n"}
+,{"stream_name":"stdout","time":2310.210491163,"data":"[MAPPO hard] it=1030 steps=131840 eps=1228 win10=0.60 death10=92.2% critic_loss=4.5695 ent=1.075 kl=0.0075 clip_frac=8.3%\n"}
+,{"stream_name":"stdout","time":2310.210534302,"data":"[hard vs heur_aggressive] recent wins 10/20 | K/D 1.03\n"}
+,{"stream_name":"stdout","time":2310.210540952,"data":"[hard vs heur_zone] recent wins 10/20 | K/D 1.01\n"}
+,{"stream_name":"stdout","time":2317.728208586,"data":"[MAPPO hard] it=1040 steps=133120 eps=1242 win10=0.50 death10=94.2% critic_loss=3.5638 ent=0.921 kl=0.0051 clip_frac=6.2%\n"}
+,{"stream_name":"stdout","time":2317.728249086,"data":"[hard vs heur_aggressive] recent wins 8/20 | K/D 0.98\n"}
+,{"stream_name":"stdout","time":2317.72825385,"data":"[hard vs heur_zone] recent wins 8/20 | K/D 1.00\n"}
+,{"stream_name":"stdout","time":2326.263767081,"data":"[MAPPO hard] it=1050 steps=134400 eps=1258 win10=1.00 death10=82.2% critic_loss=5.3731 ent=0.924 kl=0.0039 clip_frac=4.9%\n"}
+,{"stream_name":"stdout","time":2326.263850142,"data":"[hard vs heur_aggressive] recent wins 14/20 | K/D 1.08\n"}
+,{"stream_name":"stdout","time":2326.263857274,"data":"[hard vs heur_zone] recent wins 13/20 | K/D 1.09\n"}
+,{"stream_name":"stdout","time":2333.529273527,"data":"[MAPPO hard] it=1060 steps=135680 eps=1268 win10=1.00 death10=80.6% critic_loss=0.0066 ent=1.789 kl=0.0079 clip_frac=11.7%\n"}
+,{"stream_name":"stdout","time":2333.529302289,"data":"[hard vs heur_aggressive] recent wins 16/20 | K/D 1.11\n"}
+,{"stream_name":"stdout","time":2333.529308186,"data":"[hard vs heur_zone] recent wins 15/20 | K/D 1.15\n"}
+,{"stream_name":"stdout","time":2341.676051151,"data":"[MAPPO hard] it=1070 steps=136960 eps=1285 win10=0.90 death10=80.7% critic_loss=4.8348 ent=1.019 kl=0.0046 clip_frac=3.4%\n"}
+,{"stream_name":"stdout","time":2341.676084089,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.21\n"}
+,{"stream_name":"stdout","time":2341.676089907,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.24\n"}
+,{"stream_name":"stdout","time":2350.479771423,"data":"[MAPPO hard] it=1080 steps=138240 eps=1304 win10=1.00 death10=72.6% critic_loss=7.8913 ent=0.987 kl=0.0052 clip_frac=11.3%\n"}
+,{"stream_name":"stdout","time":2350.479813617,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.25\n"}
+,{"stream_name":"stdout","time":2350.479820271,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":2359.35291491,"data":"[MAPPO hard] it=1090 steps=139520 eps=1325 win10=0.90 death10=73.3% critic_loss=5.5069 ent=0.840 kl=0.0063 clip_frac=7.6%\n"}
+,{"stream_name":"stdout","time":2359.352956722,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":2359.352977203,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.34\n"}
+,{"stream_name":"stdout","time":2367.049142553,"data":"[MAPPO hard] it=1100 steps=140800 eps=1339 win10=0.90 death10=76.8% critic_loss=3.1825 ent=1.051 kl=0.0037 clip_frac=3.6%\n"}
+,{"stream_name":"stdout","time":2367.049178333,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.39\n"}
+,{"stream_name":"stdout","time":2367.049185207,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.30\n"}
+,{"stream_name":"stdout","time":2373.427212483,"data":"[MAPPO hard] it=1110 steps=142080 eps=1345 win10=0.80 death10=80.1% critic_loss=2.4380 ent=0.997 kl=0.0091 clip_frac=11.6%\n"}
+,{"stream_name":"stdout","time":2373.427268623,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.35\n"}
+,{"stream_name":"stdout","time":2373.427275885,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.30\n"}
+,{"stream_name":"stdout","time":2380.09392944,"data":"[MAPPO hard] it=1120 steps=143360 eps=1352 win10=0.90 death10=82.3% critic_loss=0.0130 ent=1.538 kl=0.0073 clip_frac=10.6%\n"}
+,{"stream_name":"stdout","time":2380.093973294,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":2380.093979834,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.27\n"}
+,{"stream_name":"stdout","time":2387.47257852,"data":"[MAPPO hard] it=1130 steps=144640 eps=1364 win10=1.00 death10=81.5% critic_loss=4.4107 ent=1.037 kl=0.0051 clip_frac=5.5%\n"}
+,{"stream_name":"stdout","time":2387.472615636,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":2387.472621202,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.27\n"}
+,{"stream_name":"stdout","time":2395.14395533,"data":"[MAPPO hard] it=1140 steps=145920 eps=1378 win10=0.90 death10=76.3% critic_loss=6.4248 ent=0.831 kl=0.0060 clip_frac=8.3%\n"}
+,{"stream_name":"stdout","time":2395.143993832,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":2395.143999738,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.24\n"}
+,{"stream_name":"stdout","time":2403.384943407,"data":"[MAPPO hard] it=1150 steps=147200 eps=1396 win10=1.00 death10=76.8% critic_loss=5.1773 ent=0.933 kl=0.0104 clip_frac=11.8%\n"}
+,{"stream_name":"stdout","time":2403.384977594,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.31\n"}
+,{"stream_name":"stdout","time":2403.384985091,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":2410.438695071,"data":"[MAPPO hard] it=1160 steps=148480 eps=1405 win10=1.00 death10=74.0% critic_loss=0.0136 ent=1.640 kl=0.0087 clip_frac=14.1%\n"}
+,{"stream_name":"stdout","time":2410.438731365,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.34\n"}
+,{"stream_name":"stdout","time":2410.438737682,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.29\n"}
+,{"stream_name":"stdout","time":2418.267379756,"data":"[MAPPO hard] it=1170 steps=149760 eps=1420 win10=0.70 death10=84.7% critic_loss=6.2590 ent=0.861 kl=0.0039 clip_frac=3.7%\n"}
+,{"stream_name":"stdout","time":2418.267420008,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.29\n"}
+,{"stream_name":"stdout","time":2418.267426973,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":2426.729870525,"data":"[MAPPO hard] it=1180 steps=151040 eps=1439 win10=1.00 death10=77.3% critic_loss=4.9694 ent=0.906 kl=0.0040 clip_frac=5.7%\n"}
+,{"stream_name":"stdout","time":2426.729922446,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":2426.729929731,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.25\n"}
+,{"stream_name":"stdout","time":2433.257189821,"data":"[MAPPO hard] it=1190 steps=152320 eps=1446 win10=1.00 death10=78.4% critic_loss=0.0066 ent=1.674 kl=0.0165 clip_frac=27.8%\n"}
+,{"stream_name":"stdout","time":2433.257224837,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.28\n"}
+,{"stream_name":"stdout","time":2433.257261286,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":2439.218932803,"data":"[MAPPO hard] it=1200 steps=153600 eps=1451 win10=0.80 death10=84.4% critic_loss=5.1594 ent=0.995 kl=0.0027 clip_frac=2.1%\n"}
+,{"stream_name":"stdout","time":2439.218969094,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":2439.21897674,"data":"[hard vs heur_zone] recent wins 17/20 | K/D 1.19\n"}
+,{"stream_name":"stdout","time":2445.630404958,"data":"[MAPPO hard] it=1210 steps=154880 eps=1457 win10=0.70 death10=88.4% critic_loss=5.5306 ent=0.872 kl=0.0109 clip_frac=13.7%\n"}
+,{"stream_name":"stdout","time":2445.630445848,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.25\n"}
+,{"stream_name":"stdout","time":2445.630451746,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2451.952935184,"data":"[MAPPO hard] it=1220 steps=156160 eps=1465 win10=0.80 death10=86.7% critic_loss=4.6688 ent=1.195 kl=0.0085 clip_frac=14.1%\n"}
+,{"stream_name":"stdout","time":2451.952965075,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2451.952971765,"data":"[hard vs heur_zone] recent wins 16/20 | K/D 1.16\n"}
+,{"stream_name":"stdout","time":2459.950150688,"data":"[MAPPO hard] it=1230 steps=157440 eps=1482 win10=1.00 death10=81.6% critic_loss=4.5662 ent=1.029 kl=0.0046 clip_frac=5.0%\n"}
+,{"stream_name":"stdout","time":2459.950187347,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.21\n"}
+,{"stream_name":"stdout","time":2459.95019349,"data":"[hard vs heur_zone] recent wins 16/20 | K/D 1.16\n"}
+,{"stream_name":"stdout","time":2467.355342454,"data":"[MAPPO hard] it=1240 steps=158720 eps=1493 win10=1.00 death10=77.3% critic_loss=0.0138 ent=1.771 kl=0.0133 clip_frac=22.7%\n"}
+,{"stream_name":"stdout","time":2467.355399045,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2467.355404224,"data":"[hard vs heur_zone] recent wins 16/20 | K/D 1.17\n"}
+,{"stream_name":"stdout","time":2474.840581982,"data":"[MAPPO hard] it=1250 steps=160000 eps=1504 win10=0.90 death10=78.8% critic_loss=0.0096 ent=1.624 kl=0.0139 clip_frac=21.9%\n"}
+,{"stream_name":"stdout","time":2474.840611426,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":2474.840616757,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":2482.414384557,"data":"[MAPPO hard] it=1260 steps=161280 eps=1516 win10=0.70 death10=85.8% critic_loss=5.8921 ent=0.887 kl=0.0061 clip_frac=7.3%\n"}
+,{"stream_name":"stdout","time":2482.414416069,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2482.414450931,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.23\n"}
+,{"stream_name":"stdout","time":2490.247648969,"data":"[MAPPO hard] it=1270 steps=162560 eps=1530 win10=1.00 death10=81.4% critic_loss=4.6688 ent=0.870 kl=0.0056 clip_frac=5.1%\n"}
+,{"stream_name":"stdout","time":2490.247688708,"data":"[hard vs heur_aggressive] recent wins 17/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2490.247694655,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.24\n"}
+,{"stream_name":"stdout","time":2496.786832736,"data":"[MAPPO hard] it=1280 steps=163840 eps=1538 win10=0.80 death10=82.8% critic_loss=3.0186 ent=1.202 kl=0.0085 clip_frac=12.0%\n"}
+,{"stream_name":"stdout","time":2496.786872285,"data":"[hard vs heur_aggressive] recent wins 16/20 | K/D 1.17\n"}
+,{"stream_name":"stdout","time":2496.786879106,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.22\n"}
+,{"stream_name":"stdout","time":2505.040002806,"data":"[MAPPO hard] it=1290 steps=165120 eps=1557 win10=1.00 death10=81.7% critic_loss=4.4276 ent=0.832 kl=0.0087 clip_frac=11.8%\n"}
+,{"stream_name":"stdout","time":2505.040038242,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2505.040045066,"data":"[hard vs heur_zone] recent wins 18/20 | K/D 1.20\n"}
+,{"stream_name":"stdout","time":2513.648043828,"data":"[MAPPO hard] it=1300 steps=166400 eps=1577 win10=1.00 death10=72.3% critic_loss=5.1593 ent=0.905 kl=0.0051 clip_frac=5.7%\n"}
+,{"stream_name":"stdout","time":2513.648085325,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.27\n"}
+,{"stream_name":"stdout","time":2513.648091241,"data":"[hard vs heur_zone] recent wins 19/20 | K/D 1.30\n"}
+,{"stream_name":"stdout","time":2521.789258658,"data":"[MAPPO hard] it=1310 steps=167680 eps=1595 win10=1.00 death10=72.7% critic_loss=0.0120 ent=1.842 kl=0.0220 clip_frac=28.8%\n"}
+,{"stream_name":"stdout","time":2521.789293227,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.39\n"}
+,{"stream_name":"stdout","time":2521.789298931,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":2529.782446821,"data":"[MAPPO hard] it=1320 steps=168960 eps=1613 win10=1.00 death10=77.7% critic_loss=7.1086 ent=0.910 kl=0.0091 clip_frac=10.3%\n"}
+,{"stream_name":"stdout","time":2529.782491811,"data":"[hard vs heur_aggressive] recent wins 19/20 | K/D 1.30\n"}
+,{"stream_name":"stdout","time":2529.782496587,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.30\n"}
+,{"stream_name":"stdout","time":2538.789402864,"data":"[MAPPO hard] it=1330 steps=170240 eps=1636 win10=1.00 death10=77.8% critic_loss=4.9726 ent=0.743 kl=0.0062 clip_frac=3.6%\n"}
+,{"stream_name":"stdout","time":2538.78944483,"data":"[hard vs heur_aggressive] recent wins 18/20 | K/D 1.26\n"}
+,{"stream_name":"stdout","time":2538.78946247,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.32\n"}
+,{"stream_name":"stdout","time":2547.963184827,"data":"[MAPPO hard] it=1340 steps=171520 eps=1659 win10=1.00 death10=68.8% critic_loss=4.8046 ent=0.837 kl=0.0051 clip_frac=5.2%\n"}
+,{"stream_name":"stdout","time":2547.963224445,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.36\n"}
+,{"stream_name":"stdout","time":2547.963230361,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.39\n"}
+,{"stream_name":"stdout","time":2557.181384344,"data":"[MAPPO hard] it=1350 steps=172800 eps=1683 win10=1.00 death10=67.7% critic_loss=4.4924 ent=0.923 kl=0.0068 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":2557.181421878,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.43\n"}
+,{"stream_name":"stdout","time":2557.181427532,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.45\n"}
+,{"stream_name":"stdout","time":2566.729028943,"data":"[MAPPO hard] it=1360 steps=174080 eps=1709 win10=1.00 death10=65.9% critic_loss=5.6588 ent=0.838 kl=0.0064 clip_frac=7.9%\n"}
+,{"stream_name":"stdout","time":2566.729068169,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.50\n"}
+,{"stream_name":"stdout","time":2566.729074727,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.50\n"}
+,{"stream_name":"stdout","time":2575.177494559,"data":"[MAPPO hard] it=1370 steps=175360 eps=1725 win10=1.00 death10=66.5% critic_loss=4.7167 ent=0.734 kl=0.0066 clip_frac=7.8%\n"}
+,{"stream_name":"stdout","time":2575.177528321,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.49\n"}
+,{"stream_name":"stdout","time":2575.177554943,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.54\n"}
+,{"stream_name":"stdout","time":2583.751194358,"data":"[MAPPO hard] it=1380 steps=176640 eps=1744 win10=1.00 death10=68.1% critic_loss=0.0257 ent=1.745 kl=0.0118 clip_frac=20.6%\n"}
+,{"stream_name":"stdout","time":2583.751243991,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.49\n"}
+,{"stream_name":"stdout","time":2583.751264661,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.51\n"}
+,{"stream_name":"stdout","time":2591.589164915,"data":"[MAPPO hard] it=1390 steps=177920 eps=1758 win10=1.00 death10=68.5% critic_loss=4.5361 ent=0.713 kl=0.0047 clip_frac=7.1%\n"}
+,{"stream_name":"stdout","time":2591.589200329,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.48\n"}
+,{"stream_name":"stdout","time":2591.58920698,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.46\n"}
+,{"stream_name":"stdout","time":2600.528103543,"data":"[MAPPO hard] it=1400 steps=179200 eps=1782 win10=1.00 death10=73.1% critic_loss=5.2492 ent=0.509 kl=0.0030 clip_frac=4.0%\n"}
+,{"stream_name":"stdout","time":2600.528145541,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.45\n"}
+,{"stream_name":"stdout","time":2600.528149769,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.38\n"}
+,{"stream_name":"stdout","time":2609.590070442,"data":"[MAPPO hard] it=1410 steps=180480 eps=1806 win10=1.00 death10=69.9% critic_loss=5.4838 ent=0.641 kl=0.0056 clip_frac=6.4%\n"}
+,{"stream_name":"stdout","time":2609.590099809,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.42\n"}
+,{"stream_name":"stdout","time":2609.590105913,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.39\n"}
+,{"stream_name":"stdout","time":2618.950490566,"data":"[MAPPO hard] it=1420 steps=181760 eps=1832 win10=1.00 death10=68.4% critic_loss=5.0038 ent=0.602 kl=0.0045 clip_frac=4.6%\n"}
+,{"stream_name":"stdout","time":2618.950558583,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.42\n"}
+,{"stream_name":"stdout","time":2618.95056601,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.50\n"}
+,{"stream_name":"stdout","time":2627.60670338,"data":"[MAPPO hard] it=1430 steps=183040 eps=1852 win10=1.00 death10=67.0% critic_loss=4.6957 ent=0.702 kl=0.0033 clip_frac=4.9%\n"}
+,{"stream_name":"stdout","time":2627.606740042,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.48\n"}
+,{"stream_name":"stdout","time":2627.606746082,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.49\n"}
+,{"stream_name":"stdout","time":2637.035668437,"data":"[MAPPO hard] it=1440 steps=184320 eps=1877 win10=1.00 death10=65.1% critic_loss=5.3650 ent=0.542 kl=0.0024 clip_frac=3.8%\n"}
+,{"stream_name":"stdout","time":2637.035704565,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2637.035709964,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":2646.479025396,"data":"[MAPPO hard] it=1450 steps=185600 eps=1902 win10=1.00 death10=67.0% critic_loss=5.3240 ent=0.552 kl=0.0060 clip_frac=7.5%\n"}
+,{"stream_name":"stdout","time":2646.4790522,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.49\n"}
+,{"stream_name":"stdout","time":2646.479056437,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.54\n"}
+,{"stream_name":"stdout","time":2655.880968119,"data":"[MAPPO hard] it=1460 steps=186880 eps=1929 win10=1.00 death10=66.7% critic_loss=7.2684 ent=0.711 kl=0.0055 clip_frac=7.6%\n"}
+,{"stream_name":"stdout","time":2655.881007438,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.48\n"}
+,{"stream_name":"stdout","time":2655.881013591,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":2664.904890779,"data":"[MAPPO hard] it=1470 steps=188160 eps=1954 win10=1.00 death10=67.7% critic_loss=2.8519 ent=0.821 kl=0.0069 clip_frac=8.5%\n"}
+,{"stream_name":"stdout","time":2664.904950244,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.46\n"}
+,{"stream_name":"stdout","time":2664.90495723,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.50\n"}
+,{"stream_name":"stdout","time":2674.440501626,"data":"[MAPPO hard] it=1480 steps=189440 eps=1981 win10=1.00 death10=62.8% critic_loss=7.2491 ent=0.650 kl=0.0073 clip_frac=8.6%\n"}
+,{"stream_name":"stdout","time":2674.440540788,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2674.440551637,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":2683.908040187,"data":"[MAPPO hard] it=1490 steps=190720 eps=2010 win10=1.00 death10=64.0% critic_loss=5.6187 ent=0.570 kl=0.0064 clip_frac=6.9%\n"}
+,{"stream_name":"stdout","time":2683.90806986,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":2683.908076117,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":2692.156617452,"data":"[MAPPO hard] it=1500 steps=192000 eps=2025 win10=1.00 death10=66.0% critic_loss=2.6769 ent=0.926 kl=0.0145 clip_frac=18.7%\n"}
+,{"stream_name":"stdout","time":2692.1566567,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2692.156663068,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":2700.795256066,"data":"[MAPPO hard] it=1510 steps=193280 eps=2046 win10=1.00 death10=67.5% critic_loss=5.0533 ent=0.584 kl=0.0033 clip_frac=4.1%\n"}
+,{"stream_name":"stdout","time":2700.795302937,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.48\n"}
+,{"stream_name":"stdout","time":2700.79530739,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.54\n"}
+,{"stream_name":"stdout","time":2710.024101709,"data":"[MAPPO hard] it=1520 steps=194560 eps=2069 win10=1.00 death10=64.3% critic_loss=0.0061 ent=1.421 kl=0.0085 clip_frac=9.5%\n"}
+,{"stream_name":"stdout","time":2710.024169507,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2710.024176163,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":2719.198395183,"data":"[MAPPO hard] it=1530 steps=195840 eps=2091 win10=1.00 death10=64.2% critic_loss=6.4663 ent=0.511 kl=0.0033 clip_frac=3.6%\n"}
+,{"stream_name":"stdout","time":2719.198423005,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":2719.19842818,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":2729.235723483,"data":"[MAPPO hard] it=1540 steps=197120 eps=2119 win10=1.00 death10=62.7% critic_loss=4.5497 ent=0.626 kl=0.0066 clip_frac=10.0%\n"}
+,{"stream_name":"stdout","time":2729.235768405,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.56\n"}
+,{"stream_name":"stdout","time":2729.235785937,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":2738.325786193,"data":"[MAPPO hard] it=1550 steps=198400 eps=2140 win10=1.00 death10=66.2% critic_loss=5.2316 ent=0.463 kl=0.0045 clip_frac=5.8%\n"}
+,{"stream_name":"stdout","time":2738.325836875,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.51\n"}
+,{"stream_name":"stdout","time":2738.325842844,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2747.991269974,"data":"[MAPPO hard] it=1560 steps=199680 eps=2167 win10=1.00 death10=62.0% critic_loss=6.8592 ent=0.503 kl=0.0063 clip_frac=6.9%\n"}
+,{"stream_name":"stdout","time":2747.991310435,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":2747.991316415,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2756.904136394,"data":"[MAPPO hard] it=1570 steps=200960 eps=2185 win10=1.00 death10=61.4% critic_loss=5.5254 ent=0.541 kl=0.0056 clip_frac=8.0%\n"}
+,{"stream_name":"stdout","time":2756.904173614,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":2756.90418086,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.59\n"}
+,{"stream_name":"stdout","time":2766.324007026,"data":"[MAPPO hard] it=1580 steps=202240 eps=2208 win10=1.00 death10=61.4% critic_loss=0.0043 ent=1.588 kl=0.0091 clip_frac=13.6%\n"}
+,{"stream_name":"stdout","time":2766.324050291,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":2766.324058204,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":2774.223740277,"data":"[MAPPO hard] it=1590 steps=203520 eps=2220 win10=1.00 death10=67.0% critic_loss=0.0095 ent=1.489 kl=0.0127 clip_frac=15.3%\n"}
+,{"stream_name":"stdout","time":2774.223784161,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":2774.223788311,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.59\n"}
+,{"stream_name":"stdout","time":2782.00972598,"data":"[MAPPO hard] it=1600 steps=204800 eps=2232 win10=1.00 death10=66.3% critic_loss=4.7690 ent=0.557 kl=0.0060 clip_frac=7.6%\n"}
+,{"stream_name":"stdout","time":2782.009763075,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2782.009768768,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2791.725461642,"data":"[MAPPO hard] it=1610 steps=206080 eps=2259 win10=1.00 death10=65.2% critic_loss=3.8393 ent=0.744 kl=0.0042 clip_frac=4.9%\n"}
+,{"stream_name":"stdout","time":2791.725492908,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.51\n"}
+,{"stream_name":"stdout","time":2791.725499362,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.52\n"}
+,{"stream_name":"stdout","time":2801.250248843,"data":"[MAPPO hard] it=1620 steps=207360 eps=2285 win10=1.00 death10=70.4% critic_loss=5.6601 ent=0.500 kl=0.0052 clip_frac=5.7%\n"}
+,{"stream_name":"stdout","time":2801.250297962,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.48\n"}
+,{"stream_name":"stdout","time":2801.250304253,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2810.055484631,"data":"[MAPPO hard] it=1630 steps=208640 eps=2303 win10=1.00 death10=65.4% critic_loss=5.8883 ent=0.520 kl=0.0074 clip_frac=6.1%\n"}
+,{"stream_name":"stdout","time":2810.055524472,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.50\n"}
+,{"stream_name":"stdout","time":2810.055530796,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.52\n"}
+,{"stream_name":"stdout","time":2819.860734997,"data":"[MAPPO hard] it=1640 steps=209920 eps=2330 win10=1.00 death10=64.3% critic_loss=6.6715 ent=0.509 kl=0.0086 clip_frac=6.0%\n"}
+,{"stream_name":"stdout","time":2819.860794704,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":2819.860802236,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.54\n"}
+,{"stream_name":"stdout","time":2829.725916174,"data":"[MAPPO hard] it=1650 steps=211200 eps=2360 win10=1.00 death10=65.2% critic_loss=6.3555 ent=0.494 kl=0.0095 clip_frac=8.7%\n"}
+,{"stream_name":"stdout","time":2829.725945344,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.52\n"}
+,{"stream_name":"stdout","time":2829.725950713,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":2839.728705507,"data":"[MAPPO hard] it=1660 steps=212480 eps=2389 win10=1.00 death10=61.9% critic_loss=5.6060 ent=0.555 kl=0.0078 clip_frac=5.2%\n"}
+,{"stream_name":"stdout","time":2839.728746469,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.56\n"}
+,{"stream_name":"stdout","time":2839.728753492,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.60\n"}
+,{"stream_name":"stdout","time":2849.453951821,"data":"[MAPPO hard] it=1670 steps=213760 eps=2418 win10=1.00 death10=65.9% critic_loss=6.3080 ent=0.476 kl=0.0050 clip_frac=7.1%\n"}
+,{"stream_name":"stdout","time":2849.45398785,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.56\n"}
+,{"stream_name":"stdout","time":2849.45399329,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":2859.451630944,"data":"[MAPPO hard] it=1680 steps=215040 eps=2448 win10=1.00 death10=64.8% critic_loss=5.4471 ent=0.461 kl=0.0095 clip_frac=5.6%\n"}
+,{"stream_name":"stdout","time":2859.451668477,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":2859.451675055,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.60\n"}
+,{"stream_name":"stdout","time":2869.40026644,"data":"[MAPPO hard] it=1690 steps=216320 eps=2477 win10=1.00 death10=63.0% critic_loss=5.8140 ent=0.476 kl=0.0048 clip_frac=5.4%\n"}
+,{"stream_name":"stdout","time":2869.400320104,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":2869.400327017,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":2879.083320928,"data":"[MAPPO hard] it=1700 steps=217600 eps=2503 win10=1.00 death10=63.2% critic_loss=6.2105 ent=0.542 kl=0.0094 clip_frac=8.8%\n"}
+,{"stream_name":"stdout","time":2879.083367197,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":2879.083374247,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":2888.844645919,"data":"[MAPPO hard] it=1710 steps=218880 eps=2532 win10=1.00 death10=63.7% critic_loss=5.9992 ent=0.508 kl=0.0049 clip_frac=6.3%\n"}
+,{"stream_name":"stdout","time":2888.84471673,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.60\n"}
+,{"stream_name":"stdout","time":2888.844722149,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":2898.806944064,"data":"[MAPPO hard] it=1720 steps=220160 eps=2562 win10=1.00 death10=60.4% critic_loss=6.5857 ent=0.503 kl=0.0043 clip_frac=5.1%\n"}
+,{"stream_name":"stdout","time":2898.806989194,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":2898.806993259,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.63\n"}
+,{"stream_name":"stdout","time":2908.540086192,"data":"[MAPPO hard] it=1730 steps=221440 eps=2591 win10=1.00 death10=61.0% critic_loss=5.1711 ent=0.522 kl=0.0261 clip_frac=7.3%\n"}
+,{"stream_name":"stdout","time":2908.540118388,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.61\n"}
+,{"stream_name":"stdout","time":2908.540123453,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":2917.410559381,"data":"[MAPPO hard] it=1740 steps=222720 eps=2610 win10=1.00 death10=63.3% critic_loss=6.3163 ent=0.487 kl=0.0068 clip_frac=7.2%\n"}
+,{"stream_name":"stdout","time":2917.41060822,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":2917.410612837,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":2927.042525454,"data":"[MAPPO hard] it=1750 steps=224000 eps=2636 win10=1.00 death10=65.3% critic_loss=5.5264 ent=0.456 kl=0.0076 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":2927.042587633,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":2927.042595071,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":2935.101039796,"data":"[MAPPO hard] it=1760 steps=225280 eps=2648 win10=1.00 death10=63.7% critic_loss=0.0043 ent=1.826 kl=0.0147 clip_frac=22.9%\n"}
+,{"stream_name":"stdout","time":2935.101083538,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":2935.101088215,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.59\n"}
+,{"stream_name":"stdout","time":2944.316997136,"data":"[MAPPO hard] it=1770 steps=226560 eps=2673 win10=1.00 death10=64.7% critic_loss=6.5463 ent=0.571 kl=0.0036 clip_frac=5.2%\n"}
+,{"stream_name":"stdout","time":2944.317026633,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.53\n"}
+,{"stream_name":"stdout","time":2944.317032711,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.60\n"}
+,{"stream_name":"stdout","time":2954.080011163,"data":"[MAPPO hard] it=1780 steps=227840 eps=2703 win10=1.00 death10=59.9% critic_loss=5.7262 ent=0.595 kl=0.0065 clip_frac=8.0%\n"}
+,{"stream_name":"stdout","time":2954.080061776,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.60\n"}
+,{"stream_name":"stdout","time":2954.080081818,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.63\n"}
+,{"stream_name":"stdout","time":2964.037040708,"data":"[MAPPO hard] it=1790 steps=229120 eps=2733 win10=1.00 death10=61.2% critic_loss=5.9653 ent=0.461 kl=0.0095 clip_frac=7.6%\n"}
+,{"stream_name":"stdout","time":2964.037080493,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.68\n"}
+,{"stream_name":"stdout","time":2964.037087531,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":2974.033939436,"data":"[MAPPO hard] it=1800 steps=230400 eps=2764 win10=1.00 death10=59.0% critic_loss=5.6884 ent=0.522 kl=0.0052 clip_frac=4.9%\n"}
+,{"stream_name":"stdout","time":2974.033983688,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":2974.034011999,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":2984.116301825,"data":"[MAPPO hard] it=1810 steps=231680 eps=2795 win10=1.00 death10=59.9% critic_loss=6.1533 ent=0.478 kl=0.0047 clip_frac=4.7%\n"}
+,{"stream_name":"stdout","time":2984.116336636,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.68\n"}
+,{"stream_name":"stdout","time":2984.116344206,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.66\n"}
+,{"stream_name":"stdout","time":2994.199994013,"data":"[MAPPO hard] it=1820 steps=232960 eps=2825 win10=1.00 death10=61.5% critic_loss=5.8322 ent=0.423 kl=0.0045 clip_frac=4.8%\n"}
+,{"stream_name":"stdout","time":2994.200039545,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":2994.200046671,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3004.149685695,"data":"[MAPPO hard] it=1830 steps=234240 eps=2855 win10=1.00 death10=58.8% critic_loss=5.7002 ent=0.483 kl=0.0055 clip_frac=5.5%\n"}
+,{"stream_name":"stdout","time":3004.149729691,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":3004.149736441,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.70\n"}
+,{"stream_name":"stdout","time":3013.116389549,"data":"[MAPPO hard] it=1840 steps=235520 eps=2875 win10=1.00 death10=59.6% critic_loss=6.5869 ent=0.458 kl=0.0061 clip_frac=7.4%\n"}
+,{"stream_name":"stdout","time":3013.116427081,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":3013.116432901,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.71\n"}
+,{"stream_name":"stdout","time":3023.122641539,"data":"[MAPPO hard] it=1850 steps=236800 eps=2905 win10=1.00 death10=60.2% critic_loss=6.8767 ent=0.437 kl=0.0053 clip_frac=5.5%\n"}
+,{"stream_name":"stdout","time":3023.122673393,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":3023.122679125,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.68\n"}
+,{"stream_name":"stdout","time":3033.078205889,"data":"[MAPPO hard] it=1860 steps=238080 eps=2936 win10=1.00 death10=61.5% critic_loss=6.1496 ent=0.483 kl=0.0070 clip_frac=7.1%\n"}
+,{"stream_name":"stdout","time":3033.07824694,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3033.0782533,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":3043.03423879,"data":"[MAPPO hard] it=1870 steps=239360 eps=2966 win10=1.00 death10=59.3% critic_loss=6.2041 ent=0.448 kl=0.0041 clip_frac=4.7%\n"}
+,{"stream_name":"stdout","time":3043.034280295,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.68\n"}
+,{"stream_name":"stdout","time":3043.034286851,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.60\n"}
+,{"stream_name":"stdout","time":3052.888221666,"data":"[MAPPO hard] it=1880 steps=240640 eps=2996 win10=1.00 death10=60.4% critic_loss=6.8663 ent=0.493 kl=0.0059 clip_frac=6.2%\n"}
+,{"stream_name":"stdout","time":3052.888260904,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.66\n"}
+,{"stream_name":"stdout","time":3052.888267877,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.68\n"}
+,{"stream_name":"stdout","time":3062.907291175,"data":"[MAPPO hard] it=1890 steps=241920 eps=3025 win10=1.00 death10=61.0% critic_loss=6.6491 ent=0.461 kl=0.0066 clip_frac=7.0%\n"}
+,{"stream_name":"stdout","time":3062.907320958,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":3062.907327138,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":3071.81375836,"data":"[MAPPO hard] it=1900 steps=243200 eps=3042 win10=1.00 death10=60.7% critic_loss=1.9027 ent=1.149 kl=0.0060 clip_frac=3.6%\n"}
+,{"stream_name":"stdout","time":3071.813807723,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":3071.813814909,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":3080.731170655,"data":"[MAPPO hard] it=1910 steps=244480 eps=3061 win10=1.00 death10=60.0% critic_loss=0.3124 ent=1.348 kl=0.0026 clip_frac=4.2%\n"}
+,{"stream_name":"stdout","time":3080.731212236,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":3080.73121956,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3089.988358945,"data":"[MAPPO hard] it=1920 steps=245760 eps=3084 win10=1.00 death10=62.2% critic_loss=6.1301 ent=0.544 kl=0.0056 clip_frac=6.3%\n"}
+,{"stream_name":"stdout","time":3089.988397649,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":3089.988402365,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.70\n"}
+,{"stream_name":"stdout","time":3100.141603928,"data":"[MAPPO hard] it=1930 steps=247040 eps=3116 win10=1.00 death10=58.9% critic_loss=6.8149 ent=0.481 kl=0.0068 clip_frac=7.2%\n"}
+,{"stream_name":"stdout","time":3100.141665854,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.66\n"}
+,{"stream_name":"stdout","time":3100.141674536,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3109.204963724,"data":"[MAPPO hard] it=1940 steps=248320 eps=3136 win10=1.00 death10=61.9% critic_loss=6.3438 ent=0.508 kl=0.0048 clip_frac=6.2%\n"}
+,{"stream_name":"stdout","time":3109.205005727,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":3109.205012068,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.70\n"}
+,{"stream_name":"stdout","time":3119.084961646,"data":"[MAPPO hard] it=1950 steps=249600 eps=3166 win10=1.00 death10=63.3% critic_loss=7.4943 ent=0.589 kl=0.0086 clip_frac=10.9%\n"}
+,{"stream_name":"stdout","time":3119.085005727,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":3119.085012988,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.68\n"}
+,{"stream_name":"stdout","time":3128.073406057,"data":"[MAPPO hard] it=1960 steps=250880 eps=3185 win10=1.00 death10=60.7% critic_loss=6.4151 ent=0.547 kl=0.0061 clip_frac=8.1%\n"}
+,{"stream_name":"stdout","time":3128.073444219,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.61\n"}
+,{"stream_name":"stdout","time":3128.073454446,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":3138.002202424,"data":"[MAPPO hard] it=1970 steps=252160 eps=3216 win10=1.00 death10=61.7% critic_loss=5.6755 ent=0.540 kl=0.0075 clip_frac=8.8%\n"}
+,{"stream_name":"stdout","time":3138.002232379,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":3138.002238338,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":3146.864879488,"data":"[MAPPO hard] it=1980 steps=253440 eps=3236 win10=1.00 death10=60.9% critic_loss=6.7616 ent=0.539 kl=0.0083 clip_frac=7.1%\n"}
+,{"stream_name":"stdout","time":3146.86494705,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":3146.864953962,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":3156.798708703,"data":"[MAPPO hard] it=1990 steps=254720 eps=3266 win10=1.00 death10=61.2% critic_loss=6.5491 ent=0.487 kl=0.0062 clip_frac=8.0%\n"}
+,{"stream_name":"stdout","time":3156.798766795,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.63\n"}
+,{"stream_name":"stdout","time":3156.798772861,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.61\n"}
+,{"stream_name":"stdout","time":3166.847289299,"data":"[MAPPO hard] it=2000 steps=256000 eps=3297 win10=1.00 death10=61.0% critic_loss=7.7105 ent=0.477 kl=0.0077 clip_frac=6.7%\n"}
+,{"stream_name":"stdout","time":3166.847329971,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":3166.847341349,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":3176.557584802,"data":"[MAPPO hard] it=2010 steps=257280 eps=3324 win10=1.00 death10=61.9% critic_loss=3.7804 ent=0.926 kl=0.0081 clip_frac=8.6%\n"}
+,{"stream_name":"stdout","time":3176.557616803,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.63\n"}
+,{"stream_name":"stdout","time":3176.557622198,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3184.562003733,"data":"[MAPPO hard] it=2020 steps=258560 eps=3335 win10=1.00 death10=62.1% critic_loss=6.6951 ent=0.520 kl=0.0090 clip_frac=9.4%\n"}
+,{"stream_name":"stdout","time":3184.562046017,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":3184.562052206,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.66\n"}
+,{"stream_name":"stdout","time":3192.244471668,"data":"[MAPPO hard] it=2030 steps=259840 eps=3346 win10=1.00 death10=64.6% critic_loss=0.0015 ent=1.569 kl=0.0150 clip_frac=15.4%\n"}
+,{"stream_name":"stdout","time":3192.244512625,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":3192.244517115,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":3200.864325132,"data":"[MAPPO hard] it=2040 steps=261120 eps=3364 win10=1.00 death10=62.7% critic_loss=5.7022 ent=0.655 kl=0.0122 clip_frac=11.3%\n"}
+,{"stream_name":"stdout","time":3200.864373567,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":3200.864391984,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.61\n"}
+,{"stream_name":"stdout","time":3209.983770771,"data":"[MAPPO hard] it=2050 steps=262400 eps=3386 win10=1.00 death10=64.2% critic_loss=0.0035 ent=1.656 kl=0.0128 clip_frac=17.2%\n"}
+,{"stream_name":"stdout","time":3209.983797895,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.55\n"}
+,{"stream_name":"stdout","time":3209.9838319,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.58\n"}
+,{"stream_name":"stdout","time":3218.092833244,"data":"[MAPPO hard] it=2060 steps=263680 eps=3402 win10=1.00 death10=67.4% critic_loss=5.2453 ent=0.619 kl=0.0116 clip_frac=8.0%\n"}
+,{"stream_name":"stdout","time":3218.092885271,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.51\n"}
+,{"stream_name":"stdout","time":3218.092938202,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.57\n"}
+,{"stream_name":"stdout","time":3226.420737665,"data":"[MAPPO hard] it=2070 steps=264960 eps=3421 win10=1.00 death10=66.7% critic_loss=7.8466 ent=0.517 kl=0.0042 clip_frac=4.3%\n"}
+,{"stream_name":"stdout","time":3226.420777215,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.49\n"}
+,{"stream_name":"stdout","time":3226.420783881,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.52\n"}
+,{"stream_name":"stdout","time":3234.682211311,"data":"[MAPPO hard] it=2080 steps=266240 eps=3440 win10=1.00 death10=62.0% critic_loss=6.6285 ent=0.458 kl=0.0049 clip_frac=5.6%\n"}
+,{"stream_name":"stdout","time":3234.682253045,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.56\n"}
+,{"stream_name":"stdout","time":3234.682260393,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.54\n"}
+,{"stream_name":"stdout","time":3243.2525257,"data":"[MAPPO hard] it=2090 steps=267520 eps=3458 win10=1.00 death10=62.0% critic_loss=6.9683 ent=0.513 kl=0.0061 clip_frac=6.4%\n"}
+,{"stream_name":"stdout","time":3243.252552703,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":3243.252557363,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.56\n"}
+,{"stream_name":"stdout","time":3253.178492165,"data":"[MAPPO hard] it=2100 steps=268800 eps=3490 win10=1.00 death10=61.0% critic_loss=6.8519 ent=0.435 kl=0.0035 clip_frac=4.4%\n"}
+,{"stream_name":"stdout","time":3253.17853029,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.62\n"}
+,{"stream_name":"stdout","time":3253.178536529,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.61\n"}
+,{"stream_name":"stdout","time":3263.108251177,"data":"[MAPPO hard] it=2110 steps=270080 eps=3521 win10=1.00 death10=60.6% critic_loss=6.3056 ent=0.417 kl=0.0030 clip_frac=4.0%\n"}
+,{"stream_name":"stdout","time":3263.108326056,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.60\n"}
+,{"stream_name":"stdout","time":3263.108334031,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3272.961706543,"data":"[MAPPO hard] it=2120 steps=271360 eps=3553 win10=1.00 death10=57.5% critic_loss=5.9749 ent=0.428 kl=0.0077 clip_frac=8.3%\n"}
+,{"stream_name":"stdout","time":3272.961747349,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.65\n"}
+,{"stream_name":"stdout","time":3272.961754448,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":3282.910343347,"data":"[MAPPO hard] it=2130 steps=272640 eps=3585 win10=1.00 death10=61.2% critic_loss=6.9052 ent=0.425 kl=0.0047 clip_frac=5.3%\n"}
+,{"stream_name":"stdout","time":3282.910371343,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.71\n"}
+,{"stream_name":"stdout","time":3282.910377405,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3292.78968634,"data":"[MAPPO hard] it=2140 steps=273920 eps=3619 win10=1.00 death10=59.5% critic_loss=6.2203 ent=0.434 kl=0.0071 clip_frac=8.4%\n"}
+,{"stream_name":"stdout","time":3292.789732481,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3292.789737507,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.70\n"}
+,{"stream_name":"stdout","time":3302.261935654,"data":"[MAPPO hard] it=2150 steps=275200 eps=3650 win10=1.00 death10=58.4% critic_loss=7.1655 ent=0.467 kl=0.0050 clip_frac=5.6%\n"}
+,{"stream_name":"stdout","time":3302.261976532,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.68\n"}
+,{"stream_name":"stdout","time":3302.26198364,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.70\n"}
+,{"stream_name":"stdout","time":3311.968891604,"data":"[MAPPO hard] it=2160 steps=276480 eps=3683 win10=1.00 death10=56.5% critic_loss=5.4091 ent=0.496 kl=0.0093 clip_frac=9.2%\n"}
+,{"stream_name":"stdout","time":3311.968937906,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.71\n"}
+,{"stream_name":"stdout","time":3311.968944637,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.76\n"}
+,{"stream_name":"stdout","time":3320.822864008,"data":"[MAPPO hard] it=2170 steps=277760 eps=3705 win10=1.00 death10=59.0% critic_loss=6.7710 ent=0.447 kl=0.0076 clip_frac=7.8%\n"}
+,{"stream_name":"stdout","time":3320.822932719,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.74\n"}
+,{"stream_name":"stdout","time":3320.822942325,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.77\n"}
+,{"stream_name":"stdout","time":3330.075668801,"data":"[MAPPO hard] it=2180 steps=279040 eps=3733 win10=1.00 death10=61.4% critic_loss=0.1190 ent=1.420 kl=0.0139 clip_frac=20.9%\n"}
+,{"stream_name":"stdout","time":3330.07572737,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":3330.075735114,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3338.161031176,"data":"[MAPPO hard] it=2190 steps=280320 eps=3745 win10=1.00 death10=60.0% critic_loss=6.1211 ent=0.495 kl=0.0074 clip_frac=6.6%\n"}
+,{"stream_name":"stdout","time":3338.161069609,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.64\n"}
+,{"stream_name":"stdout","time":3338.161074979,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.69\n"}
+,{"stream_name":"stdout","time":3346.61863677,"data":"[MAPPO hard] it=2200 steps=281600 eps=3765 win10=1.00 death10=61.5% critic_loss=6.6147 ent=0.605 kl=0.0054 clip_frac=5.1%\n"}
+,{"stream_name":"stdout","time":3346.618672303,"data":"[hard vs heur_aggressive] recent wins 20/20 | K/D 1.66\n"}
+,{"stream_name":"stdout","time":3346.61867763,"data":"[hard vs heur_zone] recent wins 20/20 | K/D 1.67\n"}
+,{"stream_name":"stdout","time":3352.308570561,"data":"MAPPO hard elapsed 1798.7 sec / steps 282368 (157.0 env steps/s)\n"}
+,{"stream_name":"stdout","time":3352.308598076,"data":"Easy training seconds: 1499.0\n"}
+,{"stream_name":"stdout","time":3352.308602569,"data":"Easy completed training episodes: {'random': 941, 'self_play': 629, 'heur_aggressive': 302, 'heur_zone': 329}\n"}
+,{"stream_name":"stdout","time":3352.308606419,"data":"Hard training seconds: 1798.7\n"}
+,{"stream_name":"stdout","time":3352.308610115,"data":"Hard completed training episodes: {'heur_aggressive': 1903, 'heur_zone': 1881}\n"}
+,{"stream_name":"stdout","time":3352.308613527,"data":"Total training seconds: 3297.7\n"}
+,{"stream_name":"stdout","time":3352.424330666,"data":"PASS TorchScript interface easy (81, 21)\n"}
+,{"stream_name":"stdout","time":3352.425259216,"data":"PASS TorchScript interface hard (81, 21)\n"}
+,{"stream_name":"stdout","time":3353.01685506,"data":"Staff base policy: /kaggle/input/models/kimanh2002/base-policy/pytorch/state3/1/base_policy_hard.pt\n"}
+,{"stream_name":"stdout","time":3356.330944405,"data":"easy_to_easy random [easy] win 100.0% | draw   0.0% | loss   0.0% | kill 100.0% | death   0.1% | K/D 810.00 | len 55\n"}
+,{"stream_name":"stdout","time":3371.285651507,"data":"easy_to_easy base_policy [easy] win  95.0% | draw   0.0% | loss   5.0% | kill  95.5% | death  42.0% | K/D 2.27 | len 206\n"}
+,{"stream_name":"stdout","time":3420.178554078,"data":"hard_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill  99.6% | death   0.0% | K/D 4034.00 | len 338\n"}
+,{"stream_name":"stdout","time":3504.339434732,"data":"hard_to_hard base_policy [hard] win   6.0% | draw   0.0% | loss  94.0% | kill  68.2% | death  85.8% | K/D 0.79 | len 472\n"}
+,{"stream_name":"stdout","time":3514.427003758,"data":"easy_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill 100.0% | death   0.2% | K/D 404.90 | len 68\n"}
+,{"stream_name":"stdout","time":3581.745550272,"data":"easy_to_hard base_policy [hard] win  62.0% | draw   0.0% | loss  38.0% | kill  67.0% | death  44.3% | K/D 1.51 | len 352\n"}
+,{"stream_name":"stdout","time":3581.74558954,"data":"Saved /kaggle/working/results_A.json\n"}
+,{"stream_name":"stderr","time":3588.264193938,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3588.264249502,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3588.408835379,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3588.408883473,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3589.179658796,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3589.320062291,"data":"[NbConvertApp] Writing 362706 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3591.971754046,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3592.696899135,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":3592.696940899,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3592.697357481,"data":"[NbConvertApp] Writing 610323 bytes to __results__.html\n"}
+]

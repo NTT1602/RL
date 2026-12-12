@@ -1,0 +1,4044 @@
+{
+  "map_seeds": [
+    20263001,
+    20263002,
+    20263003,
+    20263004,
+    20263005,
+    20263006
+  ],
+  "matchups": [
+    {
+      "summary": {
+        "actor": "v10",
+        "temperature": 0.550000011920929,
+        "opponent": "aggressive",
+        "wins": 3,
+        "draws": 0,
+        "losses": 3,
+        "score": 0.5022633744855968,
+        "avg_red_alive": 5.166666666666667,
+        "avg_blue_alive": 3.3333333333333335,
+        "red_death_pct": 93.62139917695474,
+        "avg_alive_at_step_40": [
+          10.166666666666666,
+          7.0
+        ],
+        "mean_steps": 125.33333333333333,
+        "actions": {
+          "advance_without_enemy_pct": 53.080934904384776,
+          "attack_when_adjacent_pct": 100.0,
+          "aim_at_visible_target_pct_when_adjacent": 100.0,
+          "opening_advance_without_enemy_pct": 74.44124008651767,
+          "opening_stay_without_enemy_pct": 0.6488824801730353,
+          "no_enemy_decisions": 5177,
+          "adjacent_enemy_decisions": 3460
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 38,
+          "red_alive": 24,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 5,
+          "alive_at_steps": {
+            "20": [
+              46,
+              43
+            ],
+            "40": [
+              24,
+              0
+            ],
+            "80": [
+              24,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "blue",
+          "frames": 55,
+          "red_alive": 0,
+          "blue_alive": 3,
+          "first_red_loss": 5,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              41,
+              44
+            ],
+            "40": [
+              6,
+              7
+            ],
+            "80": [
+              0,
+              3
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 5,
+          "blue_alive": 6,
+          "first_red_loss": 7,
+          "first_blue_loss": 5,
+          "alive_at_steps": {
+            "20": [
+              47,
+              43
+            ],
+            "40": [
+              10,
+              8
+            ],
+            "80": [
+              5,
+              6
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 55,
+          "red_alive": 1,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              45,
+              50
+            ],
+            "40": [
+              8,
+              6
+            ],
+            "80": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 60,
+          "red_alive": 1,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              46,
+              46
+            ],
+            "40": [
+              11,
+              10
+            ],
+            "80": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "blue",
+          "frames": 44,
+          "red_alive": 0,
+          "blue_alive": 11,
+          "first_red_loss": 5,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              43,
+              49
+            ],
+            "40": [
+              2,
+              11
+            ],
+            "80": [
+              0,
+              11
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10",
+        "temperature": 0.550000011920929,
+        "opponent": "flank",
+        "wins": 2,
+        "draws": 1,
+        "losses": 3,
+        "score": 0.4337448559670782,
+        "avg_red_alive": 5.166666666666667,
+        "avg_blue_alive": 4.833333333333333,
+        "red_death_pct": 93.62139917695474,
+        "avg_alive_at_step_40": [
+          8.166666666666666,
+          7.666666666666667
+        ],
+        "mean_steps": 272.1666666666667,
+        "actions": {
+          "advance_without_enemy_pct": 43.76716090060406,
+          "attack_when_adjacent_pct": 100.0,
+          "aim_at_visible_target_pct_when_adjacent": 100.0,
+          "opening_advance_without_enemy_pct": 74.14940828402366,
+          "opening_stay_without_enemy_pct": 0.628698224852071,
+          "no_enemy_decisions": 9105,
+          "adjacent_enemy_decisions": 3399
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 40,
+          "red_alive": 17,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 5,
+          "alive_at_steps": {
+            "20": [
+              47,
+              39
+            ],
+            "40": [
+              17,
+              0
+            ],
+            "80": [
+              17,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "blue",
+          "frames": 42,
+          "red_alive": 0,
+          "blue_alive": 13,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              48
+            ],
+            "40": [
+              2,
+              13
+            ],
+            "80": [
+              0,
+              13
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "draw",
+          "frames": 500,
+          "red_alive": 2,
+          "blue_alive": 2,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              43,
+              44
+            ],
+            "40": [
+              8,
+              8
+            ],
+            "80": [
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 2,
+          "blue_alive": 5,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              47,
+              46
+            ],
+            "40": [
+              5,
+              7
+            ],
+            "80": [
+              2,
+              5
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "blue",
+          "frames": 51,
+          "red_alive": 0,
+          "blue_alive": 2,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              43,
+              42
+            ],
+            "40": [
+              6,
+              7
+            ],
+            "80": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 10,
+          "blue_alive": 7,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              42,
+              45
+            ],
+            "40": [
+              11,
+              11
+            ],
+            "80": [
+              10,
+              7
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10",
+        "temperature": 0.550000011920929,
+        "opponent": "formation",
+        "wins": 5,
+        "draws": 0,
+        "losses": 1,
+        "score": 0.7722222222222221,
+        "avg_red_alive": 7.833333333333333,
+        "avg_blue_alive": 3.3333333333333335,
+        "red_death_pct": 90.3292181069959,
+        "avg_alive_at_step_40": [
+          12.666666666666666,
+          8.333333333333334
+        ],
+        "mean_steps": 201.66666666666666,
+        "actions": {
+          "advance_without_enemy_pct": 43.400211193241816,
+          "attack_when_adjacent_pct": 100.0,
+          "aim_at_visible_target_pct_when_adjacent": 100.0,
+          "opening_advance_without_enemy_pct": 73.90235335440815,
+          "opening_stay_without_enemy_pct": 0.8429926238145417,
+          "no_enemy_decisions": 11364,
+          "adjacent_enemy_decisions": 3443
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 52,
+          "red_alive": 14,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 5,
+          "alive_at_steps": {
+            "20": [
+              48,
+              43
+            ],
+            "40": [
+              16,
+              3
+            ],
+            "80": [
+              14,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "blue",
+          "frames": 50,
+          "red_alive": 0,
+          "blue_alive": 10,
+          "first_red_loss": 6,
+          "first_blue_loss": 5,
+          "alive_at_steps": {
+            "20": [
+              48,
+              50
+            ],
+            "40": [
+              7,
+              13
+            ],
+            "80": [
+              0,
+              10
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 8,
+          "blue_alive": 4,
+          "first_red_loss": 7,
+          "first_blue_loss": 5,
+          "alive_at_steps": {
+            "20": [
+              50,
+              49
+            ],
+            "40": [
+              14,
+              8
+            ],
+            "80": [
+              8,
+              4
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 51,
+          "red_alive": 6,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              49,
+              49
+            ],
+            "40": [
+              11,
+              7
+            ],
+            "80": [
+              6,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 57,
+          "red_alive": 9,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              49,
+              47
+            ],
+            "40": [
+              15,
+              8
+            ],
+            "80": [
+              9,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 10,
+          "blue_alive": 6,
+          "first_red_loss": 6,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              49,
+              47
+            ],
+            "40": [
+              13,
+              11
+            ],
+            "80": [
+              10,
+              6
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10",
+        "temperature": 0.550000011920929,
+        "opponent": "green_kiting",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9843621399176956,
+        "avg_red_alive": 69.66666666666667,
+        "avg_blue_alive": 1.3333333333333333,
+        "red_death_pct": 13.991769547325095,
+        "avg_alive_at_step_40": [
+          79.0,
+          64.66666666666667
+        ],
+        "mean_steps": 259.3333333333333,
+        "actions": {
+          "advance_without_enemy_pct": 41.36243291592129,
+          "attack_when_adjacent_pct": 100.0,
+          "aim_at_visible_target_pct_when_adjacent": 100.0,
+          "opening_advance_without_enemy_pct": 74.72321580650656,
+          "opening_stay_without_enemy_pct": 1.1241696474195197,
+          "no_enemy_decisions": 69875,
+          "adjacent_enemy_decisions": 3561
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 132,
+          "red_alive": 70,
+          "blue_alive": 0,
+          "first_red_loss": 27,
+          "first_blue_loss": 17,
+          "alive_at_steps": {
+            "20": [
+              81,
+              79
+            ],
+            "40": [
+              79,
+              65
+            ],
+            "80": [
+              76,
+              41
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 122,
+          "red_alive": 75,
+          "blue_alive": 0,
+          "first_red_loss": 23,
+          "first_blue_loss": 17,
+          "alive_at_steps": {
+            "20": [
+              81,
+              77
+            ],
+            "40": [
+              78,
+              67
+            ],
+            "80": [
+              77,
+              43
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 68,
+          "blue_alive": 1,
+          "first_red_loss": 33,
+          "first_blue_loss": 18,
+          "alive_at_steps": {
+            "20": [
+              81,
+              78
+            ],
+            "40": [
+              80,
+              68
+            ],
+            "80": [
+              77,
+              46
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 166,
+          "red_alive": 73,
+          "blue_alive": 0,
+          "first_red_loss": 15,
+          "first_blue_loss": 12,
+          "alive_at_steps": {
+            "20": [
+              80,
+              73
+            ],
+            "40": [
+              78,
+              61
+            ],
+            "80": [
+              77,
+              47
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 136,
+          "red_alive": 66,
+          "blue_alive": 0,
+          "first_red_loss": 32,
+          "first_blue_loss": 15,
+          "alive_at_steps": {
+            "20": [
+              81,
+              80
+            ],
+            "40": [
+              80,
+              68
+            ],
+            "80": [
+              74,
+              42
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 66,
+          "blue_alive": 7,
+          "first_red_loss": 22,
+          "first_blue_loss": 11,
+          "alive_at_steps": {
+            "20": [
+              81,
+              76
+            ],
+            "40": [
+              79,
+              59
+            ],
+            "80": [
+              79,
+              38
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10",
+        "temperature": 0.550000011920929,
+        "opponent": "v10_easy",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9199588477366256,
+        "avg_red_alive": 25.166666666666668,
+        "avg_blue_alive": 9.0,
+        "red_death_pct": 68.93004115226337,
+        "avg_alive_at_step_40": [
+          27.0,
+          13.5
+        ],
+        "mean_steps": 500.0,
+        "actions": {
+          "advance_without_enemy_pct": 36.862788205226856,
+          "attack_when_adjacent_pct": 99.96890547263682,
+          "aim_at_visible_target_pct_when_adjacent": 99.96890547263682,
+          "opening_advance_without_enemy_pct": 74.50047573739296,
+          "opening_stay_without_enemy_pct": 0.4123057405645417,
+          "no_enemy_decisions": 72778,
+          "adjacent_enemy_decisions": 3216
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 29,
+          "blue_alive": 7,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              53,
+              50
+            ],
+            "40": [
+              29,
+              8
+            ],
+            "80": [
+              29,
+              7
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 19,
+          "blue_alive": 4,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              51,
+              50
+            ],
+            "40": [
+              21,
+              10
+            ],
+            "80": [
+              19,
+              4
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 28,
+          "blue_alive": 12,
+          "first_red_loss": 8,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              50,
+              46
+            ],
+            "40": [
+              28,
+              16
+            ],
+            "80": [
+              28,
+              12
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 26,
+          "blue_alive": 13,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              54,
+              52
+            ],
+            "40": [
+              27,
+              17
+            ],
+            "80": [
+              26,
+              13
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 25,
+          "blue_alive": 10,
+          "first_red_loss": 6,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              54,
+              49
+            ],
+            "40": [
+              31,
+              18
+            ],
+            "80": [
+              25,
+              10
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 24,
+          "blue_alive": 8,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              50,
+              45
+            ],
+            "40": [
+              26,
+              12
+            ],
+            "80": [
+              24,
+              8
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10",
+        "temperature": 0.550000011920929,
+        "opponent": "zone",
+        "wins": 5,
+        "draws": 0,
+        "losses": 1,
+        "score": 0.7748971193415638,
+        "avg_red_alive": 9.666666666666666,
+        "avg_blue_alive": 3.0,
+        "red_death_pct": 88.06584362139918,
+        "avg_alive_at_step_40": [
+          12.333333333333334,
+          7.0
+        ],
+        "mean_steps": 120.66666666666667,
+        "actions": {
+          "advance_without_enemy_pct": 53.09139784946237,
+          "attack_when_adjacent_pct": 100.0,
+          "aim_at_visible_target_pct_when_adjacent": 100.0,
+          "opening_advance_without_enemy_pct": 74.15238789646372,
+          "opening_stay_without_enemy_pct": 0.6562158220925993,
+          "no_enemy_decisions": 5952,
+          "adjacent_enemy_decisions": 3497
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 40,
+          "red_alive": 21,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 5,
+          "alive_at_steps": {
+            "20": [
+              48,
+              40
+            ],
+            "40": [
+              21,
+              0
+            ],
+            "80": [
+              21,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 42,
+          "red_alive": 12,
+          "blue_alive": 0,
+          "first_red_loss": 5,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              45,
+              47
+            ],
+            "40": [
+              13,
+              3
+            ],
+            "80": [
+              12,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 53,
+          "red_alive": 8,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 5,
+          "alive_at_steps": {
+            "20": [
+              47,
+              45
+            ],
+            "40": [
+              13,
+              8
+            ],
+            "80": [
+              8,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 7,
+          "blue_alive": 2,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              50,
+              50
+            ],
+            "40": [
+              12,
+              8
+            ],
+            "80": [
+              7,
+              2
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 44,
+          "red_alive": 10,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              47,
+              46
+            ],
+            "40": [
+              11,
+              4
+            ],
+            "80": [
+              10,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "blue",
+          "frames": 45,
+          "red_alive": 0,
+          "blue_alive": 16,
+          "first_red_loss": 5,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              53
+            ],
+            "40": [
+              4,
+              19
+            ],
+            "80": [
+              0,
+              16
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10_unit_temperature",
+        "temperature": 1.0,
+        "opponent": "aggressive",
+        "wins": 3,
+        "draws": 0,
+        "losses": 3,
+        "score": 0.49753086419753095,
+        "avg_red_alive": 5.833333333333333,
+        "avg_blue_alive": 7.833333333333333,
+        "red_death_pct": 92.79835390946502,
+        "avg_alive_at_step_40": [
+          10.666666666666666,
+          10.833333333333334
+        ],
+        "mean_steps": 424.3333333333333,
+        "actions": {
+          "advance_without_enemy_pct": 39.335675503034174,
+          "attack_when_adjacent_pct": 100.0,
+          "aim_at_visible_target_pct_when_adjacent": 100.0,
+          "opening_advance_without_enemy_pct": 63.95274584929757,
+          "opening_stay_without_enemy_pct": 2.426564495530013,
+          "no_enemy_decisions": 15655,
+          "adjacent_enemy_decisions": 3341
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 11,
+          "blue_alive": 6,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              45,
+              49
+            ],
+            "40": [
+              14,
+              10
+            ],
+            "80": [
+              11,
+              6
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 46,
+          "red_alive": 8,
+          "blue_alive": 0,
+          "first_red_loss": 5,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              49
+            ],
+            "40": [
+              10,
+              4
+            ],
+            "80": [
+              8,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 8,
+          "blue_alive": 5,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              49,
+              49
+            ],
+            "40": [
+              16,
+              9
+            ],
+            "80": [
+              8,
+              5
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 1,
+          "blue_alive": 11,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              48,
+              50
+            ],
+            "40": [
+              7,
+              13
+            ],
+            "80": [
+              1,
+              11
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 2,
+          "blue_alive": 15,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              47,
+              48
+            ],
+            "40": [
+              7,
+              18
+            ],
+            "80": [
+              2,
+              15
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 5,
+          "blue_alive": 10,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              45,
+              47
+            ],
+            "40": [
+              10,
+              11
+            ],
+            "80": [
+              5,
+              10
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10_unit_temperature",
+        "temperature": 1.0,
+        "opponent": "flank",
+        "wins": 2,
+        "draws": 0,
+        "losses": 4,
+        "score": 0.365843621399177,
+        "avg_red_alive": 4.833333333333333,
+        "avg_blue_alive": 5.5,
+        "red_death_pct": 94.03292181069959,
+        "avg_alive_at_step_40": [
+          8.5,
+          7.666666666666667
+        ],
+        "mean_steps": 195.16666666666666,
+        "actions": {
+          "advance_without_enemy_pct": 55.34939759036145,
+          "attack_when_adjacent_pct": 100.0,
+          "aim_at_visible_target_pct_when_adjacent": 100.0,
+          "opening_advance_without_enemy_pct": 64.34108527131782,
+          "opening_stay_without_enemy_pct": 2.1640826873385013,
+          "no_enemy_decisions": 4150,
+          "adjacent_enemy_decisions": 3336
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 39,
+          "red_alive": 16,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              39
+            ],
+            "40": [
+              16,
+              0
+            ],
+            "80": [
+              16,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "blue",
+          "frames": 43,
+          "red_alive": 0,
+          "blue_alive": 10,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              49
+            ],
+            "40": [
+              5,
+              11
+            ],
+            "80": [
+              0,
+              10
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 1,
+          "blue_alive": 8,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              45,
+              45
+            ],
+            "40": [
+              7,
+              12
+            ],
+            "80": [
+              1,
+              8
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 45,
+          "red_alive": 11,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              46,
+              44
+            ],
+            "40": [
+              13,
+              3
+            ],
+            "80": [
+              11,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "blue",
+          "frames": 44,
+          "red_alive": 0,
+          "blue_alive": 8,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              45
+            ],
+            "40": [
+              3,
+              10
+            ],
+            "80": [
+              0,
+              8
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 1,
+          "blue_alive": 7,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              44
+            ],
+            "40": [
+              7,
+              10
+            ],
+            "80": [
+              1,
+              7
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10_unit_temperature",
+        "temperature": 1.0,
+        "opponent": "formation",
+        "wins": 4,
+        "draws": 0,
+        "losses": 2,
+        "score": 0.6362139917695473,
+        "avg_red_alive": 6.5,
+        "avg_blue_alive": 4.166666666666667,
+        "red_death_pct": 91.9753086419753,
+        "avg_alive_at_step_40": [
+          13.666666666666666,
+          10.333333333333334
+        ],
+        "mean_steps": 349.6666666666667,
+        "actions": {
+          "advance_without_enemy_pct": 40.50426136363637,
+          "attack_when_adjacent_pct": 99.97101449275362,
+          "aim_at_visible_target_pct_when_adjacent": 99.97101449275362,
+          "opening_advance_without_enemy_pct": 63.4597875569044,
+          "opening_stay_without_enemy_pct": 2.4279210925644916,
+          "no_enemy_decisions": 14080,
+          "adjacent_enemy_decisions": 3450
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 45,
+          "red_alive": 16,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              48,
+              45
+            ],
+            "40": [
+              18,
+              5
+            ],
+            "80": [
+              16,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 6,
+          "blue_alive": 2,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              50,
+              49
+            ],
+            "40": [
+              11,
+              7
+            ],
+            "80": [
+              6,
+              2
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 12,
+          "blue_alive": 8,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              52,
+              50
+            ],
+            "40": [
+              20,
+              13
+            ],
+            "80": [
+              12,
+              8
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "blue",
+          "frames": 53,
+          "red_alive": 0,
+          "blue_alive": 6,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              49,
+              51
+            ],
+            "40": [
+              11,
+              15
+            ],
+            "80": [
+              0,
+              6
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 2,
+          "blue_alive": 1,
+          "first_red_loss": 6,
+          "first_blue_loss": 5,
+          "alive_at_steps": {
+            "20": [
+              50,
+              50
+            ],
+            "40": [
+              11,
+              9
+            ],
+            "80": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 3,
+          "blue_alive": 8,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              49,
+              48
+            ],
+            "40": [
+              11,
+              13
+            ],
+            "80": [
+              3,
+              8
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10_unit_temperature",
+        "temperature": 1.0,
+        "opponent": "green_kiting",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9790123456790125,
+        "avg_red_alive": 68.0,
+        "avg_blue_alive": 4.0,
+        "red_death_pct": 16.049382716049386,
+        "avg_alive_at_step_40": [
+          80.33333333333333,
+          67.83333333333333
+        ],
+        "mean_steps": 341.0,
+        "actions": {
+          "advance_without_enemy_pct": 37.434880686243766,
+          "attack_when_adjacent_pct": 99.97307485191169,
+          "aim_at_visible_target_pct_when_adjacent": 99.97307485191169,
+          "opening_advance_without_enemy_pct": 63.108227661456795,
+          "opening_stay_without_enemy_pct": 2.9637275140076675,
+          "no_enemy_decisions": 98857,
+          "adjacent_enemy_decisions": 3714
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 255,
+          "red_alive": 63,
+          "blue_alive": 0,
+          "first_red_loss": 56,
+          "first_blue_loss": 13,
+          "alive_at_steps": {
+            "20": [
+              81,
+              79
+            ],
+            "40": [
+              81,
+              73
+            ],
+            "80": [
+              74,
+              53
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 71,
+          "blue_alive": 20,
+          "first_red_loss": 63,
+          "first_blue_loss": 20,
+          "alive_at_steps": {
+            "20": [
+              81,
+              80
+            ],
+            "40": [
+              81,
+              74
+            ],
+            "80": [
+              80,
+              68
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 66,
+          "blue_alive": 1,
+          "first_red_loss": 56,
+          "first_blue_loss": 25,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              66
+            ],
+            "80": [
+              80,
+              58
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 148,
+          "red_alive": 71,
+          "blue_alive": 0,
+          "first_red_loss": 16,
+          "first_blue_loss": 13,
+          "alive_at_steps": {
+            "20": [
+              80,
+              75
+            ],
+            "40": [
+              78,
+              61
+            ],
+            "80": [
+              75,
+              42
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 143,
+          "red_alive": 66,
+          "blue_alive": 0,
+          "first_red_loss": 55,
+          "first_blue_loss": 14,
+          "alive_at_steps": {
+            "20": [
+              81,
+              80
+            ],
+            "40": [
+              81,
+              73
+            ],
+            "80": [
+              79,
+              47
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 71,
+          "blue_alive": 3,
+          "first_red_loss": 30,
+          "first_blue_loss": 14,
+          "alive_at_steps": {
+            "20": [
+              81,
+              77
+            ],
+            "40": [
+              80,
+              60
+            ],
+            "80": [
+              78,
+              33
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10_unit_temperature",
+        "temperature": 1.0,
+        "opponent": "v10_easy",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9209876543209878,
+        "avg_red_alive": 25.833333333333332,
+        "avg_blue_alive": 8.833333333333334,
+        "red_death_pct": 68.10699588477367,
+        "avg_alive_at_step_40": [
+          27.5,
+          13.333333333333334
+        ],
+        "mean_steps": 500.0,
+        "actions": {
+          "advance_without_enemy_pct": 35.4584003509285,
+          "attack_when_adjacent_pct": 99.96869129618034,
+          "aim_at_visible_target_pct_when_adjacent": 99.96869129618034,
+          "opening_advance_without_enemy_pct": 64.43398837531137,
+          "opening_stay_without_enemy_pct": 2.2419042347079987,
+          "no_enemy_decisions": 75229,
+          "adjacent_enemy_decisions": 3194
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 21,
+          "blue_alive": 6,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              53,
+              52
+            ],
+            "40": [
+              23,
+              10
+            ],
+            "80": [
+              21,
+              6
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 23,
+          "blue_alive": 5,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              52,
+              48
+            ],
+            "40": [
+              25,
+              9
+            ],
+            "80": [
+              23,
+              5
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 25,
+          "blue_alive": 12,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              50,
+              49
+            ],
+            "40": [
+              26,
+              18
+            ],
+            "80": [
+              25,
+              12
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 26,
+          "blue_alive": 7,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              56,
+              49
+            ],
+            "40": [
+              30,
+              14
+            ],
+            "80": [
+              26,
+              7
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 31,
+          "blue_alive": 15,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              53,
+              44
+            ],
+            "40": [
+              32,
+              19
+            ],
+            "80": [
+              31,
+              15
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 29,
+          "blue_alive": 8,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              52,
+              44
+            ],
+            "40": [
+              29,
+              10
+            ],
+            "80": [
+              29,
+              8
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v10_unit_temperature",
+        "temperature": 1.0,
+        "opponent": "zone",
+        "wins": 3,
+        "draws": 0,
+        "losses": 3,
+        "score": 0.49979423868312767,
+        "avg_red_alive": 6.0,
+        "avg_blue_alive": 6.166666666666667,
+        "red_death_pct": 92.5925925925926,
+        "avg_alive_at_step_40": [
+          10.666666666666666,
+          10.833333333333334
+        ],
+        "mean_steps": 274.8333333333333,
+        "actions": {
+          "advance_without_enemy_pct": 43.40325843893089,
+          "attack_when_adjacent_pct": 100.0,
+          "aim_at_visible_target_pct_when_adjacent": 100.0,
+          "opening_advance_without_enemy_pct": 63.40319049108539,
+          "opening_stay_without_enemy_pct": 2.3146700031279326,
+          "no_enemy_decisions": 9391,
+          "adjacent_enemy_decisions": 3410
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 3,
+          "blue_alive": 1,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              45,
+              49
+            ],
+            "40": [
+              9,
+              8
+            ],
+            "80": [
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 47,
+          "red_alive": 7,
+          "blue_alive": 0,
+          "first_red_loss": 5,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              49
+            ],
+            "40": [
+              9,
+              4
+            ],
+            "80": [
+              7,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 48,
+          "red_alive": 16,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              51,
+              47
+            ],
+            "40": [
+              17,
+              6
+            ],
+            "80": [
+              16,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 7,
+          "blue_alive": 10,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              50,
+              51
+            ],
+            "40": [
+              13,
+              16
+            ],
+            "80": [
+              7,
+              10
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 3,
+          "blue_alive": 10,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              48,
+              47
+            ],
+            "40": [
+              10,
+              11
+            ],
+            "80": [
+              3,
+              10
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "blue",
+          "frames": 54,
+          "red_alive": 0,
+          "blue_alive": 16,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              45,
+              49
+            ],
+            "40": [
+              6,
+              20
+            ],
+            "80": [
+              0,
+              16
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v8",
+        "temperature": 1.0,
+        "opponent": "aggressive",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9279835390946504,
+        "avg_red_alive": 22.666666666666668,
+        "avg_blue_alive": 0.0,
+        "red_death_pct": 72.01646090534979,
+        "avg_alive_at_step_40": [
+          22.666666666666668,
+          0.0
+        ],
+        "mean_steps": 37.5,
+        "actions": {
+          "advance_without_enemy_pct": 53.98457583547558,
+          "attack_when_adjacent_pct": 99.91494187694924,
+          "aim_at_visible_target_pct_when_adjacent": 99.91494187694924,
+          "opening_advance_without_enemy_pct": 55.90551181102362,
+          "opening_stay_without_enemy_pct": 1.4358499305233905,
+          "no_enemy_decisions": 2334,
+          "adjacent_enemy_decisions": 3527
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 38,
+          "red_alive": 20,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              49,
+              47
+            ],
+            "40": [
+              20,
+              0
+            ],
+            "80": [
+              20,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 38,
+          "red_alive": 23,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              51,
+              49
+            ],
+            "40": [
+              23,
+              0
+            ],
+            "80": [
+              23,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 37,
+          "red_alive": 23,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              51,
+              43
+            ],
+            "40": [
+              23,
+              0
+            ],
+            "80": [
+              23,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 38,
+          "red_alive": 24,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              50,
+              44
+            ],
+            "40": [
+              24,
+              0
+            ],
+            "80": [
+              24,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 37,
+          "red_alive": 24,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              51,
+              45
+            ],
+            "40": [
+              24,
+              0
+            ],
+            "80": [
+              24,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 37,
+          "red_alive": 22,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              49,
+              48
+            ],
+            "40": [
+              22,
+              0
+            ],
+            "80": [
+              22,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v8",
+        "temperature": 1.0,
+        "opponent": "flank",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9269547325102883,
+        "avg_red_alive": 21.833333333333332,
+        "avg_blue_alive": 0.0,
+        "red_death_pct": 73.04526748971195,
+        "avg_alive_at_step_40": [
+          21.833333333333332,
+          0.0
+        ],
+        "mean_steps": 36.666666666666664,
+        "actions": {
+          "advance_without_enemy_pct": 51.06725734997986,
+          "attack_when_adjacent_pct": 99.88607234406152,
+          "aim_at_visible_target_pct_when_adjacent": 99.88607234406152,
+          "opening_advance_without_enemy_pct": 55.79641847313855,
+          "opening_stay_without_enemy_pct": 1.5551366635249764,
+          "no_enemy_decisions": 2483,
+          "adjacent_enemy_decisions": 3511
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 39,
+          "red_alive": 21,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              50,
+              40
+            ],
+            "40": [
+              21,
+              0
+            ],
+            "80": [
+              21,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 36,
+          "red_alive": 25,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              47,
+              44
+            ],
+            "40": [
+              25,
+              0
+            ],
+            "80": [
+              25,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 35,
+          "red_alive": 24,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              50,
+              42
+            ],
+            "40": [
+              24,
+              0
+            ],
+            "80": [
+              24,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 37,
+          "red_alive": 21,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              51,
+              42
+            ],
+            "40": [
+              21,
+              0
+            ],
+            "80": [
+              21,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 36,
+          "red_alive": 22,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              48,
+              48
+            ],
+            "40": [
+              22,
+              0
+            ],
+            "80": [
+              22,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 37,
+          "red_alive": 18,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              49,
+              42
+            ],
+            "40": [
+              18,
+              0
+            ],
+            "80": [
+              18,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v8",
+        "temperature": 1.0,
+        "opponent": "formation",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9267489711934158,
+        "avg_red_alive": 21.666666666666668,
+        "avg_blue_alive": 0.0,
+        "red_death_pct": 73.25102880658436,
+        "avg_alive_at_step_40": [
+          22.333333333333332,
+          1.1666666666666667
+        ],
+        "mean_steps": 39.5,
+        "actions": {
+          "advance_without_enemy_pct": 53.34394904458599,
+          "attack_when_adjacent_pct": 99.74711997752178,
+          "aim_at_visible_target_pct_when_adjacent": 99.74711997752178,
+          "opening_advance_without_enemy_pct": 56.27272727272727,
+          "opening_stay_without_enemy_pct": 1.4090909090909092,
+          "no_enemy_decisions": 2512,
+          "adjacent_enemy_decisions": 3559
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 35,
+          "red_alive": 24,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              49,
+              45
+            ],
+            "40": [
+              24,
+              0
+            ],
+            "80": [
+              24,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 36,
+          "red_alive": 24,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              51,
+              44
+            ],
+            "40": [
+              24,
+              0
+            ],
+            "80": [
+              24,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 42,
+          "red_alive": 21,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              53,
+              46
+            ],
+            "40": [
+              22,
+              3
+            ],
+            "80": [
+              21,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 48,
+          "red_alive": 14,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              53,
+              46
+            ],
+            "40": [
+              17,
+              4
+            ],
+            "80": [
+              14,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 39,
+          "red_alive": 24,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              51,
+              48
+            ],
+            "40": [
+              24,
+              0
+            ],
+            "80": [
+              24,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 37,
+          "red_alive": 23,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 9,
+          "alive_at_steps": {
+            "20": [
+              50,
+              49
+            ],
+            "40": [
+              23,
+              0
+            ],
+            "80": [
+              23,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v8",
+        "temperature": 1.0,
+        "opponent": "green_kiting",
+        "wins": 3,
+        "draws": 3,
+        "losses": 0,
+        "score": 0.7168724279835391,
+        "avg_red_alive": 71.0,
+        "avg_blue_alive": 57.333333333333336,
+        "red_death_pct": 12.345679012345679,
+        "avg_alive_at_step_40": [
+          80.5,
+          80.83333333333333
+        ],
+        "mean_steps": 500.0,
+        "actions": {
+          "advance_without_enemy_pct": 31.946281859143653,
+          "attack_when_adjacent_pct": 99.91961414790997,
+          "aim_at_visible_target_pct_when_adjacent": 99.91961414790997,
+          "opening_advance_without_enemy_pct": 28.96686561020786,
+          "opening_stay_without_enemy_pct": 12.862728956575427,
+          "no_enemy_decisions": 204847,
+          "adjacent_enemy_decisions": 1244
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 44,
+          "blue_alive": 21,
+          "first_red_loss": 157,
+          "first_blue_loss": 143,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              81,
+              81
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "draw",
+          "frames": 500,
+          "red_alive": 81,
+          "blue_alive": 81,
+          "first_red_loss": null,
+          "first_blue_loss": null,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              81,
+              81
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "draw",
+          "frames": 500,
+          "red_alive": 81,
+          "blue_alive": 81,
+          "first_red_loss": null,
+          "first_blue_loss": null,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              81,
+              81
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 77,
+          "blue_alive": 75,
+          "first_red_loss": 32,
+          "first_blue_loss": 37,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              78,
+              80
+            ],
+            "80": [
+              78,
+              76
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "draw",
+          "frames": 500,
+          "red_alive": 81,
+          "blue_alive": 81,
+          "first_red_loss": null,
+          "first_blue_loss": null,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              81,
+              81
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 62,
+          "blue_alive": 5,
+          "first_red_loss": 375,
+          "first_blue_loss": 123,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              81,
+              81
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v8",
+        "temperature": 1.0,
+        "opponent": "v10_easy",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9267489711934158,
+        "avg_red_alive": 22.833333333333332,
+        "avg_blue_alive": 1.1666666666666667,
+        "red_death_pct": 71.81069958847736,
+        "avg_alive_at_step_40": [
+          39.333333333333336,
+          16.5
+        ],
+        "mean_steps": 267.3333333333333,
+        "actions": {
+          "advance_without_enemy_pct": 29.329182944408466,
+          "attack_when_adjacent_pct": 99.94366197183099,
+          "aim_at_visible_target_pct_when_adjacent": 99.94366197183099,
+          "opening_advance_without_enemy_pct": 44.27777777777778,
+          "opening_stay_without_enemy_pct": 4.222222222222222,
+          "no_enemy_decisions": 47867,
+          "adjacent_enemy_decisions": 3550
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 133,
+          "red_alive": 18,
+          "blue_alive": 0,
+          "first_red_loss": 12,
+          "first_blue_loss": 10,
+          "alive_at_steps": {
+            "20": [
+              67,
+              60
+            ],
+            "40": [
+              36,
+              19
+            ],
+            "80": [
+              26,
+              7
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 134,
+          "red_alive": 19,
+          "blue_alive": 0,
+          "first_red_loss": 10,
+          "first_blue_loss": 9,
+          "alive_at_steps": {
+            "20": [
+              66,
+              54
+            ],
+            "40": [
+              36,
+              16
+            ],
+            "80": [
+              27,
+              6
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 283,
+          "red_alive": 19,
+          "blue_alive": 0,
+          "first_red_loss": 10,
+          "first_blue_loss": 9,
+          "alive_at_steps": {
+            "20": [
+              68,
+              51
+            ],
+            "40": [
+              38,
+              12
+            ],
+            "80": [
+              38,
+              9
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 227,
+          "red_alive": 28,
+          "blue_alive": 0,
+          "first_red_loss": 11,
+          "first_blue_loss": 9,
+          "alive_at_steps": {
+            "20": [
+              70,
+              60
+            ],
+            "40": [
+              43,
+              16
+            ],
+            "80": [
+              41,
+              10
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 327,
+          "red_alive": 22,
+          "blue_alive": 0,
+          "first_red_loss": 10,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              67,
+              55
+            ],
+            "40": [
+              42,
+              23
+            ],
+            "80": [
+              36,
+              9
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 31,
+          "blue_alive": 7,
+          "first_red_loss": 9,
+          "first_blue_loss": 10,
+          "alive_at_steps": {
+            "20": [
+              66,
+              54
+            ],
+            "40": [
+              41,
+              13
+            ],
+            "80": [
+              41,
+              11
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v8",
+        "temperature": 1.0,
+        "opponent": "zone",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9304526748971195,
+        "avg_red_alive": 24.666666666666668,
+        "avg_blue_alive": 0.0,
+        "red_death_pct": 69.54732510288066,
+        "avg_alive_at_step_40": [
+          24.833333333333332,
+          0.3333333333333333
+        ],
+        "mean_steps": 38.833333333333336,
+        "actions": {
+          "advance_without_enemy_pct": 51.506740681998416,
+          "attack_when_adjacent_pct": 99.82920580700257,
+          "aim_at_visible_target_pct_when_adjacent": 99.82920580700257,
+          "opening_advance_without_enemy_pct": 55.870069605568446,
+          "opening_stay_without_enemy_pct": 1.4385150812064966,
+          "no_enemy_decisions": 2522,
+          "adjacent_enemy_decisions": 3513
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 40,
+          "red_alive": 21,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              49,
+              45
+            ],
+            "40": [
+              21,
+              0
+            ],
+            "80": [
+              21,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 36,
+          "red_alive": 26,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              47,
+              43
+            ],
+            "40": [
+              26,
+              0
+            ],
+            "80": [
+              26,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 42,
+          "red_alive": 24,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              51,
+              48
+            ],
+            "40": [
+              25,
+              1
+            ],
+            "80": [
+              24,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 43,
+          "red_alive": 24,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              51,
+              47
+            ],
+            "40": [
+              24,
+              1
+            ],
+            "80": [
+              24,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 32,
+          "red_alive": 28,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              52,
+              47
+            ],
+            "40": [
+              28,
+              0
+            ],
+            "80": [
+              28,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 40,
+          "red_alive": 25,
+          "blue_alive": 0,
+          "first_red_loss": 8,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              51,
+              48
+            ],
+            "40": [
+              25,
+              0
+            ],
+            "80": [
+              25,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v9",
+        "temperature": 1.0,
+        "opponent": "aggressive",
+        "wins": 4,
+        "draws": 0,
+        "losses": 2,
+        "score": 0.6409465020576132,
+        "avg_red_alive": 7.5,
+        "avg_blue_alive": 1.3333333333333333,
+        "red_death_pct": 90.74074074074075,
+        "avg_alive_at_step_40": [
+          18.0,
+          11.833333333333334
+        ],
+        "mean_steps": 210.83333333333334,
+        "actions": {
+          "advance_without_enemy_pct": 36.7945572161499,
+          "attack_when_adjacent_pct": 99.77426636568849,
+          "aim_at_visible_target_pct_when_adjacent": 99.77426636568849,
+          "opening_advance_without_enemy_pct": 54.71576227390181,
+          "opening_stay_without_enemy_pct": 5.135658914728682,
+          "no_enemy_decisions": 8966,
+          "adjacent_enemy_decisions": 3544
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 40,
+          "red_alive": 20,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              50,
+              48
+            ],
+            "40": [
+              20,
+              0
+            ],
+            "80": [
+              20,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 3,
+          "blue_alive": 1,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              48,
+              45
+            ],
+            "40": [
+              18,
+              15
+            ],
+            "80": [
+              3,
+              1
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "blue",
+          "frames": 108,
+          "red_alive": 0,
+          "blue_alive": 1,
+          "first_red_loss": 7,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              49,
+              49
+            ],
+            "40": [
+              20,
+              21
+            ],
+            "80": [
+              3,
+              3
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "blue",
+          "frames": 70,
+          "red_alive": 0,
+          "blue_alive": 4,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              49,
+              47
+            ],
+            "40": [
+              18,
+              18
+            ],
+            "80": [
+              0,
+              4
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 7,
+          "blue_alive": 2,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              47,
+              41
+            ],
+            "40": [
+              15,
+              14
+            ],
+            "80": [
+              7,
+              2
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 47,
+          "red_alive": 15,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              51,
+              46
+            ],
+            "40": [
+              17,
+              3
+            ],
+            "80": [
+              15,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v9",
+        "temperature": 1.0,
+        "opponent": "flank",
+        "wins": 1,
+        "draws": 0,
+        "losses": 5,
+        "score": 0.22386831275720165,
+        "avg_red_alive": 2.5,
+        "avg_blue_alive": 10.166666666666666,
+        "red_death_pct": 96.91358024691358,
+        "avg_alive_at_step_40": [
+          10.166666666666666,
+          16.333333333333332
+        ],
+        "mean_steps": 126.66666666666667,
+        "actions": {
+          "advance_without_enemy_pct": 41.6980206118109,
+          "attack_when_adjacent_pct": 99.93836671802774,
+          "aim_at_visible_target_pct_when_adjacent": 99.93836671802774,
+          "opening_advance_without_enemy_pct": 53.893575600259574,
+          "opening_stay_without_enemy_pct": 5.645684620376379,
+          "no_enemy_decisions": 6113,
+          "adjacent_enemy_decisions": 3245
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 42,
+          "red_alive": 10,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              48
+            ],
+            "40": [
+              11,
+              2
+            ],
+            "80": [
+              10,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "blue",
+          "frames": 57,
+          "red_alive": 0,
+          "blue_alive": 6,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              44,
+              46
+            ],
+            "40": [
+              7,
+              14
+            ],
+            "80": [
+              0,
+              6
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "blue",
+          "frames": 50,
+          "red_alive": 0,
+          "blue_alive": 18,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              45,
+              46
+            ],
+            "40": [
+              11,
+              26
+            ],
+            "80": [
+              0,
+              18
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "blue",
+          "frames": 56,
+          "red_alive": 0,
+          "blue_alive": 11,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              45,
+              45
+            ],
+            "40": [
+              12,
+              20
+            ],
+            "80": [
+              0,
+              11
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "blue",
+          "frames": 55,
+          "red_alive": 0,
+          "blue_alive": 11,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              43,
+              44
+            ],
+            "40": [
+              15,
+              20
+            ],
+            "80": [
+              0,
+              11
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 5,
+          "blue_alive": 15,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              47,
+              48
+            ],
+            "40": [
+              5,
+              16
+            ],
+            "80": [
+              5,
+              15
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v9",
+        "temperature": 1.0,
+        "opponent": "formation",
+        "wins": 5,
+        "draws": 0,
+        "losses": 1,
+        "score": 0.7732510288065844,
+        "avg_red_alive": 6.5,
+        "avg_blue_alive": 1.1666666666666667,
+        "red_death_pct": 91.9753086419753,
+        "avg_alive_at_step_40": [
+          17.666666666666668,
+          13.833333333333334
+        ],
+        "mean_steps": 101.83333333333333,
+        "actions": {
+          "advance_without_enemy_pct": 41.11708190848396,
+          "attack_when_adjacent_pct": 99.77547010945833,
+          "aim_at_visible_target_pct_when_adjacent": 99.77547010945833,
+          "opening_advance_without_enemy_pct": 54.61370034407257,
+          "opening_stay_without_enemy_pct": 5.2862058179543325,
+          "no_enemy_decisions": 6141,
+          "adjacent_enemy_decisions": 3563
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 42,
+          "red_alive": 14,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              52,
+              51
+            ],
+            "40": [
+              14,
+              3
+            ],
+            "80": [
+              14,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 82,
+          "red_alive": 5,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              52,
+              51
+            ],
+            "40": [
+              21,
+              12
+            ],
+            "80": [
+              5,
+              1
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 118,
+          "red_alive": 5,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              52,
+              51
+            ],
+            "40": [
+              19,
+              18
+            ],
+            "80": [
+              6,
+              3
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "blue",
+          "frames": 74,
+          "red_alive": 0,
+          "blue_alive": 7,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              50,
+              52
+            ],
+            "40": [
+              18,
+              20
+            ],
+            "80": [
+              0,
+              7
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 242,
+          "red_alive": 4,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              48,
+              48
+            ],
+            "40": [
+              17,
+              22
+            ],
+            "80": [
+              7,
+              7
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 53,
+          "red_alive": 11,
+          "blue_alive": 0,
+          "first_red_loss": 7,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              52,
+              48
+            ],
+            "40": [
+              17,
+              8
+            ],
+            "80": [
+              11,
+              0
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v9",
+        "temperature": 1.0,
+        "opponent": "green_kiting",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9325102880658438,
+        "avg_red_alive": 65.33333333333333,
+        "avg_blue_alive": 39.0,
+        "red_death_pct": 19.34156378600823,
+        "avg_alive_at_step_40": [
+          81.0,
+          80.83333333333333
+        ],
+        "mean_steps": 500.0,
+        "actions": {
+          "advance_without_enemy_pct": 43.191361125062784,
+          "attack_when_adjacent_pct": 99.95923359152059,
+          "aim_at_visible_target_pct_when_adjacent": 99.95923359152059,
+          "opening_advance_without_enemy_pct": 45.876068376068375,
+          "opening_stay_without_enemy_pct": 5.7905982905982905,
+          "no_enemy_decisions": 99550,
+          "adjacent_enemy_decisions": 2453
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 51,
+          "blue_alive": 41,
+          "first_red_loss": 183,
+          "first_blue_loss": 101,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              81,
+              81
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 72,
+          "blue_alive": 37,
+          "first_red_loss": 112,
+          "first_blue_loss": 115,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              81,
+              81
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 77,
+          "blue_alive": 73,
+          "first_red_loss": 202,
+          "first_blue_loss": 157,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              81,
+              81
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 70,
+          "blue_alive": 40,
+          "first_red_loss": 69,
+          "first_blue_loss": 45,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              80,
+              70
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 46,
+          "blue_alive": 3,
+          "first_red_loss": 169,
+          "first_blue_loss": 63,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              81
+            ],
+            "80": [
+              81,
+              79
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 76,
+          "blue_alive": 40,
+          "first_red_loss": 225,
+          "first_blue_loss": 35,
+          "alive_at_steps": {
+            "20": [
+              81,
+              81
+            ],
+            "40": [
+              81,
+              80
+            ],
+            "80": [
+              81,
+              80
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v9",
+        "temperature": 1.0,
+        "opponent": "v10_easy",
+        "wins": 6,
+        "draws": 0,
+        "losses": 0,
+        "score": 0.9185185185185187,
+        "avg_red_alive": 22.0,
+        "avg_blue_alive": 7.0,
+        "red_death_pct": 72.8395061728395,
+        "avg_alive_at_step_40": [
+          29.0,
+          15.0
+        ],
+        "mean_steps": 458.0,
+        "actions": {
+          "advance_without_enemy_pct": 35.85466974712789,
+          "attack_when_adjacent_pct": 99.90828492815653,
+          "aim_at_visible_target_pct_when_adjacent": 99.90828492815653,
+          "opening_advance_without_enemy_pct": 54.04432132963989,
+          "opening_stay_without_enemy_pct": 5.484764542936288,
+          "no_enemy_decisions": 63194,
+          "adjacent_enemy_decisions": 3271
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 20,
+          "blue_alive": 5,
+          "first_red_loss": 9,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              59,
+              54
+            ],
+            "40": [
+              26,
+              10
+            ],
+            "80": [
+              26,
+              9
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "red",
+          "frames": 248,
+          "red_alive": 23,
+          "blue_alive": 0,
+          "first_red_loss": 9,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              58,
+              51
+            ],
+            "40": [
+              29,
+              15
+            ],
+            "80": [
+              25,
+              7
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 23,
+          "blue_alive": 8,
+          "first_red_loss": 9,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              55,
+              48
+            ],
+            "40": [
+              23,
+              10
+            ],
+            "80": [
+              23,
+              8
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 14,
+          "blue_alive": 2,
+          "first_red_loss": 8,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              60,
+              58
+            ],
+            "40": [
+              32,
+              19
+            ],
+            "80": [
+              27,
+              10
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 23,
+          "blue_alive": 15,
+          "first_red_loss": 9,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              54,
+              52
+            ],
+            "40": [
+              33,
+              23
+            ],
+            "80": [
+              24,
+              15
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "red",
+          "frames": 500,
+          "red_alive": 29,
+          "blue_alive": 12,
+          "first_red_loss": 8,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              59,
+              52
+            ],
+            "40": [
+              31,
+              13
+            ],
+            "80": [
+              31,
+              13
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "summary": {
+        "actor": "v9",
+        "temperature": 1.0,
+        "opponent": "zone",
+        "wins": 1,
+        "draws": 0,
+        "losses": 5,
+        "score": 0.2308641975308642,
+        "avg_red_alive": 4.833333333333333,
+        "avg_blue_alive": 6.833333333333333,
+        "red_death_pct": 94.03292181069959,
+        "avg_alive_at_step_40": [
+          16.0,
+          17.166666666666668
+        ],
+        "mean_steps": 286.8333333333333,
+        "actions": {
+          "advance_without_enemy_pct": 35.41446208112875,
+          "attack_when_adjacent_pct": 99.76498237367802,
+          "aim_at_visible_target_pct_when_adjacent": 99.76498237367802,
+          "opening_advance_without_enemy_pct": 54.12814791201785,
+          "opening_stay_without_enemy_pct": 5.03665922856232,
+          "no_enemy_decisions": 11340,
+          "adjacent_enemy_decisions": 3404
+        }
+      },
+      "episodes": [
+        {
+          "seed": 20263001,
+          "winner": "red",
+          "frames": 44,
+          "red_alive": 14,
+          "blue_alive": 0,
+          "first_red_loss": 6,
+          "first_blue_loss": 7,
+          "alive_at_steps": {
+            "20": [
+              49,
+              47
+            ],
+            "40": [
+              16,
+              3
+            ],
+            "80": [
+              14,
+              0
+            ]
+          }
+        },
+        {
+          "seed": 20263002,
+          "winner": "blue",
+          "frames": 79,
+          "red_alive": 0,
+          "blue_alive": 7,
+          "first_red_loss": 6,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              49,
+              48
+            ],
+            "40": [
+              16,
+              16
+            ],
+            "80": [
+              0,
+              7
+            ]
+          }
+        },
+        {
+          "seed": 20263003,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 3,
+          "blue_alive": 10,
+          "first_red_loss": 7,
+          "first_blue_loss": 8,
+          "alive_at_steps": {
+            "20": [
+              50,
+              51
+            ],
+            "40": [
+              15,
+              25
+            ],
+            "80": [
+              3,
+              10
+            ]
+          }
+        },
+        {
+          "seed": 20263004,
+          "winner": "blue",
+          "frames": 98,
+          "red_alive": 0,
+          "blue_alive": 7,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              51,
+              50
+            ],
+            "40": [
+              22,
+              24
+            ],
+            "80": [
+              5,
+              12
+            ]
+          }
+        },
+        {
+          "seed": 20263005,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 4,
+          "blue_alive": 7,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              48,
+              46
+            ],
+            "40": [
+              14,
+              22
+            ],
+            "80": [
+              5,
+              8
+            ]
+          }
+        },
+        {
+          "seed": 20263006,
+          "winner": "blue",
+          "frames": 500,
+          "red_alive": 8,
+          "blue_alive": 10,
+          "first_red_loss": 7,
+          "first_blue_loss": 6,
+          "alive_at_steps": {
+            "20": [
+              48,
+              49
+            ],
+            "40": [
+              13,
+              13
+            ],
+            "80": [
+              8,
+              10
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

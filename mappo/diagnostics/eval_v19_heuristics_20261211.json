@@ -1,0 +1,397 @@
+{
+  "seeds": [
+    31415000,
+    31415019
+  ],
+  "n_episodes": 20,
+  "results": {
+    "easy": {
+      "aggressive": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 69.69135802469135,
+        "kd_ratio": 1.4348981399468557,
+        "mean_len": 34.55,
+        "term": 0.9303086419753087
+      },
+      "teacher": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 54.75308641975309,
+        "kd_ratio": 1.826381059751973,
+        "mean_len": 33.95,
+        "term": 0.9452469135802469
+      },
+      "aggr@0.1": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 59.81481481481482,
+        "kd_ratio": 1.671826625386997,
+        "mean_len": 33.85,
+        "term": 0.9401851851851852
+      },
+      "commander": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 79.75308641975309,
+        "kd_ratio": 1.2538699690402477,
+        "mean_len": 37.55,
+        "term": 0.9202469135802469
+      },
+      "formation": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 70.55555555555556,
+        "kd_ratio": 1.4173228346456692,
+        "mean_len": 36.3,
+        "term": 0.9294444444444445
+      },
+      "zone": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 99.93827160493827,
+        "death_pct": 69.87654320987654,
+        "kd_ratio": 1.4302120141342756,
+        "mean_len": 58.75,
+        "term": 0.9300617283950617
+      },
+      "flank": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 99.44444444444444,
+        "death_pct": 77.03703703703704,
+        "kd_ratio": 1.2908653846153846,
+        "mean_len": 132.4,
+        "term": 0.9224074074074075
+      },
+      "hold": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 18.82716049382716,
+        "kd_ratio": 5.311475409836065,
+        "mean_len": 109.65,
+        "term": 0.981172839506173
+      },
+      "cautious": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 45.80246913580247,
+        "kd_ratio": 2.183288409703504,
+        "mean_len": 43.05,
+        "term": 0.9541975308641976
+      },
+      "zoneeco": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 99.01234567901234,
+        "death_pct": 84.87654320987654,
+        "kd_ratio": 1.1665454545454546,
+        "mean_len": 247.2,
+        "term": 0.9141358024691358
+      },
+      "crescent": {
+        "episodes": 20,
+        "win": 0.95,
+        "draw": 0.0,
+        "loss": 0.05,
+        "kill_pct": 97.90123456790124,
+        "death_pct": 88.51851851851852,
+        "kd_ratio": 1.1059972105997211,
+        "mean_len": 292.85,
+        "term": 0.8693827160493828
+      },
+      "lanchester": {
+        "episodes": 20,
+        "win": 0.5,
+        "draw": 0.05,
+        "loss": 0.45,
+        "kill_pct": 96.29629629629629,
+        "death_pct": 94.62962962962963,
+        "kd_ratio": 1.0176125244618395,
+        "mean_len": 297.5,
+        "term": 0.5216666666666667
+      },
+      "hedgehog": {
+        "episodes": 20,
+        "win": 0.35,
+        "draw": 0.0,
+        "loss": 0.65,
+        "kill_pct": 90.06172839506173,
+        "death_pct": 93.95061728395062,
+        "kd_ratio": 0.9586070959264126,
+        "mean_len": 326.85,
+        "term": 0.37611111111111106
+      },
+      "greenhold": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 98.33333333333333,
+        "death_pct": 72.46913580246914,
+        "kd_ratio": 1.3568994889267463,
+        "mean_len": 361.0,
+        "term": 0.9258641975308642
+      },
+      "green_kiting": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 99.44444444444444,
+        "death_pct": 10.0,
+        "kd_ratio": 9.944444444444445,
+        "mean_len": 361.5,
+        "term": 0.9894444444444446
+      },
+      "pincer": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 96.54320987654322,
+        "death_pct": 72.28395061728395,
+        "kd_ratio": 1.335610589239966,
+        "mean_len": 432.55,
+        "term": 0.9242592592592593
+      },
+      "base_policy": {
+        "episodes": 20,
+        "win": 0.9,
+        "draw": 0.0,
+        "loss": 0.1,
+        "kill_pct": 97.96296296296296,
+        "death_pct": 51.04938271604938,
+        "kd_ratio": 1.9189842805320436,
+        "mean_len": 276.0,
+        "term": 0.8669135802469137
+      }
+    },
+    "hard": {
+      "aggr@0.1": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 62.901234567901234,
+        "kd_ratio": 1.5897939156035328,
+        "mean_len": 37.7,
+        "term": 0.9370987654320988
+      },
+      "teacher": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 69.1358024691358,
+        "kd_ratio": 1.4464285714285714,
+        "mean_len": 70.55,
+        "term": 0.9308641975308642
+      },
+      "commander": {
+        "episodes": 20,
+        "win": 0.95,
+        "draw": 0.0,
+        "loss": 0.05,
+        "kill_pct": 99.75308641975309,
+        "death_pct": 84.93827160493827,
+        "kd_ratio": 1.1744186046511629,
+        "mean_len": 100.05,
+        "term": 0.8748148148148148
+      },
+      "crescent": {
+        "episodes": 20,
+        "win": 0.65,
+        "draw": 0.0,
+        "loss": 0.35,
+        "kill_pct": 96.91358024691358,
+        "death_pct": 93.0246913580247,
+        "kd_ratio": 1.0418049104180491,
+        "mean_len": 117.85,
+        "term": 0.6238888888888889
+      },
+      "aggressive": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 74.07407407407408,
+        "kd_ratio": 1.35,
+        "mean_len": 39.7,
+        "term": 0.925925925925926
+      },
+      "zone": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 75.55555555555556,
+        "kd_ratio": 1.3235294117647058,
+        "mean_len": 46.8,
+        "term": 0.9244444444444445
+      },
+      "zoneeco": {
+        "episodes": 20,
+        "win": 0.95,
+        "draw": 0.0,
+        "loss": 0.05,
+        "kill_pct": 99.50617283950618,
+        "death_pct": 71.85185185185185,
+        "kd_ratio": 1.3848797250859106,
+        "mean_len": 74.95,
+        "term": 0.8876543209876544
+      },
+      "formation": {
+        "episodes": 20,
+        "win": 0.95,
+        "draw": 0.0,
+        "loss": 0.05,
+        "kill_pct": 99.69135802469135,
+        "death_pct": 76.72839506172839,
+        "kd_ratio": 1.2992759452936444,
+        "mean_len": 65.6,
+        "term": 0.882962962962963
+      },
+      "flank": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 99.87654320987654,
+        "death_pct": 75.18518518518519,
+        "kd_ratio": 1.3284072249589491,
+        "mean_len": 60.15,
+        "term": 0.9246913580246914
+      },
+      "cautious": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 47.53086419753087,
+        "kd_ratio": 2.103896103896104,
+        "mean_len": 46.6,
+        "term": 0.9524691358024692
+      },
+      "hold": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 22.34567901234568,
+        "kd_ratio": 4.475138121546961,
+        "mean_len": 112.95,
+        "term": 0.9776543209876544
+      },
+      "lanchester": {
+        "episodes": 20,
+        "win": 0.1,
+        "draw": 0.0,
+        "loss": 0.9,
+        "kill_pct": 86.85185185185185,
+        "death_pct": 97.1604938271605,
+        "kd_ratio": 0.8939008894536213,
+        "mean_len": 271.45,
+        "term": 0.16969135802469137
+      },
+      "green_kiting": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 15.679012345679013,
+        "kd_ratio": 6.377952755905512,
+        "mean_len": 152.65,
+        "term": 0.9843209876543211
+      },
+      "pincer": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 99.93827160493827,
+        "death_pct": 70.12345679012346,
+        "kd_ratio": 1.4251760563380282,
+        "mean_len": 182.1,
+        "term": 0.9298148148148149
+      },
+      "hedgehog": {
+        "episodes": 20,
+        "win": 0.1,
+        "draw": 0.05,
+        "loss": 0.85,
+        "kill_pct": 83.82716049382717,
+        "death_pct": 97.53086419753086,
+        "kd_ratio": 0.859493670886076,
+        "mean_len": 308.2,
+        "term": 0.18629629629629632
+      },
+      "greenhold": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 91.23456790123457,
+        "death_pct": 57.96296296296296,
+        "kd_ratio": 1.5740149094781684,
+        "mean_len": 307.5,
+        "term": 0.9332716049382717
+      },
+      "base_policy": {
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 34.5679012345679,
+        "kd_ratio": 2.892857142857143,
+        "mean_len": 146.4,
+        "term": 0.9654320987654321
+      }
+    }
+  },
+  "h7": {
+    "easy": {
+      "h7_term": 0.7838536155202822,
+      "all16_term": 0.8733834876543211
+    },
+    "hard": {
+      "h7_term": 0.6586155202821871,
+      "all16_term": 0.815366512345679
+    }
+  }
+}

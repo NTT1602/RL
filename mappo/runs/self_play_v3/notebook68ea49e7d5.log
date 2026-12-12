@@ -1,0 +1,375 @@
+[{"stream_name":"stderr","time":8.495582536,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.495677812,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.495686123,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.495690784,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.156831089,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.156867598,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.156873024,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.156876643,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.580644763,"data":"Installing from: /tmp/battle_zones_source\n"}
+,{"stream_name":"stdout","time":45.311790358,"data":"battle_zones 1.0.0 | torch 2.11.0+cu130 | device cuda Tesla T4\n"}
+,{"stream_name":"stdout","time":51.678246877,"data":"random vs random [easy] win  40.0% | draw   0.0% | loss  60.0% | kill   1.0% | death   1.0% | K/D 1.00 | len 500\n"}
+,{"stream_name":"stdout","time":57.618533081,"data":"random vs random [hard] win  60.0% | draw   0.0% | loss  40.0% | kill   2.7% | death   2.5% | K/D 1.10 | len 500\n"}
+,{"stream_name":"stdout","time":59.348077247,"data":"/kaggle/input/models/kimanh2002/base-policy/pytorch/state3/1/base_policy_hard.pt\n"}
+,{"stream_name":"stdout","time":59.776400362,"data":"Staff base policy: /kaggle/input/models/kimanh2002/base-policy/pytorch/state3/1/base_policy_hard.pt\n"}
+,{"stream_name":"stdout","time":59.776431334,"data":"Easy training opponent: Random\n"}
+,{"stream_name":"stdout","time":59.776437589,"data":"Hard self-play configuration: {'probability': 0.3, 'warmup_steps': 10240, 'snapshot_interval_steps': 8192, 'pool_size': 3}\n"}
+,{"stream_name":"stdout","time":83.269409868,"data":"[MAPPO easy] it=10 steps=1280 eps=2 win10=0.50 death10=5.6% critic_loss=0.0035 ent=2.792\n"}
+,{"stream_name":"stdout","time":94.79601855,"data":"[MAPPO easy] it=20 steps=2560 eps=5 win10=0.20 death10=6.9% critic_loss=0.0061 ent=2.644\n"}
+,{"stream_name":"stdout","time":105.991560868,"data":"[MAPPO easy] it=30 steps=3840 eps=7 win10=0.29 death10=8.1% critic_loss=0.0847 ent=2.605\n"}
+,{"stream_name":"stdout","time":116.837182587,"data":"[MAPPO easy] it=40 steps=5120 eps=10 win10=0.50 death10=8.8% critic_loss=0.8205 ent=2.418\n"}
+,{"stream_name":"stdout","time":127.575884249,"data":"[MAPPO easy] it=50 steps=6400 eps=12 win10=0.60 death10=8.6% critic_loss=0.0550 ent=2.336\n"}
+,{"stream_name":"stdout","time":138.356717955,"data":"[MAPPO easy] it=60 steps=7680 eps=16 win10=1.00 death10=7.7% critic_loss=0.3238 ent=2.236\n"}
+,{"stream_name":"stdout","time":149.727263257,"data":"[MAPPO easy] it=70 steps=8960 eps=25 win10=1.00 death10=1.5% critic_loss=1.7742 ent=1.619\n"}
+,{"stream_name":"stdout","time":161.220663012,"data":"[MAPPO easy] it=80 steps=10240 eps=32 win10=1.00 death10=0.5% critic_loss=0.9311 ent=1.639\n"}
+,{"stream_name":"stdout","time":173.042572279,"data":"[MAPPO easy] it=90 steps=11520 eps=42 win10=1.00 death10=1.5% critic_loss=0.3569 ent=1.805\n"}
+,{"stream_name":"stdout","time":184.697054923,"data":"[MAPPO easy] it=100 steps=12800 eps=50 win10=1.00 death10=1.0% critic_loss=2.2728 ent=1.516\n"}
+,{"stream_name":"stdout","time":196.442931262,"data":"[MAPPO easy] it=110 steps=14080 eps=64 win10=1.00 death10=0.6% critic_loss=1.1294 ent=1.718\n"}
+,{"stream_name":"stdout","time":207.575054112,"data":"[MAPPO easy] it=120 steps=15360 eps=70 win10=1.00 death10=0.4% critic_loss=1.8706 ent=1.524\n"}
+,{"stream_name":"stdout","time":219.56348889,"data":"[MAPPO easy] it=130 steps=16640 eps=90 win10=1.00 death10=0.2% critic_loss=2.9416 ent=0.966\n"}
+,{"stream_name":"stdout","time":231.611741066,"data":"[MAPPO easy] it=140 steps=17920 eps=111 win10=1.00 death10=0.4% critic_loss=3.3710 ent=0.966\n"}
+,{"stream_name":"stdout","time":243.404541806,"data":"[MAPPO easy] it=150 steps=19200 eps=125 win10=1.00 death10=0.1% critic_loss=3.8465 ent=1.147\n"}
+,{"stream_name":"stdout","time":255.571558304,"data":"[MAPPO easy] it=160 steps=20480 eps=146 win10=1.00 death10=0.1% critic_loss=3.6350 ent=0.959\n"}
+,{"stream_name":"stdout","time":267.496542887,"data":"[MAPPO easy] it=170 steps=21760 eps=163 win10=1.00 death10=0.4% critic_loss=3.0837 ent=1.150\n"}
+,{"stream_name":"stdout","time":279.102142939,"data":"[MAPPO easy] it=180 steps=23040 eps=176 win10=1.00 death10=0.1% critic_loss=3.9876 ent=1.000\n"}
+,{"stream_name":"stdout","time":290.995571382,"data":"[MAPPO easy] it=190 steps=24320 eps=199 win10=1.00 death10=0.1% critic_loss=0.8005 ent=1.774\n"}
+,{"stream_name":"stdout","time":302.693675433,"data":"[MAPPO easy] it=200 steps=25600 eps=217 win10=1.00 death10=0.0% critic_loss=2.8099 ent=0.915\n"}
+,{"stream_name":"stdout","time":314.435171565,"data":"[MAPPO easy] it=210 steps=26880 eps=234 win10=1.00 death10=0.0% critic_loss=4.3262 ent=0.943\n"}
+,{"stream_name":"stdout","time":326.164866444,"data":"[MAPPO easy] it=220 steps=28160 eps=252 win10=1.00 death10=0.0% critic_loss=4.4935 ent=0.885\n"}
+,{"stream_name":"stdout","time":337.829090787,"data":"[MAPPO easy] it=230 steps=29440 eps=269 win10=1.00 death10=0.0% critic_loss=4.2850 ent=0.939\n"}
+,{"stream_name":"stdout","time":349.381068252,"data":"[MAPPO easy] it=240 steps=30720 eps=284 win10=1.00 death10=0.0% critic_loss=2.9408 ent=1.262\n"}
+,{"stream_name":"stdout","time":361.249318444,"data":"[MAPPO easy] it=250 steps=32000 eps=307 win10=1.00 death10=0.1% critic_loss=2.7606 ent=0.910\n"}
+,{"stream_name":"stdout","time":372.936334937,"data":"[MAPPO easy] it=260 steps=33280 eps=326 win10=1.00 death10=0.0% critic_loss=3.1097 ent=0.789\n"}
+,{"stream_name":"stdout","time":384.594409016,"data":"[MAPPO easy] it=270 steps=34560 eps=346 win10=1.00 death10=0.0% critic_loss=1.3134 ent=1.611\n"}
+,{"stream_name":"stdout","time":396.347847011,"data":"[MAPPO easy] it=280 steps=35840 eps=367 win10=1.00 death10=0.0% critic_loss=4.0380 ent=1.038\n"}
+,{"stream_name":"stdout","time":407.637577859,"data":"[MAPPO easy] it=290 steps=37120 eps=375 win10=1.00 death10=0.2% critic_loss=4.0225 ent=0.975\n"}
+,{"stream_name":"stdout","time":419.351436932,"data":"[MAPPO easy] it=300 steps=38400 eps=394 win10=1.00 death10=0.1% critic_loss=4.5392 ent=0.877\n"}
+,{"stream_name":"stdout","time":430.797860239,"data":"[MAPPO easy] it=310 steps=39680 eps=406 win10=1.00 death10=0.1% critic_loss=0.0010 ent=2.126\n"}
+,{"stream_name":"stdout","time":442.406713837,"data":"[MAPPO easy] it=320 steps=40960 eps=422 win10=1.00 death10=0.0% critic_loss=0.0006 ent=2.159\n"}
+,{"stream_name":"stdout","time":454.120729642,"data":"[MAPPO easy] it=330 steps=42240 eps=442 win10=1.00 death10=0.1% critic_loss=1.3890 ent=1.730\n"}
+,{"stream_name":"stdout","time":465.911829391,"data":"[MAPPO easy] it=340 steps=43520 eps=467 win10=1.00 death10=0.2% critic_loss=4.8314 ent=0.652\n"}
+,{"stream_name":"stdout","time":477.814300201,"data":"[MAPPO easy] it=350 steps=44800 eps=494 win10=1.00 death10=0.1% critic_loss=2.9228 ent=1.062\n"}
+,{"stream_name":"stdout","time":489.128203457,"data":"[MAPPO easy] it=360 steps=46080 eps=503 win10=1.00 death10=0.2% critic_loss=2.7971 ent=0.922\n"}
+,{"stream_name":"stdout","time":500.611919312,"data":"[MAPPO easy] it=370 steps=47360 eps=518 win10=1.00 death10=0.0% critic_loss=2.0877 ent=1.378\n"}
+,{"stream_name":"stdout","time":512.272942734,"data":"[MAPPO easy] it=380 steps=48640 eps=541 win10=1.00 death10=0.0% critic_loss=3.4189 ent=1.125\n"}
+,{"stream_name":"stdout","time":524.101489056,"data":"[MAPPO easy] it=390 steps=49920 eps=564 win10=1.00 death10=0.1% critic_loss=4.0978 ent=0.850\n"}
+,{"stream_name":"stdout","time":535.930318844,"data":"[MAPPO easy] it=400 steps=51200 eps=595 win10=1.00 death10=0.7% critic_loss=3.9939 ent=0.709\n"}
+,{"stream_name":"stdout","time":547.507571844,"data":"[MAPPO easy] it=410 steps=52480 eps=618 win10=1.00 death10=0.1% critic_loss=3.1854 ent=0.725\n"}
+,{"stream_name":"stdout","time":559.426721482,"data":"[MAPPO easy] it=420 steps=53760 eps=649 win10=1.00 death10=0.0% critic_loss=3.8761 ent=0.627\n"}
+,{"stream_name":"stdout","time":571.033438791,"data":"[MAPPO easy] it=430 steps=55040 eps=670 win10=1.00 death10=0.2% critic_loss=0.0015 ent=2.155\n"}
+,{"stream_name":"stdout","time":582.985793322,"data":"[MAPPO easy] it=440 steps=56320 eps=699 win10=1.00 death10=0.2% critic_loss=0.1684 ent=1.958\n"}
+,{"stream_name":"stdout","time":594.524280461,"data":"[MAPPO easy] it=450 steps=57600 eps=720 win10=1.00 death10=0.2% critic_loss=4.2627 ent=0.865\n"}
+,{"stream_name":"stdout","time":606.445473333,"data":"[MAPPO easy] it=460 steps=58880 eps=752 win10=1.00 death10=0.2% critic_loss=3.8674 ent=0.660\n"}
+,{"stream_name":"stdout","time":618.181636168,"data":"[MAPPO easy] it=470 steps=60160 eps=777 win10=1.00 death10=0.1% critic_loss=0.0018 ent=2.248\n"}
+,{"stream_name":"stdout","time":629.734301005,"data":"[MAPPO easy] it=480 steps=61440 eps=798 win10=1.00 death10=0.2% critic_loss=2.7806 ent=0.886\n"}
+,{"stream_name":"stdout","time":641.538538343,"data":"[MAPPO easy] it=490 steps=62720 eps=824 win10=1.00 death10=0.0% critic_loss=4.2703 ent=0.736\n"}
+,{"stream_name":"stdout","time":653.388860047,"data":"[MAPPO easy] it=500 steps=64000 eps=852 win10=1.00 death10=0.0% critic_loss=3.4825 ent=0.593\n"}
+,{"stream_name":"stdout","time":664.948298972,"data":"[MAPPO easy] it=510 steps=65280 eps=871 win10=1.00 death10=0.0% critic_loss=3.4776 ent=0.771\n"}
+,{"stream_name":"stdout","time":676.836234685,"data":"[MAPPO easy] it=520 steps=66560 eps=900 win10=1.00 death10=0.7% critic_loss=4.2473 ent=0.626\n"}
+,{"stream_name":"stdout","time":688.419821744,"data":"[MAPPO easy] it=530 steps=67840 eps=918 win10=1.00 death10=0.4% critic_loss=2.8595 ent=1.276\n"}
+,{"stream_name":"stdout","time":700.070838189,"data":"[MAPPO easy] it=540 steps=69120 eps=941 win10=1.00 death10=0.4% critic_loss=0.3271 ent=1.996\n"}
+,{"stream_name":"stdout","time":711.630446382,"data":"[MAPPO easy] it=550 steps=70400 eps=963 win10=1.00 death10=0.4% critic_loss=2.6027 ent=1.225\n"}
+,{"stream_name":"stdout","time":723.198347952,"data":"[MAPPO easy] it=560 steps=71680 eps=985 win10=1.00 death10=0.4% critic_loss=3.4086 ent=0.921\n"}
+,{"stream_name":"stdout","time":734.831610098,"data":"[MAPPO easy] it=570 steps=72960 eps=1008 win10=1.00 death10=0.2% critic_loss=4.1606 ent=0.790\n"}
+,{"stream_name":"stdout","time":746.721655931,"data":"[MAPPO easy] it=580 steps=74240 eps=1036 win10=1.00 death10=0.1% critic_loss=4.1953 ent=0.705\n"}
+,{"stream_name":"stdout","time":758.634778929,"data":"[MAPPO easy] it=590 steps=75520 eps=1068 win10=1.00 death10=0.4% critic_loss=3.4829 ent=0.977\n"}
+,{"stream_name":"stdout","time":770.64188707,"data":"[MAPPO easy] it=600 steps=76800 eps=1102 win10=1.00 death10=0.2% critic_loss=4.2662 ent=0.530\n"}
+,{"stream_name":"stdout","time":782.390306583,"data":"[MAPPO easy] it=610 steps=78080 eps=1130 win10=1.00 death10=0.0% critic_loss=2.9215 ent=1.029\n"}
+,{"stream_name":"stdout","time":794.296980884,"data":"[MAPPO easy] it=620 steps=79360 eps=1160 win10=1.00 death10=0.1% critic_loss=3.8613 ent=0.584\n"}
+,{"stream_name":"stdout","time":805.956530057,"data":"[MAPPO easy] it=630 steps=80640 eps=1184 win10=1.00 death10=0.5% critic_loss=3.7288 ent=0.837\n"}
+,{"stream_name":"stdout","time":817.947633224,"data":"[MAPPO easy] it=640 steps=81920 eps=1219 win10=1.00 death10=0.2% critic_loss=3.0168 ent=0.762\n"}
+,{"stream_name":"stdout","time":829.812492062,"data":"[MAPPO easy] it=650 steps=83200 eps=1250 win10=1.00 death10=0.2% critic_loss=0.0024 ent=2.257\n"}
+,{"stream_name":"stdout","time":841.552605992,"data":"[MAPPO easy] it=660 steps=84480 eps=1277 win10=1.00 death10=0.1% critic_loss=4.1657 ent=0.655\n"}
+,{"stream_name":"stdout","time":853.521727916,"data":"[MAPPO easy] it=670 steps=85760 eps=1311 win10=1.00 death10=0.2% critic_loss=5.0114 ent=0.400\n"}
+,{"stream_name":"stdout","time":865.359364618,"data":"[MAPPO easy] it=680 steps=87040 eps=1347 win10=1.00 death10=0.5% critic_loss=3.1507 ent=0.788\n"}
+,{"stream_name":"stdout","time":877.393679651,"data":"[MAPPO easy] it=690 steps=88320 eps=1382 win10=1.00 death10=0.1% critic_loss=4.7007 ent=0.453\n"}
+,{"stream_name":"stdout","time":889.153867629,"data":"[MAPPO easy] it=700 steps=89600 eps=1404 win10=1.00 death10=0.6% critic_loss=6.3131 ent=0.522\n"}
+,{"stream_name":"stdout","time":901.107708675,"data":"[MAPPO easy] it=710 steps=90880 eps=1437 win10=1.00 death10=0.1% critic_loss=4.7719 ent=0.374\n"}
+,{"stream_name":"stdout","time":912.992031287,"data":"[MAPPO easy] it=720 steps=92160 eps=1471 win10=1.00 death10=0.4% critic_loss=3.4547 ent=0.474\n"}
+,{"stream_name":"stdout","time":924.692602148,"data":"[MAPPO easy] it=730 steps=93440 eps=1498 win10=1.00 death10=0.5% critic_loss=2.0839 ent=1.346\n"}
+,{"stream_name":"stdout","time":936.800912104,"data":"[MAPPO easy] it=740 steps=94720 eps=1533 win10=1.00 death10=0.1% critic_loss=5.6454 ent=0.430\n"}
+,{"stream_name":"stdout","time":948.42003403,"data":"[MAPPO easy] it=750 steps=96000 eps=1556 win10=1.00 death10=0.2% critic_loss=0.5383 ent=2.225\n"}
+,{"stream_name":"stdout","time":959.898691298,"data":"[MAPPO easy] it=760 steps=97280 eps=1573 win10=1.00 death10=0.4% critic_loss=0.0010 ent=2.312\n"}
+,{"stream_name":"stdout","time":971.290763621,"data":"[MAPPO easy] it=770 steps=98560 eps=1587 win10=1.00 death10=0.1% critic_loss=0.0004 ent=1.964\n"}
+,{"stream_name":"stdout","time":982.723062,"data":"[MAPPO easy] it=780 steps=99840 eps=1607 win10=1.00 death10=0.2% critic_loss=1.8404 ent=1.576\n"}
+,{"stream_name":"stdout","time":994.191110814,"data":"[MAPPO easy] it=790 steps=101120 eps=1626 win10=1.00 death10=0.4% critic_loss=3.4999 ent=0.569\n"}
+,{"stream_name":"stdout","time":1006.026567981,"data":"[MAPPO easy] it=800 steps=102400 eps=1656 win10=1.00 death10=0.0% critic_loss=4.4353 ent=0.741\n"}
+,{"stream_name":"stdout","time":1018.042320369,"data":"[MAPPO easy] it=810 steps=103680 eps=1691 win10=1.00 death10=0.2% critic_loss=4.4638 ent=0.495\n"}
+,{"stream_name":"stdout","time":1030.02577275,"data":"[MAPPO easy] it=820 steps=104960 eps=1726 win10=1.00 death10=0.0% critic_loss=3.9836 ent=0.343\n"}
+,{"stream_name":"stdout","time":1041.984373111,"data":"[MAPPO easy] it=830 steps=106240 eps=1762 win10=1.00 death10=0.2% critic_loss=3.4755 ent=0.655\n"}
+,{"stream_name":"stdout","time":1053.860415316,"data":"[MAPPO easy] it=840 steps=107520 eps=1792 win10=1.00 death10=0.0% critic_loss=3.8597 ent=0.330\n"}
+,{"stream_name":"stdout","time":1065.837682081,"data":"[MAPPO easy] it=850 steps=108800 eps=1825 win10=1.00 death10=0.2% critic_loss=3.3233 ent=0.558\n"}
+,{"stream_name":"stdout","time":1077.877898686,"data":"[MAPPO easy] it=860 steps=110080 eps=1861 win10=1.00 death10=0.6% critic_loss=3.6389 ent=0.644\n"}
+,{"stream_name":"stdout","time":1089.210479932,"data":"[MAPPO easy] it=870 steps=111360 eps=1873 win10=1.00 death10=0.2% critic_loss=1.9124 ent=1.520\n"}
+,{"stream_name":"stdout","time":1100.884934711,"data":"[MAPPO easy] it=880 steps=112640 eps=1897 win10=1.00 death10=0.0% critic_loss=3.4613 ent=0.865\n"}
+,{"stream_name":"stdout","time":1112.347419717,"data":"[MAPPO easy] it=890 steps=113920 eps=1917 win10=1.00 death10=0.0% critic_loss=5.4072 ent=0.557\n"}
+,{"stream_name":"stdout","time":1124.136348732,"data":"[MAPPO easy] it=900 steps=115200 eps=1948 win10=1.00 death10=0.5% critic_loss=4.5059 ent=0.845\n"}
+,{"stream_name":"stdout","time":1135.916345959,"data":"[MAPPO easy] it=910 steps=116480 eps=1978 win10=1.00 death10=0.1% critic_loss=3.7550 ent=0.953\n"}
+,{"stream_name":"stdout","time":1147.411526144,"data":"[MAPPO easy] it=920 steps=117760 eps=1994 win10=1.00 death10=0.2% critic_loss=0.4322 ent=2.240\n"}
+,{"stream_name":"stdout","time":1159.236571733,"data":"[MAPPO easy] it=930 steps=119040 eps=2022 win10=1.00 death10=0.0% critic_loss=4.3996 ent=0.722\n"}
+,{"stream_name":"stdout","time":1170.729515564,"data":"[MAPPO easy] it=940 steps=120320 eps=2039 win10=1.00 death10=0.2% critic_loss=0.0739 ent=2.344\n"}
+,{"stream_name":"stdout","time":1182.436083482,"data":"[MAPPO easy] it=950 steps=121600 eps=2061 win10=1.00 death10=0.5% critic_loss=1.7895 ent=1.763\n"}
+,{"stream_name":"stdout","time":1193.589988455,"data":"[MAPPO easy] it=960 steps=122880 eps=2068 win10=1.00 death10=0.5% critic_loss=0.0009 ent=2.335\n"}
+,{"stream_name":"stdout","time":1204.911337692,"data":"[MAPPO easy] it=970 steps=124160 eps=2080 win10=1.00 death10=0.5% critic_loss=1.7382 ent=1.226\n"}
+,{"stream_name":"stdout","time":1216.312083742,"data":"[MAPPO easy] it=980 steps=125440 eps=2095 win10=1.00 death10=0.1% critic_loss=3.9770 ent=0.658\n"}
+,{"stream_name":"stdout","time":1227.660010043,"data":"[MAPPO easy] it=990 steps=126720 eps=2109 win10=1.00 death10=0.1% critic_loss=0.0019 ent=2.243\n"}
+,{"stream_name":"stdout","time":1239.562318364,"data":"[MAPPO easy] it=1000 steps=128000 eps=2138 win10=1.00 death10=0.2% critic_loss=5.2680 ent=0.689\n"}
+,{"stream_name":"stdout","time":1251.631553755,"data":"[MAPPO easy] it=1010 steps=129280 eps=2172 win10=1.00 death10=0.1% critic_loss=3.6347 ent=0.611\n"}
+,{"stream_name":"stdout","time":1263.453905653,"data":"[MAPPO easy] it=1020 steps=130560 eps=2201 win10=1.00 death10=0.4% critic_loss=4.8861 ent=0.697\n"}
+,{"stream_name":"stdout","time":1275.182380494,"data":"[MAPPO easy] it=1030 steps=131840 eps=2223 win10=1.00 death10=0.0% critic_loss=1.8896 ent=1.534\n"}
+,{"stream_name":"stdout","time":1286.821517225,"data":"[MAPPO easy] it=1040 steps=133120 eps=2246 win10=1.00 death10=0.0% critic_loss=3.4160 ent=0.818\n"}
+,{"stream_name":"stdout","time":1298.659674664,"data":"[MAPPO easy] it=1050 steps=134400 eps=2276 win10=1.00 death10=0.0% critic_loss=3.2907 ent=0.813\n"}
+,{"stream_name":"stdout","time":1310.472074591,"data":"[MAPPO easy] it=1060 steps=135680 eps=2299 win10=1.00 death10=0.1% critic_loss=1.9610 ent=1.609\n"}
+,{"stream_name":"stdout","time":1321.843326995,"data":"[MAPPO easy] it=1070 steps=136960 eps=2313 win10=1.00 death10=0.1% critic_loss=4.4688 ent=0.495\n"}
+,{"stream_name":"stdout","time":1333.697847864,"data":"[MAPPO easy] it=1080 steps=138240 eps=2342 win10=1.00 death10=0.2% critic_loss=1.8355 ent=1.488\n"}
+,{"stream_name":"stdout","time":1345.687228411,"data":"[MAPPO easy] it=1090 steps=139520 eps=2372 win10=1.00 death10=0.2% critic_loss=5.4098 ent=0.517\n"}
+,{"stream_name":"stdout","time":1357.801718033,"data":"[MAPPO easy] it=1100 steps=140800 eps=2407 win10=1.00 death10=0.0% critic_loss=3.3748 ent=0.720\n"}
+,{"stream_name":"stdout","time":1369.84403745,"data":"[MAPPO easy] it=1110 steps=142080 eps=2442 win10=1.00 death10=0.4% critic_loss=6.0512 ent=0.450\n"}
+,{"stream_name":"stdout","time":1381.563630659,"data":"[MAPPO easy] it=1120 steps=143360 eps=2465 win10=1.00 death10=0.2% critic_loss=4.5082 ent=0.439\n"}
+,{"stream_name":"stdout","time":1393.19642684,"data":"[MAPPO easy] it=1130 steps=144640 eps=2488 win10=1.00 death10=0.2% critic_loss=0.0005 ent=2.123\n"}
+,{"stream_name":"stdout","time":1404.788104899,"data":"[MAPPO easy] it=1140 steps=145920 eps=2510 win10=1.00 death10=0.4% critic_loss=0.2797 ent=2.167\n"}
+,{"stream_name":"stdout","time":1416.769872736,"data":"[MAPPO easy] it=1150 steps=147200 eps=2542 win10=1.00 death10=0.6% critic_loss=0.0011 ent=2.212\n"}
+,{"stream_name":"stdout","time":1428.387780834,"data":"[MAPPO easy] it=1160 steps=148480 eps=2563 win10=1.00 death10=0.4% critic_loss=3.2864 ent=0.930\n"}
+,{"stream_name":"stdout","time":1440.308116914,"data":"[MAPPO easy] it=1170 steps=149760 eps=2592 win10=1.00 death10=0.1% critic_loss=5.1305 ent=0.555\n"}
+,{"stream_name":"stdout","time":1452.360698293,"data":"[MAPPO easy] it=1180 steps=151040 eps=2628 win10=1.00 death10=0.2% critic_loss=5.0843 ent=0.467\n"}
+,{"stream_name":"stdout","time":1464.473316649,"data":"[MAPPO easy] it=1190 steps=152320 eps=2665 win10=1.00 death10=0.1% critic_loss=3.6607 ent=0.433\n"}
+,{"stream_name":"stdout","time":1476.541632873,"data":"[MAPPO easy] it=1200 steps=153600 eps=2702 win10=1.00 death10=0.4% critic_loss=3.7525 ent=0.410\n"}
+,{"stream_name":"stdout","time":1488.531335744,"data":"[MAPPO easy] it=1210 steps=154880 eps=2738 win10=1.00 death10=0.6% critic_loss=2.8718 ent=0.801\n"}
+,{"stream_name":"stdout","time":1500.590686023,"data":"[MAPPO easy] it=1220 steps=156160 eps=2775 win10=1.00 death10=0.4% critic_loss=3.5271 ent=0.591\n"}
+,{"stream_name":"stdout","time":1512.693198995,"data":"[MAPPO easy] it=1230 steps=157440 eps=2812 win10=1.00 death10=0.0% critic_loss=5.3095 ent=0.421\n"}
+,{"stream_name":"stdout","time":1524.62047573,"data":"[MAPPO easy] it=1240 steps=158720 eps=2846 win10=1.00 death10=0.0% critic_loss=3.8814 ent=0.330\n"}
+,{"stream_name":"stdout","time":1536.446377181,"data":"[MAPPO easy] it=1250 steps=160000 eps=2875 win10=1.00 death10=0.6% critic_loss=4.2521 ent=0.469\n"}
+,{"stream_name":"stdout","time":1548.243685112,"data":"[MAPPO easy] it=1260 steps=161280 eps=2903 win10=1.00 death10=0.2% critic_loss=3.9079 ent=0.362\n"}
+,{"stream_name":"stdout","time":1559.095481381,"data":"MAPPO easy elapsed 1499.0 sec / steps 162432\n"}
+,{"stream_name":"stdout","time":1571.472035676,"data":"[MAPPO hard] it=10 steps=1280 eps=2 win10=0.50 death10=7.4% critic_loss=0.0090 ent=2.767\n"}
+,{"stream_name":"stdout","time":1582.840862235,"data":"[MAPPO hard] it=20 steps=2560 eps=5 win10=0.20 death10=16.3% critic_loss=0.0284 ent=2.530\n"}
+,{"stream_name":"stdout","time":1593.959426422,"data":"[MAPPO hard] it=30 steps=3840 eps=7 win10=0.14 death10=20.5% critic_loss=0.0240 ent=2.362\n"}
+,{"stream_name":"stdout","time":1605.47354147,"data":"[MAPPO hard] it=40 steps=5120 eps=10 win10=0.30 death10=18.4% critic_loss=0.2896 ent=2.305\n"}
+,{"stream_name":"stdout","time":1616.556287541,"data":"[MAPPO hard] it=50 steps=6400 eps=12 win10=0.40 death10=19.0% critic_loss=0.1441 ent=2.242\n"}
+,{"stream_name":"stdout","time":1627.478940896,"data":"[MAPPO hard] it=60 steps=7680 eps=15 win10=0.70 death10=14.3% critic_loss=1.1017 ent=2.023\n"}
+,{"stream_name":"stdout","time":1638.416975552,"data":"[MAPPO hard] it=70 steps=8960 eps=18 win10=1.00 death10=7.0% critic_loss=0.7345 ent=2.022\n"}
+,{"stream_name":"stdout","time":1649.455631387,"data":"[Hard self-play] snapshot at step 10240; pool size 1\n"}
+,{"stream_name":"stdout","time":1649.45567563,"data":"[MAPPO hard] it=80 steps=10240 eps=25 win10=1.00 death10=3.8% critic_loss=1.6738 ent=1.714\n"}
+,{"stream_name":"stdout","time":1659.186391617,"data":"[MAPPO hard] it=90 steps=11520 eps=31 win10=0.90 death10=17.7% critic_loss=2.9608 ent=1.901\n"}
+,{"stream_name":"stdout","time":1668.870089604,"data":"[MAPPO hard] it=100 steps=12800 eps=37 win10=0.80 death10=20.1% critic_loss=1.7944 ent=1.653\n"}
+,{"stream_name":"stdout","time":1678.858287017,"data":"[MAPPO hard] it=110 steps=14080 eps=44 win10=1.00 death10=9.4% critic_loss=0.0016 ent=1.790\n"}
+,{"stream_name":"stdout","time":1687.981391777,"data":"[MAPPO hard] it=120 steps=15360 eps=49 win10=1.00 death10=16.8% critic_loss=0.0006 ent=1.743\n"}
+,{"stream_name":"stdout","time":1698.955983903,"data":"[MAPPO hard] it=130 steps=16640 eps=58 win10=1.00 death10=19.4% critic_loss=1.6589 ent=1.240\n"}
+,{"stream_name":"stdout","time":1709.323051347,"data":"[MAPPO hard] it=140 steps=17920 eps=64 win10=1.00 death10=17.4% critic_loss=0.0015 ent=1.398\n"}
+,{"stream_name":"stdout","time":1713.80507039,"data":"[Hard self-play] snapshot at step 18432; pool size 2\n"}
+,{"stream_name":"stdout","time":1719.323405135,"data":"[MAPPO hard] it=150 steps=19200 eps=73 win10=1.00 death10=20.9% critic_loss=0.0033 ent=2.319\n"}
+,{"stream_name":"stdout","time":1730.145028461,"data":"[MAPPO hard] it=160 steps=20480 eps=82 win10=0.90 death10=16.3% critic_loss=0.9687 ent=1.420\n"}
+,{"stream_name":"stdout","time":1739.995414961,"data":"[MAPPO hard] it=170 steps=21760 eps=86 win10=1.00 death10=12.2% critic_loss=0.0010 ent=2.169\n"}
+,{"stream_name":"stdout","time":1749.666448497,"data":"[MAPPO hard] it=180 steps=23040 eps=93 win10=0.90 death10=15.3% critic_loss=1.2357 ent=1.496\n"}
+,{"stream_name":"stdout","time":1758.079922454,"data":"[MAPPO hard] it=190 steps=24320 eps=95 win10=0.90 death10=17.8% critic_loss=0.0022 ent=2.320\n"}
+,{"stream_name":"stdout","time":1767.690422347,"data":"[MAPPO hard] it=200 steps=25600 eps=107 win10=1.00 death10=25.2% critic_loss=3.8583 ent=1.384\n"}
+,{"stream_name":"stdout","time":1776.141277502,"data":"[Hard self-play] snapshot at step 26624; pool size 3\n"}
+,{"stream_name":"stdout","time":1777.517853298,"data":"[MAPPO hard] it=210 steps=26880 eps=113 win10=1.00 death10=18.0% critic_loss=0.0021 ent=2.221\n"}
+,{"stream_name":"stdout","time":1786.690517428,"data":"[MAPPO hard] it=220 steps=28160 eps=119 win10=0.90 death10=30.0% critic_loss=0.0010 ent=1.795\n"}
+,{"stream_name":"stdout","time":1796.685492752,"data":"[MAPPO hard] it=230 steps=29440 eps=129 win10=1.00 death10=4.8% critic_loss=0.0015 ent=2.096\n"}
+,{"stream_name":"stdout","time":1805.184894364,"data":"[MAPPO hard] it=240 steps=30720 eps=136 win10=0.80 death10=18.0% critic_loss=0.0143 ent=2.198\n"}
+,{"stream_name":"stdout","time":1815.302759662,"data":"[MAPPO hard] it=250 steps=32000 eps=146 win10=1.00 death10=18.6% critic_loss=3.8689 ent=1.336\n"}
+,{"stream_name":"stdout","time":1825.156545434,"data":"[MAPPO hard] it=260 steps=33280 eps=159 win10=1.00 death10=10.4% critic_loss=1.8948 ent=1.195\n"}
+,{"stream_name":"stdout","time":1834.828996782,"data":"[MAPPO hard] it=270 steps=34560 eps=166 win10=1.00 death10=12.7% critic_loss=0.0011 ent=1.607\n"}
+,{"stream_name":"stdout","time":1836.379362137,"data":"[Hard self-play] snapshot at step 34816; pool size 3\n"}
+,{"stream_name":"stdout","time":1843.920096559,"data":"[MAPPO hard] it=280 steps=35840 eps=174 win10=1.00 death10=28.6% critic_loss=1.4607 ent=1.404\n"}
+,{"stream_name":"stdout","time":1854.798373478,"data":"[MAPPO hard] it=290 steps=37120 eps=183 win10=1.00 death10=8.0% critic_loss=0.0007 ent=2.134\n"}
+,{"stream_name":"stdout","time":1864.058863004,"data":"[MAPPO hard] it=300 steps=38400 eps=187 win10=0.90 death10=20.6% critic_loss=0.0012 ent=2.044\n"}
+,{"stream_name":"stdout","time":1873.740287257,"data":"[MAPPO hard] it=310 steps=39680 eps=191 win10=0.90 death10=30.0% critic_loss=0.0016 ent=2.193\n"}
+,{"stream_name":"stdout","time":1882.531437544,"data":"[MAPPO hard] it=320 steps=40960 eps=197 win10=0.90 death10=35.7% critic_loss=0.0007 ent=1.644\n"}
+,{"stream_name":"stdout","time":1892.755036929,"data":"[MAPPO hard] it=330 steps=42240 eps=204 win10=0.90 death10=28.3% critic_loss=0.0015 ent=2.238\n"}
+,{"stream_name":"stdout","time":1899.364233558,"data":"[Hard self-play] snapshot at step 43008; pool size 3\n"}
+,{"stream_name":"stdout","time":1903.069586677,"data":"[MAPPO hard] it=340 steps=43520 eps=215 win10=1.00 death10=26.5% critic_loss=0.0006 ent=1.512\n"}
+,{"stream_name":"stdout","time":1913.703521477,"data":"[MAPPO hard] it=350 steps=44800 eps=226 win10=1.00 death10=25.6% critic_loss=3.2259 ent=1.006\n"}
+,{"stream_name":"stdout","time":1924.291467757,"data":"[MAPPO hard] it=360 steps=46080 eps=232 win10=1.00 death10=16.9% critic_loss=3.0605 ent=1.239\n"}
+,{"stream_name":"stdout","time":1935.096998011,"data":"[MAPPO hard] it=370 steps=47360 eps=243 win10=1.00 death10=8.5% critic_loss=3.4170 ent=0.990\n"}
+,{"stream_name":"stdout","time":1944.921879103,"data":"[MAPPO hard] it=380 steps=48640 eps=247 win10=0.90 death10=17.4% critic_loss=0.0007 ent=1.274\n"}
+,{"stream_name":"stdout","time":1955.013083061,"data":"[MAPPO hard] it=390 steps=49920 eps=251 win10=0.90 death10=17.0% critic_loss=0.0001 ent=1.439\n"}
+,{"stream_name":"stdout","time":1964.227857799,"data":"[Hard self-play] snapshot at step 51200; pool size 3\n"}
+,{"stream_name":"stdout","time":1964.227900979,"data":"[MAPPO hard] it=400 steps=51200 eps=257 win10=1.00 death10=20.0% critic_loss=0.0001 ent=1.321\n"}
+,{"stream_name":"stdout","time":1974.639620775,"data":"[MAPPO hard] it=410 steps=52480 eps=260 win10=1.00 death10=20.7% critic_loss=0.0002 ent=1.588\n"}
+,{"stream_name":"stdout","time":1985.663674232,"data":"[MAPPO hard] it=420 steps=53760 eps=274 win10=0.90 death10=10.7% critic_loss=3.2850 ent=0.798\n"}
+,{"stream_name":"stdout","time":1996.990302479,"data":"[MAPPO hard] it=430 steps=55040 eps=287 win10=1.00 death10=4.8% critic_loss=3.3802 ent=0.773\n"}
+,{"stream_name":"stdout","time":2006.889690346,"data":"[MAPPO hard] it=440 steps=56320 eps=295 win10=1.00 death10=13.7% critic_loss=0.0003 ent=1.622\n"}
+,{"stream_name":"stdout","time":2017.273341206,"data":"[MAPPO hard] it=450 steps=57600 eps=307 win10=1.00 death10=11.7% critic_loss=2.5841 ent=0.751\n"}
+,{"stream_name":"stdout","time":2028.639921955,"data":"[MAPPO hard] it=460 steps=58880 eps=321 win10=1.00 death10=0.6% critic_loss=2.6396 ent=0.765\n"}
+,{"stream_name":"stdout","time":2033.017508321,"data":"[Hard self-play] snapshot at step 59392; pool size 3\n"}
+,{"stream_name":"stdout","time":2039.76499638,"data":"[MAPPO hard] it=470 steps=60160 eps=331 win10=1.00 death10=10.9% critic_loss=4.3384 ent=0.624\n"}
+,{"stream_name":"stdout","time":2051.124493269,"data":"[MAPPO hard] it=480 steps=61440 eps=345 win10=1.00 death10=18.0% critic_loss=3.8250 ent=0.613\n"}
+,{"stream_name":"stdout","time":2061.792488721,"data":"[MAPPO hard] it=490 steps=62720 eps=358 win10=0.80 death10=24.9% critic_loss=3.3274 ent=0.847\n"}
+,{"stream_name":"stdout","time":2072.892804514,"data":"[MAPPO hard] it=500 steps=64000 eps=372 win10=1.00 death10=4.0% critic_loss=3.6404 ent=0.658\n"}
+,{"stream_name":"stdout","time":2082.774885476,"data":"[MAPPO hard] it=510 steps=65280 eps=381 win10=1.00 death10=16.5% critic_loss=0.0001 ent=1.623\n"}
+,{"stream_name":"stdout","time":2090.411622308,"data":"[MAPPO hard] it=520 steps=66560 eps=386 win10=0.80 death10=30.0% critic_loss=3.5504 ent=0.709\n"}
+,{"stream_name":"stdout","time":2097.6859583,"data":"[Hard self-play] snapshot at step 67584; pool size 3\n"}
+,{"stream_name":"stdout","time":2099.857456786,"data":"[MAPPO hard] it=530 steps=67840 eps=393 win10=0.70 death10=29.5% critic_loss=1.5698 ent=1.250\n"}
+,{"stream_name":"stdout","time":2108.153582293,"data":"[MAPPO hard] it=540 steps=69120 eps=399 win10=0.90 death10=17.7% critic_loss=4.7371 ent=0.951\n"}
+,{"stream_name":"stdout","time":2118.374304464,"data":"[MAPPO hard] it=550 steps=70400 eps=414 win10=1.00 death10=17.7% critic_loss=0.0010 ent=1.961\n"}
+,{"stream_name":"stdout","time":2127.923102168,"data":"[MAPPO hard] it=560 steps=71680 eps=421 win10=1.00 death10=18.3% critic_loss=0.0004 ent=2.179\n"}
+,{"stream_name":"stdout","time":2137.811052648,"data":"[MAPPO hard] it=570 steps=72960 eps=428 win10=1.00 death10=12.7% critic_loss=3.1059 ent=0.987\n"}
+,{"stream_name":"stdout","time":2146.140327689,"data":"[MAPPO hard] it=580 steps=74240 eps=435 win10=1.00 death10=14.4% critic_loss=0.0018 ent=2.075\n"}
+,{"stream_name":"stdout","time":2154.63120631,"data":"[MAPPO hard] it=590 steps=75520 eps=440 win10=0.80 death10=24.0% critic_loss=0.0001 ent=2.044\n"}
+,{"stream_name":"stdout","time":2156.051788053,"data":"[Hard self-play] snapshot at step 75776; pool size 3\n"}
+,{"stream_name":"stdout","time":2163.496675422,"data":"[MAPPO hard] it=600 steps=76800 eps=444 win10=0.60 death10=44.0% critic_loss=0.0016 ent=1.794\n"}
+,{"stream_name":"stdout","time":2172.812713701,"data":"[MAPPO hard] it=610 steps=78080 eps=457 win10=0.90 death10=10.4% critic_loss=2.9432 ent=0.935\n"}
+,{"stream_name":"stdout","time":2182.272954747,"data":"[MAPPO hard] it=620 steps=79360 eps=465 win10=0.90 death10=15.8% critic_loss=0.0005 ent=2.045\n"}
+,{"stream_name":"stdout","time":2190.536647245,"data":"[MAPPO hard] it=630 steps=80640 eps=473 win10=0.90 death10=23.7% critic_loss=2.5718 ent=0.843\n"}
+,{"stream_name":"stdout","time":2198.469856119,"data":"[MAPPO hard] it=640 steps=81920 eps=477 win10=1.00 death10=29.1% critic_loss=3.9341 ent=0.942\n"}
+,{"stream_name":"stdout","time":2207.056722173,"data":"[MAPPO hard] it=650 steps=83200 eps=485 win10=0.90 death10=23.6% critic_loss=5.2026 ent=1.043\n"}
+,{"stream_name":"stdout","time":2212.705280104,"data":"[Hard self-play] snapshot at step 83968; pool size 3\n"}
+,{"stream_name":"stdout","time":2216.635924774,"data":"[MAPPO hard] it=660 steps=84480 eps=492 win10=1.00 death10=14.7% critic_loss=0.0006 ent=1.922\n"}
+,{"stream_name":"stdout","time":2225.893499841,"data":"[MAPPO hard] it=670 steps=85760 eps=501 win10=1.00 death10=8.4% critic_loss=0.0042 ent=1.912\n"}
+,{"stream_name":"stdout","time":2235.311154979,"data":"[MAPPO hard] it=680 steps=87040 eps=511 win10=0.70 death10=29.5% critic_loss=0.0043 ent=2.001\n"}
+,{"stream_name":"stdout","time":2244.637012081,"data":"[MAPPO hard] it=690 steps=88320 eps=520 win10=0.80 death10=32.5% critic_loss=0.0005 ent=2.054\n"}
+,{"stream_name":"stdout","time":2253.577108286,"data":"[MAPPO hard] it=700 steps=89600 eps=523 win10=1.00 death10=23.6% critic_loss=0.5214 ent=1.761\n"}
+,{"stream_name":"stdout","time":2264.303907216,"data":"[MAPPO hard] it=710 steps=90880 eps=530 win10=1.00 death10=25.4% critic_loss=2.0337 ent=1.066\n"}
+,{"stream_name":"stdout","time":2273.829569692,"data":"[Hard self-play] snapshot at step 92160; pool size 3\n"}
+,{"stream_name":"stdout","time":2273.829605787,"data":"[MAPPO hard] it=720 steps=92160 eps=537 win10=0.90 death10=21.1% critic_loss=3.6470 ent=0.768\n"}
+,{"stream_name":"stdout","time":2284.852449998,"data":"[MAPPO hard] it=730 steps=93440 eps=543 win10=0.80 death10=27.4% critic_loss=0.0005 ent=2.106\n"}
+,{"stream_name":"stdout","time":2296.066659591,"data":"[MAPPO hard] it=740 steps=94720 eps=554 win10=0.90 death10=10.2% critic_loss=0.9149 ent=1.736\n"}
+,{"stream_name":"stdout","time":2306.319761574,"data":"[MAPPO hard] it=750 steps=96000 eps=561 win10=1.00 death10=6.3% critic_loss=2.1795 ent=1.237\n"}
+,{"stream_name":"stdout","time":2315.845716304,"data":"[MAPPO hard] it=760 steps=97280 eps=569 win10=1.00 death10=15.9% critic_loss=0.0005 ent=2.109\n"}
+,{"stream_name":"stdout","time":2324.842002566,"data":"[MAPPO hard] it=770 steps=98560 eps=574 win10=0.90 death10=29.0% critic_loss=0.0002 ent=2.138\n"}
+,{"stream_name":"stdout","time":2335.645642492,"data":"[MAPPO hard] it=780 steps=99840 eps=581 win10=0.80 death10=39.5% critic_loss=3.9087 ent=0.748\n"}
+,{"stream_name":"stdout","time":2339.398556894,"data":"[Hard self-play] snapshot at step 100352; pool size 3\n"}
+,{"stream_name":"stdout","time":2346.341576924,"data":"[MAPPO hard] it=790 steps=101120 eps=594 win10=1.00 death10=0.2% critic_loss=2.6149 ent=1.110\n"}
+,{"stream_name":"stdout","time":2356.659285784,"data":"[MAPPO hard] it=800 steps=102400 eps=604 win10=1.00 death10=10.0% critic_loss=0.0009 ent=2.176\n"}
+,{"stream_name":"stdout","time":2364.944885066,"data":"[MAPPO hard] it=810 steps=103680 eps=610 win10=0.80 death10=23.2% critic_loss=0.0009 ent=2.060\n"}
+,{"stream_name":"stdout","time":2376.079488957,"data":"[MAPPO hard] it=820 steps=104960 eps=623 win10=1.00 death10=13.7% critic_loss=0.0002 ent=2.158\n"}
+,{"stream_name":"stdout","time":2386.668914862,"data":"[MAPPO hard] it=830 steps=106240 eps=637 win10=1.00 death10=5.6% critic_loss=3.2057 ent=0.828\n"}
+,{"stream_name":"stdout","time":2397.413555372,"data":"[MAPPO hard] it=840 steps=107520 eps=642 win10=1.00 death10=2.6% critic_loss=0.0004 ent=2.229\n"}
+,{"stream_name":"stdout","time":2405.723048816,"data":"[Hard self-play] snapshot at step 108544; pool size 3\n"}
+,{"stream_name":"stdout","time":2407.841325301,"data":"[MAPPO hard] it=850 steps=108800 eps=654 win10=1.00 death10=9.6% critic_loss=3.5217 ent=0.766\n"}
+,{"stream_name":"stdout","time":2419.327866613,"data":"[MAPPO hard] it=860 steps=110080 eps=670 win10=1.00 death10=3.5% critic_loss=2.7035 ent=1.320\n"}
+,{"stream_name":"stdout","time":2430.800552704,"data":"[MAPPO hard] it=870 steps=111360 eps=684 win10=0.90 death10=14.0% critic_loss=2.7372 ent=0.909\n"}
+,{"stream_name":"stdout","time":2440.710445214,"data":"[MAPPO hard] it=880 steps=112640 eps=693 win10=0.90 death10=15.3% critic_loss=2.2702 ent=1.030\n"}
+,{"stream_name":"stdout","time":2452.283931999,"data":"[MAPPO hard] it=890 steps=113920 eps=715 win10=0.80 death10=24.9% critic_loss=3.9235 ent=0.551\n"}
+,{"stream_name":"stdout","time":2463.624731488,"data":"[MAPPO hard] it=900 steps=115200 eps=733 win10=1.00 death10=13.3% critic_loss=0.0022 ent=2.240\n"}
+,{"stream_name":"stdout","time":2475.091854389,"data":"[MAPPO hard] it=910 steps=116480 eps=747 win10=1.00 death10=15.8% critic_loss=3.7305 ent=0.655\n"}
+,{"stream_name":"stdout","time":2477.381839069,"data":"[Hard self-play] snapshot at step 116736; pool size 3\n"}
+,{"stream_name":"stdout","time":2485.793243261,"data":"[MAPPO hard] it=920 steps=117760 eps=757 win10=1.00 death10=13.2% critic_loss=0.7518 ent=1.866\n"}
+,{"stream_name":"stdout","time":2495.66035544,"data":"[MAPPO hard] it=930 steps=119040 eps=772 win10=0.90 death10=26.4% critic_loss=3.1160 ent=0.890\n"}
+,{"stream_name":"stdout","time":2505.476839481,"data":"[MAPPO hard] it=940 steps=120320 eps=788 win10=0.90 death10=16.4% critic_loss=3.3964 ent=0.720\n"}
+,{"stream_name":"stdout","time":2514.306783375,"data":"[MAPPO hard] it=950 steps=121600 eps=794 win10=0.90 death10=14.6% critic_loss=0.0004 ent=2.211\n"}
+,{"stream_name":"stdout","time":2523.299676133,"data":"[MAPPO hard] it=960 steps=122880 eps=798 win10=0.80 death10=22.8% critic_loss=0.0666 ent=1.966\n"}
+,{"stream_name":"stdout","time":2532.717340185,"data":"[MAPPO hard] it=970 steps=124160 eps=806 win10=0.60 death10=39.8% critic_loss=0.0007 ent=1.938\n"}
+,{"stream_name":"stdout","time":2537.350404981,"data":"[Hard self-play] snapshot at step 124928; pool size 3\n"}
+,{"stream_name":"stdout","time":2540.611782345,"data":"[MAPPO hard] it=980 steps=125440 eps=813 win10=0.60 death10=45.1% critic_loss=4.9395 ent=0.871\n"}
+,{"stream_name":"stdout","time":2552.056702794,"data":"[MAPPO hard] it=990 steps=126720 eps=839 win10=1.00 death10=6.7% critic_loss=3.7819 ent=0.722\n"}
+,{"stream_name":"stdout","time":2563.631078733,"data":"[MAPPO hard] it=1000 steps=128000 eps=865 win10=0.90 death10=23.7% critic_loss=4.4305 ent=0.680\n"}
+,{"stream_name":"stdout","time":2575.132769597,"data":"[MAPPO hard] it=1010 steps=129280 eps=888 win10=1.00 death10=19.5% critic_loss=4.1828 ent=0.773\n"}
+,{"stream_name":"stdout","time":2585.428831653,"data":"[MAPPO hard] it=1020 steps=130560 eps=903 win10=1.00 death10=5.1% critic_loss=0.0017 ent=1.974\n"}
+,{"stream_name":"stdout","time":2596.566875144,"data":"[MAPPO hard] it=1030 steps=131840 eps=920 win10=1.00 death10=13.5% critic_loss=4.0829 ent=0.807\n"}
+,{"stream_name":"stdout","time":2606.933641771,"data":"[Hard self-play] snapshot at step 133120; pool size 3\n"}
+,{"stream_name":"stdout","time":2606.933680257,"data":"[MAPPO hard] it=1040 steps=133120 eps=938 win10=1.00 death10=10.5% critic_loss=0.0005 ent=2.215\n"}
+,{"stream_name":"stdout","time":2617.309845999,"data":"[MAPPO hard] it=1050 steps=134400 eps=950 win10=0.90 death10=10.1% critic_loss=3.5855 ent=0.661\n"}
+,{"stream_name":"stdout","time":2625.775203921,"data":"[MAPPO hard] it=1060 steps=135680 eps=959 win10=0.80 death10=27.5% critic_loss=2.1027 ent=0.938\n"}
+,{"stream_name":"stdout","time":2635.480723928,"data":"[MAPPO hard] it=1070 steps=136960 eps=976 win10=0.70 death10=35.4% critic_loss=4.8763 ent=0.371\n"}
+,{"stream_name":"stdout","time":2645.577433141,"data":"[MAPPO hard] it=1080 steps=138240 eps=997 win10=0.60 death10=46.9% critic_loss=2.4895 ent=0.479\n"}
+,{"stream_name":"stdout","time":2655.183071601,"data":"[MAPPO hard] it=1090 steps=139520 eps=1012 win10=0.90 death10=31.1% critic_loss=1.7092 ent=1.507\n"}
+,{"stream_name":"stdout","time":2664.450267331,"data":"[MAPPO hard] it=1100 steps=140800 eps=1027 win10=0.90 death10=16.7% critic_loss=4.4762 ent=1.129\n"}
+,{"stream_name":"stdout","time":2667.62647233,"data":"[Hard self-play] snapshot at step 141312; pool size 3\n"}
+,{"stream_name":"stdout","time":2674.57470978,"data":"[MAPPO hard] it=1110 steps=142080 eps=1046 win10=1.00 death10=12.7% critic_loss=4.1733 ent=0.652\n"}
+,{"stream_name":"stdout","time":2683.627429608,"data":"[MAPPO hard] it=1120 steps=143360 eps=1059 win10=0.90 death10=25.3% critic_loss=0.0027 ent=2.214\n"}
+,{"stream_name":"stdout","time":2692.919600145,"data":"[MAPPO hard] it=1130 steps=144640 eps=1072 win10=0.90 death10=14.9% critic_loss=2.2686 ent=1.343\n"}
+,{"stream_name":"stdout","time":2702.492350528,"data":"[MAPPO hard] it=1140 steps=145920 eps=1080 win10=1.00 death10=16.3% critic_loss=1.9626 ent=1.140\n"}
+,{"stream_name":"stdout","time":2711.035121631,"data":"[MAPPO hard] it=1150 steps=147200 eps=1087 win10=0.90 death10=21.4% critic_loss=3.7897 ent=0.824\n"}
+,{"stream_name":"stdout","time":2718.229206509,"data":"[MAPPO hard] it=1160 steps=148480 eps=1091 win10=0.60 death10=45.6% critic_loss=0.1012 ent=1.912\n"}
+,{"stream_name":"stdout","time":2724.586306805,"data":"[Hard self-play] snapshot at step 149504; pool size 3\n"}
+,{"stream_name":"stdout","time":2726.222357502,"data":"[MAPPO hard] it=1170 steps=149760 eps=1098 win10=0.60 death10=56.8% critic_loss=4.3821 ent=1.080\n"}
+,{"stream_name":"stdout","time":2736.294802451,"data":"[MAPPO hard] it=1180 steps=151040 eps=1108 win10=1.00 death10=25.2% critic_loss=0.0006 ent=2.210\n"}
+,{"stream_name":"stdout","time":2746.722924735,"data":"[MAPPO hard] it=1190 steps=152320 eps=1123 win10=1.00 death10=15.2% critic_loss=2.7073 ent=0.887\n"}
+,{"stream_name":"stdout","time":2757.922307406,"data":"[MAPPO hard] it=1200 steps=153600 eps=1138 win10=1.00 death10=18.3% critic_loss=1.2032 ent=1.617\n"}
+,{"stream_name":"stdout","time":2767.317610964,"data":"[MAPPO hard] it=1210 steps=154880 eps=1147 win10=1.00 death10=33.5% critic_loss=3.2113 ent=0.921\n"}
+,{"stream_name":"stdout","time":2777.174429975,"data":"[MAPPO hard] it=1220 steps=156160 eps=1161 win10=1.00 death10=21.4% critic_loss=4.9717 ent=1.021\n"}
+,{"stream_name":"stdout","time":2786.958257792,"data":"[MAPPO hard] it=1230 steps=157440 eps=1179 win10=1.00 death10=22.7% critic_loss=3.3728 ent=1.087\n"}
+,{"stream_name":"stdout","time":2788.697180028,"data":"[Hard self-play] snapshot at step 157696; pool size 3\n"}
+,{"stream_name":"stdout","time":2796.747553329,"data":"[MAPPO hard] it=1240 steps=158720 eps=1191 win10=1.00 death10=23.3% critic_loss=0.0007 ent=2.179\n"}
+,{"stream_name":"stdout","time":2805.736853375,"data":"[MAPPO hard] it=1250 steps=160000 eps=1203 win10=0.80 death10=37.3% critic_loss=4.2937 ent=0.382\n"}
+,{"stream_name":"stdout","time":2814.319600552,"data":"[MAPPO hard] it=1260 steps=161280 eps=1214 win10=0.90 death10=19.1% critic_loss=4.2275 ent=0.801\n"}
+,{"stream_name":"stdout","time":2824.200579114,"data":"[MAPPO hard] it=1270 steps=162560 eps=1230 win10=0.80 death10=32.8% critic_loss=3.2449 ent=0.767\n"}
+,{"stream_name":"stdout","time":2832.769562355,"data":"[MAPPO hard] it=1280 steps=163840 eps=1241 win10=0.60 death10=48.1% critic_loss=4.0813 ent=0.774\n"}
+,{"stream_name":"stdout","time":2842.228224182,"data":"[MAPPO hard] it=1290 steps=165120 eps=1257 win10=0.70 death10=37.0% critic_loss=0.0132 ent=2.188\n"}
+,{"stream_name":"stdout","time":2847.454720982,"data":"[Hard self-play] snapshot at step 165888; pool size 3\n"}
+,{"stream_name":"stdout","time":2850.631833491,"data":"[MAPPO hard] it=1300 steps=166400 eps=1267 win10=0.80 death10=38.0% critic_loss=2.4475 ent=1.578\n"}
+,{"stream_name":"stdout","time":2859.30664178,"data":"[MAPPO hard] it=1310 steps=167680 eps=1277 win10=0.90 death10=17.5% critic_loss=3.3409 ent=0.842\n"}
+,{"stream_name":"stdout","time":2868.698599301,"data":"[MAPPO hard] it=1320 steps=168960 eps=1290 win10=1.00 death10=14.2% critic_loss=2.9032 ent=1.209\n"}
+,{"stream_name":"stdout","time":2877.214038933,"data":"[MAPPO hard] it=1330 steps=170240 eps=1301 win10=0.90 death10=17.3% critic_loss=3.5267 ent=0.681\n"}
+,{"stream_name":"stdout","time":2886.195131929,"data":"[MAPPO hard] it=1340 steps=171520 eps=1312 win10=1.00 death10=31.1% critic_loss=2.1041 ent=0.967\n"}
+,{"stream_name":"stdout","time":2897.366878678,"data":"[MAPPO hard] it=1350 steps=172800 eps=1333 win10=1.00 death10=11.5% critic_loss=3.9204 ent=0.574\n"}
+,{"stream_name":"stdout","time":2907.057817325,"data":"[Hard self-play] snapshot at step 174080; pool size 3\n"}
+,{"stream_name":"stdout","time":2907.057853604,"data":"[MAPPO hard] it=1360 steps=174080 eps=1343 win10=1.00 death10=18.0% critic_loss=3.2370 ent=0.884\n"}
+,{"stream_name":"stdout","time":2916.280014025,"data":"[MAPPO hard] it=1370 steps=175360 eps=1352 win10=0.90 death10=17.8% critic_loss=3.5961 ent=0.485\n"}
+,{"stream_name":"stdout","time":2926.961545043,"data":"[MAPPO hard] it=1380 steps=176640 eps=1374 win10=0.90 death10=10.5% critic_loss=5.4778 ent=0.717\n"}
+,{"stream_name":"stdout","time":2934.9624092,"data":"[MAPPO hard] it=1390 steps=177920 eps=1383 win10=0.90 death10=10.1% critic_loss=0.0012 ent=1.941\n"}
+,{"stream_name":"stdout","time":2946.05091736,"data":"[MAPPO hard] it=1400 steps=179200 eps=1401 win10=0.90 death10=10.4% critic_loss=0.0019 ent=1.885\n"}
+,{"stream_name":"stdout","time":2956.759101809,"data":"[MAPPO hard] it=1410 steps=180480 eps=1416 win10=0.90 death10=17.9% critic_loss=0.0005 ent=2.079\n"}
+,{"stream_name":"stdout","time":2967.261319341,"data":"[MAPPO hard] it=1420 steps=181760 eps=1435 win10=0.60 death10=40.2% critic_loss=1.8842 ent=1.574\n"}
+,{"stream_name":"stdout","time":2970.00897941,"data":"[Hard self-play] snapshot at step 182272; pool size 3\n"}
+,{"stream_name":"stdout","time":2976.408601547,"data":"[MAPPO hard] it=1430 steps=183040 eps=1446 win10=0.90 death10=10.4% critic_loss=6.6772 ent=0.688\n"}
+,{"stream_name":"stdout","time":2986.487613276,"data":"[MAPPO hard] it=1440 steps=184320 eps=1459 win10=1.00 death10=7.0% critic_loss=0.0011 ent=2.052\n"}
+,{"stream_name":"stdout","time":2996.968234385,"data":"[MAPPO hard] it=1450 steps=185600 eps=1476 win10=1.00 death10=21.2% critic_loss=3.4560 ent=0.687\n"}
+,{"stream_name":"stdout","time":3007.426621404,"data":"[MAPPO hard] it=1460 steps=186880 eps=1494 win10=1.00 death10=15.9% critic_loss=3.7289 ent=0.632\n"}
+,{"stream_name":"stdout","time":3017.118683555,"data":"[MAPPO hard] it=1470 steps=188160 eps=1510 win10=0.80 death10=26.0% critic_loss=3.8222 ent=0.846\n"}
+,{"stream_name":"stdout","time":3026.444271829,"data":"[MAPPO hard] it=1480 steps=189440 eps=1523 win10=0.90 death10=21.7% critic_loss=3.2000 ent=0.716\n"}
+,{"stream_name":"stdout","time":3033.926234049,"data":"[Hard self-play] snapshot at step 190464; pool size 3\n"}
+,{"stream_name":"stdout","time":3035.897351313,"data":"[MAPPO hard] it=1490 steps=190720 eps=1537 win10=1.00 death10=30.7% critic_loss=2.8938 ent=0.733\n"}
+,{"stream_name":"stdout","time":3045.358266636,"data":"[MAPPO hard] it=1500 steps=192000 eps=1549 win10=1.00 death10=22.3% critic_loss=2.9044 ent=0.807\n"}
+,{"stream_name":"stdout","time":3056.463081604,"data":"[MAPPO hard] it=1510 steps=193280 eps=1572 win10=1.00 death10=0.5% critic_loss=0.3572 ent=1.816\n"}
+,{"stream_name":"stdout","time":3067.682371955,"data":"[MAPPO hard] it=1520 steps=194560 eps=1598 win10=1.00 death10=21.4% critic_loss=3.9755 ent=0.583\n"}
+,{"stream_name":"stdout","time":3076.893324007,"data":"[MAPPO hard] it=1530 steps=195840 eps=1606 win10=0.90 death10=35.6% critic_loss=0.0047 ent=1.931\n"}
+,{"stream_name":"stdout","time":3088.007899416,"data":"[MAPPO hard] it=1540 steps=197120 eps=1626 win10=1.00 death10=19.3% critic_loss=2.0315 ent=1.619\n"}
+,{"stream_name":"stdout","time":3097.829190054,"data":"[MAPPO hard] it=1550 steps=198400 eps=1642 win10=1.00 death10=28.4% critic_loss=0.0605 ent=1.980\n"}
+,{"stream_name":"stdout","time":3100.052601522,"data":"[Hard self-play] snapshot at step 198656; pool size 3\n"}
+,{"stream_name":"stdout","time":3108.156583954,"data":"[MAPPO hard] it=1560 steps=199680 eps=1658 win10=1.00 death10=15.8% critic_loss=0.0378 ent=2.107\n"}
+,{"stream_name":"stdout","time":3119.087760792,"data":"[MAPPO hard] it=1570 steps=200960 eps=1678 win10=1.00 death10=21.1% critic_loss=4.3212 ent=0.770\n"}
+,{"stream_name":"stdout","time":3127.562039533,"data":"[MAPPO hard] it=1580 steps=202240 eps=1686 win10=0.90 death10=28.5% critic_loss=3.9843 ent=0.517\n"}
+,{"stream_name":"stdout","time":3136.693681177,"data":"[MAPPO hard] it=1590 steps=203520 eps=1698 win10=1.00 death10=16.4% critic_loss=3.0058 ent=0.853\n"}
+,{"stream_name":"stdout","time":3146.629682455,"data":"[MAPPO hard] it=1600 steps=204800 eps=1711 win10=1.00 death10=14.0% critic_loss=0.0028 ent=2.219\n"}
+,{"stream_name":"stdout","time":3156.945874769,"data":"[MAPPO hard] it=1610 steps=206080 eps=1720 win10=1.00 death10=19.6% critic_loss=5.2839 ent=0.473\n"}
+,{"stream_name":"stdout","time":3161.895723296,"data":"[Hard self-play] snapshot at step 206848; pool size 3\n"}
+,{"stream_name":"stdout","time":3164.892838415,"data":"[MAPPO hard] it=1620 steps=207360 eps=1728 win10=0.90 death10=24.1% critic_loss=1.1131 ent=0.119\n"}
+,{"stream_name":"stdout","time":3174.118107573,"data":"[MAPPO hard] it=1630 steps=208640 eps=1742 win10=1.00 death10=24.1% critic_loss=2.9515 ent=0.759\n"}
+,{"stream_name":"stdout","time":3184.588624124,"data":"[MAPPO hard] it=1640 steps=209920 eps=1756 win10=1.00 death10=27.0% critic_loss=5.1207 ent=0.579\n"}
+,{"stream_name":"stdout","time":3195.703799715,"data":"[MAPPO hard] it=1650 steps=211200 eps=1773 win10=1.00 death10=9.0% critic_loss=5.6110 ent=0.547\n"}
+,{"stream_name":"stdout","time":3206.835825338,"data":"[MAPPO hard] it=1660 steps=212480 eps=1795 win10=1.00 death10=0.2% critic_loss=0.0035 ent=2.167\n"}
+,{"stream_name":"stdout","time":3218.478214613,"data":"[MAPPO hard] it=1670 steps=213760 eps=1823 win10=1.00 death10=11.2% critic_loss=4.3084 ent=0.539\n"}
+,{"stream_name":"stdout","time":3229.952179442,"data":"[Hard self-play] snapshot at step 215040; pool size 3\n"}
+,{"stream_name":"stdout","time":3229.952234822,"data":"[MAPPO hard] it=1680 steps=215040 eps=1848 win10=1.00 death10=27.8% critic_loss=5.8191 ent=0.451\n"}
+,{"stream_name":"stdout","time":3241.218672637,"data":"[MAPPO hard] it=1690 steps=216320 eps=1867 win10=1.00 death10=11.0% critic_loss=3.1892 ent=0.994\n"}
+,{"stream_name":"stdout","time":3252.491073945,"data":"[MAPPO hard] it=1700 steps=217600 eps=1888 win10=1.00 death10=13.1% critic_loss=1.9951 ent=1.546\n"}
+,{"stream_name":"stdout","time":3263.561674111,"data":"[MAPPO hard] it=1710 steps=218880 eps=1907 win10=1.00 death10=10.4% critic_loss=1.8374 ent=1.776\n"}
+,{"stream_name":"stdout","time":3274.771546124,"data":"[MAPPO hard] it=1720 steps=220160 eps=1927 win10=1.00 death10=13.0% critic_loss=1.2414 ent=1.808\n"}
+,{"stream_name":"stdout","time":3286.101561313,"data":"[MAPPO hard] it=1730 steps=221440 eps=1950 win10=1.00 death10=5.3% critic_loss=4.1736 ent=0.577\n"}
+,{"stream_name":"stdout","time":3297.339429852,"data":"[MAPPO hard] it=1740 steps=222720 eps=1971 win10=1.00 death10=11.2% critic_loss=0.0017 ent=2.277\n"}
+,{"stream_name":"stdout","time":3301.955573353,"data":"[Hard self-play] snapshot at step 223232; pool size 3\n"}
+,{"stream_name":"stdout","time":3308.953761418,"data":"[MAPPO hard] it=1750 steps=224000 eps=1998 win10=1.00 death10=18.8% critic_loss=3.6648 ent=0.691\n"}
+,{"stream_name":"stdout","time":3320.721640635,"data":"[MAPPO hard] it=1760 steps=225280 eps=2026 win10=1.00 death10=16.3% critic_loss=3.5100 ent=0.649\n"}
+,{"stream_name":"stdout","time":3332.313194276,"data":"[MAPPO hard] it=1770 steps=226560 eps=2053 win10=1.00 death10=17.5% critic_loss=4.1949 ent=0.580\n"}
+,{"stream_name":"stdout","time":3343.947518687,"data":"[MAPPO hard] it=1780 steps=227840 eps=2081 win10=1.00 death10=10.1% critic_loss=4.0315 ent=0.767\n"}
+,{"stream_name":"stdout","time":3355.531247824,"data":"[MAPPO hard] it=1790 steps=229120 eps=2107 win10=1.00 death10=21.7% critic_loss=3.2313 ent=1.182\n"}
+,{"stream_name":"stdout","time":3358.262770539,"data":"MAPPO hard elapsed 1799.0 sec / steps 229504\n"}
+,{"stream_name":"stdout","time":3358.262803565,"data":"Easy training seconds: 1499.3\n"}
+,{"stream_name":"stdout","time":3358.262814235,"data":"Easy completed training episodes: {'random': 2935, 'self_play': 0}\n"}
+,{"stream_name":"stdout","time":3358.262819013,"data":"Hard training seconds: 1799.1\n"}
+,{"stream_name":"stdout","time":3358.262823608,"data":"Hard completed training episodes: {'random': 1482, 'self_play': 629}\n"}
+,{"stream_name":"stdout","time":3358.262828881,"data":"Total training seconds: 3298.4\n"}
+,{"stream_name":"stdout","time":3358.375642974,"data":"PASS TorchScript interface easy (81, 21)\n"}
+,{"stream_name":"stdout","time":3358.375672436,"data":"PASS TorchScript interface hard (81, 21)\n"}
+,{"stream_name":"stdout","time":3361.006053657,"data":"easy_to_easy random [easy] win 100.0% | draw   0.0% | loss   0.0% | kill 100.0% | death   0.2% | K/D 405.00 | len 35\n"}
+,{"stream_name":"stdout","time":3363.753112313,"data":"easy_to_easy base_policy [easy] win   0.0% | draw   0.0% | loss 100.0% | kill  36.0% | death 100.0% | K/D 0.36 | len 31\n"}
+,{"stream_name":"stdout","time":3371.201833788,"data":"hard_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill 100.0% | death   0.3% | K/D 368.18 | len 46\n"}
+,{"stream_name":"stdout","time":3441.495197074,"data":"hard_to_hard base_policy [hard] win  50.0% | draw   0.0% | loss  50.0% | kill  86.4% | death  84.4% | K/D 1.02 | len 446\n"}
+,{"stream_name":"stdout","time":3447.561594013,"data":"easy_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill 100.0% | death   0.1% | K/D 1350.00 | len 38\n"}
+,{"stream_name":"stdout","time":3460.044905371,"data":"easy_to_hard base_policy [hard] win   0.0% | draw   0.0% | loss 100.0% | kill  34.0% | death  99.9% | K/D 0.34 | len 68\n"}
+,{"stream_name":"stdout","time":3460.04494416,"data":"Saved /kaggle/working/results_A.json\n"}
+,{"stream_name":"stderr","time":3466.544838618,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3466.544879027,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3466.735491523,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3466.735530193,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3467.58003557,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":3467.713174162,"data":"[NbConvertApp] Writing 222414 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":3470.353930595,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3471.02227208,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":3471.022333715,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":3471.022775529,"data":"[NbConvertApp] Writing 454221 bytes to __results__.html\n"}
+]

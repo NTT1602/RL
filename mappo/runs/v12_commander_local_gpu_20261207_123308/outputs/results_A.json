@@ -1,0 +1,721 @@
+{
+  "algorithm": "mappo",
+  "family": "policy-based",
+  "notebook_version": 12,
+  "training_seconds": 3202.4261598109997,
+  "training_seconds_by_setting": {
+    "easy": 674.3395364859999,
+    "hard": 2528.084533231
+  },
+  "train_seeds": {
+    "easy": 123,
+    "hard": 456
+  },
+  "eval_seed": 20261216,
+  "training_budget_minutes": {
+    "easy": 13.0,
+    "hard": 44.0
+  },
+  "training_initialization": "from_scratch_per_setting",
+  "training_diagnostics": {
+    "easy": {
+      "env_steps": 58840,
+      "blue_samples": 145449,
+      "actor_architecture": "MAPPOActor",
+      "amp": true,
+      "selection": {
+        "checkpoint_scores": {
+          "0.55": {
+            "score": 0.07612893642305407,
+            "episodes": 12,
+            "win_rate": 0.0,
+            "draw_rate": 0.0,
+            "kd_ratio": 0.42245989304812837,
+            "avg_red_alive": 3.0833333333333335,
+            "avg_blue_alive": 48.083333333333336
+          },
+          "0.75": {
+            "score": 0.11333248648475444,
+            "episodes": 12,
+            "win_rate": 0.0,
+            "draw_rate": 0.0,
+            "kd_ratio": 0.6318131256952169,
+            "avg_red_alive": 6.083333333333333,
+            "avg_blue_alive": 33.666666666666664
+          },
+          "0.90": {
+            "score": 0.12549068729624285,
+            "episodes": 12,
+            "win_rate": 0.0,
+            "draw_rate": 0.0,
+            "kd_ratio": 0.7088744588744589,
+            "avg_red_alive": 4.0,
+            "avg_blue_alive": 26.416666666666668
+          },
+          "1.00": {
+            "score": 0.13295487536808925,
+            "episodes": 12,
+            "win_rate": 0.0,
+            "draw_rate": 0.0,
+            "kd_ratio": 0.748040313549832,
+            "avg_red_alive": 6.583333333333333,
+            "avg_blue_alive": 25.333333333333332
+          }
+        },
+        "best_progress": 1.0,
+        "best_score": 0.13295487536808925,
+        "panel": {
+          "opponents": [
+            "aggressive",
+            "zone",
+            "formation",
+            "retreat"
+          ],
+          "seed": 10123,
+          "seeds_per_opponent": 3
+        },
+        "temperature_scores": {
+          "1.0": 0.13295487536808925,
+          "0.7": 0.13479028173472618,
+          "0.55": 0.1355507446707593,
+          "0.4": 0.13138257049475344
+        },
+        "temperature": 1.0
+      }
+    },
+    "hard": {
+      "env_steps": 234856,
+      "blue_samples": 1962102,
+      "actor_architecture": "CompactMAPPOActor",
+      "amp": true,
+      "selection": {
+        "checkpoint_scores": {
+          "0.55": {
+            "score": 0.8923904885479674,
+            "episodes": 12,
+            "win_rate": 1.0,
+            "draw_rate": 0.0,
+            "kd_ratio": 1.4760432766615146,
+            "avg_red_alive": 27.083333333333332,
+            "avg_blue_alive": 1.4166666666666667
+          },
+          "0.75": {
+            "score": 0.47412478267741426,
+            "episodes": 12,
+            "win_rate": 0.4166666666666667,
+            "draw_rate": 0.0,
+            "kd_ratio": 1.1920341394025604,
+            "avg_red_alive": 22.416666666666668,
+            "avg_blue_alive": 11.166666666666666
+          },
+          "0.90": {
+            "score": 0.3904137894957104,
+            "episodes": 12,
+            "win_rate": 0.3333333333333333,
+            "draw_rate": 0.0,
+            "kd_ratio": 0.9915254237288136,
+            "avg_red_alive": 22.0,
+            "avg_blue_alive": 22.5
+          },
+          "1.00": {
+            "score": 0.6421275083789403,
+            "episodes": 12,
+            "win_rate": 0.6666666666666666,
+            "draw_rate": 0.08333333333333333,
+            "kd_ratio": 1.3195876288659794,
+            "avg_red_alive": 24.416666666666668,
+            "avg_blue_alive": 6.333333333333333
+          }
+        },
+        "best_progress": 0.55,
+        "best_score": 0.8923904885479674,
+        "panel": {
+          "opponents": [
+            "aggressive",
+            "zone",
+            "formation",
+            "green_kiting"
+          ],
+          "seed": 10456,
+          "seeds_per_opponent": 3
+        },
+        "temperature_scores": {
+          "1.0": 0.8923904885479674,
+          "0.7": 0.8983073219970495,
+          "0.55": 0.9066651362105909,
+          "0.4": 0.9123504273504275
+        },
+        "temperature": 0.7
+      }
+    }
+  },
+  "training_opponent_mode": "curriculum_pfsp_self_play",
+  "training_opponent_schedules": {
+    "easy": {
+      "warmup": {
+        "until": 0.15,
+        "random": 0.5,
+        "hold": 0.3,
+        "hold_noise": 0.5,
+        "aggressive": 0.2,
+        "aggressive_noise": 0.6
+      },
+      "mixed": {
+        "until": 0.45,
+        "heuristic": 0.7,
+        "self_play": 0.3,
+        "heuristic_noise": [
+          0.45,
+          0.15
+        ]
+      },
+      "league": {
+        "heuristic": 0.5,
+        "self_play": 0.5,
+        "heuristic_noise": [
+          0.15,
+          0.0
+        ],
+        "latest_probability": 0.25,
+        "pool_size": 8,
+        "snapshot_interval": 0.1
+      }
+    },
+    "hard": {
+      "warmup": {
+        "until": 0.06,
+        "random": 0.5,
+        "hold": 0.3,
+        "hold_noise": 0.5,
+        "aggressive": 0.2,
+        "aggressive_noise": 0.6
+      },
+      "mixed": {
+        "until": 0.45,
+        "heuristic": 0.7,
+        "self_play": 0.3,
+        "heuristic_noise": [
+          0.45,
+          0.15
+        ]
+      },
+      "league": {
+        "heuristic": 0.35,
+        "self_play": 0.65,
+        "heuristic_noise": [
+          0.15,
+          0.0
+        ],
+        "latest_probability": 0.35,
+        "pool_size": 8,
+        "snapshot_interval": 0.08,
+        "commander_share": 0.5
+      }
+    }
+  },
+  "training_opponent_episodes": {
+    "easy": {
+      "random": 8,
+      "self_play": 41,
+      "self_play_latest": 15,
+      "heur_hold": 4,
+      "heur_aggressive": 15,
+      "heur_zone": 14,
+      "heur_slow_advance": 9,
+      "heur_formation": 16,
+      "heur_flank": 5,
+      "heur_retreat": 7,
+      "heur_green_kiting": 0,
+      "heur_commander": 0
+    },
+    "hard": {
+      "random": 52,
+      "self_play": 464,
+      "self_play_latest": 58,
+      "heur_hold": 26,
+      "heur_aggressive": 243,
+      "heur_zone": 253,
+      "heur_slow_advance": 82,
+      "heur_formation": 133,
+      "heur_flank": 90,
+      "heur_retreat": 65,
+      "heur_green_kiting": 41,
+      "heur_commander": 42
+    }
+  },
+  "team_survival_coef": {
+    "easy": 0.035,
+    "hard": 0.025
+  },
+  "hard_search_penalty": 0.002,
+  "heuristic_sampling_weights": {
+    "easy": {
+      "zone": 0.28,
+      "aggressive": 0.26,
+      "formation": 0.18,
+      "flank": 0.1,
+      "slow_advance": 0.1,
+      "retreat": 0.08
+    },
+    "hard": {
+      "zone": 0.26,
+      "aggressive": 0.24,
+      "formation": 0.16,
+      "flank": 0.1,
+      "slow_advance": 0.1,
+      "retreat": 0.08,
+      "green_kiting": 0.06
+    }
+  },
+  "heuristic_config": {
+    "easy": [
+      "aggressive",
+      "zone",
+      "slow_advance",
+      "formation",
+      "flank",
+      "retreat"
+    ],
+    "hard": [
+      "aggressive",
+      "zone",
+      "slow_advance",
+      "formation",
+      "flank",
+      "retreat",
+      "green_kiting",
+      "commander"
+    ]
+  },
+  "heuristic_source_commit": "beebde8a993d19a0c8f7b366a0c494826c0a5e2d",
+  "commander_source_commit": "c751a88bc560405f81515aa9955c62a5d79b4286",
+  "settings": [
+    "easy",
+    "hard"
+  ],
+  "smoke_test": false,
+  "rows": [
+    {
+      "experiment": "easy_to_easy",
+      "setting": "easy",
+      "opponent": "random",
+      "episodes": 20,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "easy",
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 89.81481481481481,
+        "death_pct": 0.06172839506172839,
+        "kd_ratio": 1455.0,
+        "mean_len": 500.0
+      }
+    },
+    {
+      "experiment": "easy_to_easy",
+      "setting": "easy",
+      "opponent": "base_policy",
+      "episodes": 20,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "easy",
+        "episodes": 20,
+        "win": 0.6,
+        "draw": 0.0,
+        "loss": 0.4,
+        "kill_pct": 85.74074074074075,
+        "death_pct": 80.92592592592592,
+        "kd_ratio": 1.0594965675057209,
+        "mean_len": 478.7
+      }
+    },
+    {
+      "experiment": "hard_to_hard",
+      "setting": "hard",
+      "opponent": "random",
+      "episodes": 50,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "hard",
+        "episodes": 50,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 99.9753086419753,
+        "death_pct": 0.0,
+        "kd_ratio": 4049.0,
+        "mean_len": 106.88
+      }
+    },
+    {
+      "experiment": "hard_to_hard",
+      "setting": "hard",
+      "opponent": "base_policy",
+      "episodes": 50,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "hard",
+        "episodes": 50,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 39.925925925925924,
+        "kd_ratio": 2.504638218923933,
+        "mean_len": 131.66
+      }
+    },
+    {
+      "experiment": "easy_to_hard",
+      "setting": "hard",
+      "opponent": "random",
+      "episodes": 50,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "hard",
+        "episodes": 50,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 88.41975308641975,
+        "death_pct": 0.0,
+        "kd_ratio": 3581.0,
+        "mean_len": 500.0
+      }
+    },
+    {
+      "experiment": "easy_to_hard",
+      "setting": "hard",
+      "opponent": "base_policy",
+      "episodes": 50,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "hard",
+        "episodes": 50,
+        "win": 0.44,
+        "draw": 0.04,
+        "loss": 0.52,
+        "kill_pct": 83.82716049382717,
+        "death_pct": 84.88888888888889,
+        "kd_ratio": 0.9874927283304247,
+        "mean_len": 429.72
+      }
+    }
+  ],
+  "diagnostic_matchups": [
+    {
+      "setting": "easy",
+      "deterministic": false,
+      "opponent": "heur_aggressive",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 10,
+        "win_rate": 0.0,
+        "kd_ratio": 0.7210796915167095,
+        "avg_red_alive": 3.2,
+        "avg_blue_alive": 24.9
+      }
+    },
+    {
+      "setting": "easy",
+      "deterministic": false,
+      "opponent": "heur_zone",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 10,
+        "win_rate": 0.0,
+        "kd_ratio": 0.7417302798982188,
+        "avg_red_alive": 2.4,
+        "avg_blue_alive": 22.7
+      }
+    },
+    {
+      "setting": "easy",
+      "deterministic": false,
+      "opponent": "heur_formation",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 10,
+        "win_rate": 0.0,
+        "kd_ratio": 0.7423076923076923,
+        "avg_red_alive": 3.0,
+        "avg_blue_alive": 23.1
+      }
+    },
+    {
+      "setting": "easy",
+      "deterministic": false,
+      "opponent": "STAFF_BASELINE",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 6,
+        "draws": 0,
+        "losses": 4,
+        "win_rate": 0.6,
+        "kd_ratio": 1.0204678362573099,
+        "avg_red_alive": 12.6,
+        "avg_blue_alive": 11.2
+      }
+    },
+    {
+      "setting": "easy",
+      "deterministic": true,
+      "opponent": "heur_aggressive",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 10,
+        "win_rate": 0.0,
+        "kd_ratio": 0.7624378109452736,
+        "avg_red_alive": 0.6,
+        "avg_blue_alive": 19.7
+      }
+    },
+    {
+      "setting": "easy",
+      "deterministic": true,
+      "opponent": "heur_zone",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 10,
+        "win_rate": 0.0,
+        "kd_ratio": 0.7816377171215881,
+        "avg_red_alive": 0.4,
+        "avg_blue_alive": 18.0
+      }
+    },
+    {
+      "setting": "easy",
+      "deterministic": true,
+      "opponent": "heur_formation",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 0,
+        "draws": 0,
+        "losses": 10,
+        "win_rate": 0.0,
+        "kd_ratio": 0.8020176544766708,
+        "avg_red_alive": 1.7,
+        "avg_blue_alive": 17.4
+      }
+    },
+    {
+      "setting": "easy",
+      "deterministic": true,
+      "opponent": "STAFF_BASELINE",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 1.0,
+        "kd_ratio": 1.37243947858473,
+        "avg_red_alive": 27.3,
+        "avg_blue_alive": 7.3
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": false,
+      "opponent": "heur_aggressive",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 9,
+        "draws": 0,
+        "losses": 1,
+        "win_rate": 0.9,
+        "kd_ratio": 1.2003058103975535,
+        "avg_red_alive": 15.6,
+        "avg_blue_alive": 2.5
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": false,
+      "opponent": "heur_zone",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 1.0,
+        "kd_ratio": 1.2563291139240507,
+        "avg_red_alive": 17.8,
+        "avg_blue_alive": 1.6
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": false,
+      "opponent": "heur_formation",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 1.0,
+        "kd_ratio": 1.2453703703703705,
+        "avg_red_alive": 16.2,
+        "avg_blue_alive": 0.3
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": false,
+      "opponent": "heur_green_kiting",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 1.0,
+        "kd_ratio": 3.9033816425120773,
+        "avg_red_alive": 60.3,
+        "avg_blue_alive": 0.2
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": false,
+      "opponent": "STAFF_BASELINE",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 1.0,
+        "kd_ratio": 2.5961538461538463,
+        "avg_red_alive": 49.8,
+        "avg_blue_alive": 0.0
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": true,
+      "opponent": "heur_aggressive",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 1.0,
+        "kd_ratio": 1.2083333333333333,
+        "avg_red_alive": 16.2,
+        "avg_blue_alive": 2.7
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": true,
+      "opponent": "heur_zone",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 1.0,
+        "kd_ratio": 1.2665589660743135,
+        "avg_red_alive": 19.1,
+        "avg_blue_alive": 2.6
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": true,
+      "opponent": "heur_formation",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 9,
+        "draws": 0,
+        "losses": 1,
+        "win_rate": 0.9,
+        "kd_ratio": 1.1762048192771084,
+        "avg_red_alive": 14.6,
+        "avg_blue_alive": 2.9
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": true,
+      "opponent": "heur_green_kiting",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 1.0,
+        "kd_ratio": 3.951219512195122,
+        "avg_red_alive": 60.5,
+        "avg_blue_alive": 0.0
+      }
+    },
+    {
+      "setting": "hard",
+      "deterministic": true,
+      "opponent": "STAFF_BASELINE",
+      "episodes": 10,
+      "eval_seed": 20262216,
+      "status": "evaluated",
+      "metrics": {
+        "wins": 10,
+        "draws": 0,
+        "losses": 0,
+        "win_rate": 1.0,
+        "kd_ratio": 2.967032967032967,
+        "avg_red_alive": 53.7,
+        "avg_blue_alive": 0.0
+      }
+    }
+  ]
+}

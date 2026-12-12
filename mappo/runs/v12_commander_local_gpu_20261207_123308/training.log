@@ -1,0 +1,193 @@
+[Notebook cell 2]
+Installing Battle-Zones from: /tmp/mappo_v12_gpu_j7lqh9na/battle_zones
+[Notebook cell 4]
+battle_zones 1.0.0 | torch 2.11.0+cu130 | device cuda NVIDIA GeForce GTX 1650
+[Notebook cell 5]
+[Notebook cell 7]
+random vs random [easy] win  40.0% | draw   0.0% | loss  60.0% | kill   1.0% | death   1.0% | K/D 1.00 | len 500
+random vs random [hard] win  60.0% | draw   0.0% | loss  40.0% | kill   2.7% | death   2.5% | K/D 1.10 | len 500
+[Notebook cell 9]
+[Notebook cell 10]
+[Notebook cell 12]
+[Notebook cell 14]
+[Notebook cell 16]
+PASS Commander matches 27312 upstream decisions on real Easy and Hard observations
+PASS league sampling follows the paired experiment with 197 Commander replacements
+PASS CUDA AMP PPO update with Commander on NVIDIA GeForce GTX 1650 (peak allocated 270 MiB)
+[Notebook cell 18]
+Configuration: {'version': 12, 'smoke': False, 'easy_minutes': 13.0, 'hard_minutes': 44.0, 'initialization': 'from_scratch_per_setting', 'environments': 4, 'rollout_len': 64}
+PPO: {'max_cycles': 500, 'gamma': 0.99, 'gae_lambda': 0.95, 'lr_start': 0.0005, 'lr_end': 5e-05, 'entropy_start': 0.015, 'entropy_end': 0.0005, 'ppo_epochs': 4, 'minibatch_size': 2048, 'clip_coef': 0.2, 'vf_clip': 0.2, 'vf_coef': 0.5, 'target_kl': 0.03, 'max_grad_norm': 0.5, 'reward_args': {'step_reward': 0.0, 'dead_penalty': -1.5, 'attack_penalty': -0.02}, 'amp': True, 'print_every': 10}
+Curriculum: {'easy': {'warmup': {'until': 0.15, 'random': 0.5, 'hold': 0.3, 'hold_noise': 0.5, 'aggressive': 0.2, 'aggressive_noise': 0.6}, 'mixed': {'until': 0.45, 'heuristic': 0.7, 'self_play': 0.3, 'heuristic_noise': (0.45, 0.15)}, 'league': {'heuristic': 0.5, 'self_play': 0.5, 'heuristic_noise': (0.15, 0.0), 'latest_probability': 0.25, 'pool_size': 8, 'snapshot_interval': 0.1}}, 'hard': {'warmup': {'until': 0.06, 'random': 0.5, 'hold': 0.3, 'hold_noise': 0.5, 'aggressive': 0.2, 'aggressive_noise': 0.6}, 'mixed': {'until': 0.45, 'heuristic': 0.7, 'self_play': 0.3, 'heuristic_noise': (0.45, 0.15)}, 'league': {'heuristic': 0.35, 'self_play': 0.65, 'heuristic_noise': (0.15, 0.0), 'latest_probability': 0.35, 'pool_size': 8, 'snapshot_interval': 0.08, 'commander_share': 0.5}}}
+Heuristic sampling weights: {'easy': {'zone': 0.28, 'aggressive': 0.26, 'formation': 0.18, 'flank': 0.1, 'slow_advance': 0.1, 'retreat': 0.08}, 'hard': {'zone': 0.26, 'aggressive': 0.24, 'formation': 0.16, 'flank': 0.1, 'slow_advance': 0.1, 'retreat': 0.08, 'green_kiting': 0.06}}
+Checkpoint validation: {'progress': (0.55, 0.75, 0.9, 1.0), 'panels': {'easy': ('aggressive', 'zone', 'formation', 'retreat'), 'hard': ('aggressive', 'zone', 'formation', 'green_kiting')}, 'seeds_per_opponent': 3, 'temperatures': (1.0, 0.7, 0.55, 0.4)}
+[easy] actor: MAPPOActor
+[easy] first opponents: ['random', 'heur_aggressive', 'heur_aggressive', 'heur_hold']
+[easy] it=1 steps=256 eps=0 collect=324.2/s vloss=0.6247 ent=2.411 kl=0.0001 clip_frac=0.0% blue_samples=0
+[easy] it=10 steps=2560 eps=6 collect=343.6/s vloss=0.3810 ent=2.430 kl=0.0028 clip_frac=1.4% blue_samples=0
+[easy] it=20 steps=5120 eps=16 collect=343.4/s vloss=0.2793 ent=1.787 kl=0.0024 clip_frac=0.2% blue_samples=0
+[easy] it=30 steps=7680 eps=22 collect=318.6/s vloss=0.0039 ent=2.147 kl=0.0015 clip_frac=0.0% blue_samples=0
+[easy] it=40 steps=10240 eps=32 collect=306.7/s vloss=0.2986 ent=1.937 kl=0.0014 clip_frac=0.0% blue_samples=0
+[easy] it=50 steps=12800 eps=37 collect=290.0/s vloss=0.0021 ent=2.357 kl=0.0004 clip_frac=0.0% blue_samples=0
+[easy] it=60 steps=15360 eps=43 collect=285.2/s vloss=0.3287 ent=2.124 kl=0.0003 clip_frac=0.0% blue_samples=0
+[easy] it=70 steps=17920 eps=47 collect=283.2/s vloss=0.0004 ent=2.456 kl=0.0001 clip_frac=0.0% blue_samples=0
+[easy] it=80 steps=20480 eps=53 collect=272.5/s vloss=0.2448 ent=2.177 kl=0.0006 clip_frac=0.0% blue_samples=0
+[easy] it=90 steps=23040 eps=59 collect=272.0/s vloss=0.0906 ent=2.346 kl=0.0002 clip_frac=0.0% blue_samples=0
+[easy] it=100 steps=25600 eps=65 collect=274.0/s vloss=0.3763 ent=1.985 kl=0.0011 clip_frac=0.0% blue_samples=28188
+[easy] it=110 steps=28160 eps=70 collect=275.5/s vloss=0.0007 ent=2.152 kl=0.0027 clip_frac=0.3% blue_samples=45821
+[easy] selection at 0.55: {'score': 0.07612893642305407, 'episodes': 12, 'win_rate': 0.0, 'draw_rate': 0.0, 'kd_ratio': 0.42245989304812837, 'avg_red_alive': 3.0833333333333335, 'avg_blue_alive': 48.083333333333336}
+[easy] it=120 steps=30720 eps=77 collect=275.3/s vloss=0.1906 ent=2.090 kl=0.0013 clip_frac=0.0% blue_samples=45821
+[easy] it=130 steps=33280 eps=81 collect=266.5/s vloss=0.0923 ent=2.051 kl=0.0001 clip_frac=0.0% blue_samples=45821
+[easy] it=140 steps=35840 eps=87 collect=264.6/s vloss=0.2443 ent=1.917 kl=0.0002 clip_frac=0.0% blue_samples=62493
+[easy] it=150 steps=38400 eps=92 collect=261.6/s vloss=0.1136 ent=1.936 kl=0.0000 clip_frac=0.0% blue_samples=64755
+[easy] it=160 steps=40960 eps=98 collect=254.9/s vloss=0.2474 ent=1.815 kl=0.0004 clip_frac=0.0% blue_samples=64755
+[easy] selection at 0.75: {'score': 0.11333248648475444, 'episodes': 12, 'win_rate': 0.0, 'draw_rate': 0.0, 'kd_ratio': 0.6318131256952169, 'avg_red_alive': 6.083333333333333, 'avg_blue_alive': 33.666666666666664}
+[easy] it=170 steps=43580 eps=103 collect=248.2/s vloss=0.3065 ent=1.507 kl=0.0012 clip_frac=0.0% blue_samples=68398
+[easy] it=180 steps=46140 eps=108 collect=243.1/s vloss=0.1731 ent=1.533 kl=0.0013 clip_frac=0.0% blue_samples=85988
+[easy] it=190 steps=48700 eps=114 collect=241.9/s vloss=0.3681 ent=1.620 kl=0.0004 clip_frac=0.0% blue_samples=93620
+[easy] selection at 0.90: {'score': 0.12549068729624285, 'episodes': 12, 'win_rate': 0.0, 'draw_rate': 0.0, 'kd_ratio': 0.7088744588744589, 'avg_red_alive': 4.0, 'avg_blue_alive': 26.416666666666668}
+[easy] it=200 steps=51416 eps=119 collect=239.1/s vloss=0.0734 ent=1.632 kl=0.0003 clip_frac=0.0% blue_samples=99827
+[easy] it=210 steps=53976 eps=123 collect=234.2/s vloss=0.0002 ent=1.782 kl=0.0001 clip_frac=0.0% blue_samples=106067
+[easy] it=220 steps=56536 eps=129 collect=232.2/s vloss=0.0357 ent=1.622 kl=0.0000 clip_frac=0.0% blue_samples=123876
+[easy] selection at 1.00: {'score': 0.13295487536808925, 'episodes': 12, 'win_rate': 0.0, 'draw_rate': 0.0, 'kd_ratio': 0.748040313549832, 'avg_red_alive': 6.583333333333333, 'avg_blue_alive': 25.333333333333332}
+[easy] temperature validation: scores={1.0: 0.13295487536808925, 0.7: 0.13479028173472618, 0.55: 0.1355507446707593, 0.4: 0.13138257049475344}, selected=1
+[easy] 674.2s, 58840 train steps, 233.8 collection env steps/s, 87.3 overall
+Easy training and export: 674.3s
+Easy completed training episodes: {'random': 8, 'self_play': 41, 'self_play_latest': 15, 'heur_hold': 4, 'heur_aggressive': 15, 'heur_zone': 14, 'heur_slow_advance': 9, 'heur_formation': 16, 'heur_flank': 5, 'heur_retreat': 7, 'heur_green_kiting': 0, 'heur_commander': 0}
+[hard] actor: CompactMAPPOActor
+[hard] first opponents: ['random', 'random', 'random', 'random']
+[hard] it=1 steps=256 eps=0 collect=291.8/s vloss=0.4241 ent=2.425 kl=0.0102 clip_frac=4.1% blue_samples=0
+[hard] it=10 steps=2560 eps=4 collect=305.7/s vloss=0.5356 ent=2.336 kl=0.0068 clip_frac=3.3% blue_samples=0
+[hard] it=20 steps=5120 eps=9 collect=318.7/s vloss=0.0352 ent=2.143 kl=0.0191 clip_frac=12.8% blue_samples=0
+[hard] it=30 steps=7680 eps=23 collect=320.7/s vloss=0.1738 ent=1.767 kl=0.0118 clip_frac=8.8% blue_samples=0
+[hard] it=40 steps=10240 eps=35 collect=321.8/s vloss=0.0567 ent=1.875 kl=0.0126 clip_frac=11.6% blue_samples=0
+[hard] it=50 steps=12800 eps=50 collect=322.5/s vloss=0.1884 ent=1.709 kl=0.0127 clip_frac=9.5% blue_samples=0
+[hard] it=60 steps=15360 eps=76 collect=311.6/s vloss=0.1711 ent=1.702 kl=0.0070 clip_frac=4.0% blue_samples=0
+[hard] it=70 steps=17920 eps=96 collect=313.8/s vloss=0.2317 ent=1.465 kl=0.0058 clip_frac=4.1% blue_samples=0
+[hard] it=80 steps=20480 eps=112 collect=315.1/s vloss=0.2958 ent=1.593 kl=0.0072 clip_frac=4.3% blue_samples=0
+[hard] it=90 steps=23040 eps=130 collect=309.5/s vloss=0.4081 ent=1.200 kl=0.0081 clip_frac=4.0% blue_samples=0
+[hard] it=100 steps=25600 eps=151 collect=304.2/s vloss=0.4829 ent=1.343 kl=0.0145 clip_frac=7.8% blue_samples=0
+[hard] it=110 steps=28160 eps=170 collect=295.4/s vloss=0.5222 ent=0.847 kl=0.0086 clip_frac=7.0% blue_samples=0
+[hard] it=120 steps=30720 eps=185 collect=292.2/s vloss=0.0111 ent=2.040 kl=0.0110 clip_frac=9.3% blue_samples=0
+[hard] it=130 steps=33280 eps=201 collect=288.1/s vloss=0.4017 ent=1.064 kl=0.0062 clip_frac=4.7% blue_samples=0
+[hard] it=140 steps=35840 eps=220 collect=286.0/s vloss=0.3298 ent=1.231 kl=0.0073 clip_frac=4.0% blue_samples=0
+[hard] it=150 steps=38400 eps=236 collect=285.2/s vloss=0.2404 ent=1.349 kl=0.0094 clip_frac=6.3% blue_samples=0
+[hard] it=160 steps=40960 eps=257 collect=283.7/s vloss=0.3930 ent=0.874 kl=0.0060 clip_frac=5.4% blue_samples=0
+[hard] it=170 steps=43520 eps=267 collect=281.2/s vloss=0.2637 ent=1.215 kl=0.0066 clip_frac=4.5% blue_samples=0
+[hard] it=180 steps=46080 eps=287 collect=279.7/s vloss=0.2322 ent=1.393 kl=0.0069 clip_frac=4.1% blue_samples=0
+[hard] it=190 steps=48640 eps=304 collect=278.4/s vloss=0.0169 ent=2.187 kl=0.0041 clip_frac=0.7% blue_samples=0
+[hard] it=200 steps=51200 eps=321 collect=277.3/s vloss=0.4016 ent=0.784 kl=0.0077 clip_frac=5.3% blue_samples=0
+[hard] it=210 steps=53760 eps=346 collect=275.4/s vloss=0.3759 ent=0.747 kl=0.0073 clip_frac=4.6% blue_samples=0
+[hard] it=220 steps=56320 eps=361 collect=274.4/s vloss=0.1462 ent=1.308 kl=0.0110 clip_frac=6.1% blue_samples=0
+[hard] it=230 steps=58880 eps=386 collect=272.5/s vloss=0.2351 ent=1.341 kl=0.0065 clip_frac=3.2% blue_samples=0
+[hard] it=240 steps=61440 eps=416 collect=270.0/s vloss=0.3319 ent=0.892 kl=0.0060 clip_frac=4.3% blue_samples=0
+[hard] it=250 steps=64000 eps=441 collect=270.2/s vloss=0.2575 ent=0.996 kl=0.0076 clip_frac=4.7% blue_samples=0
+[hard] it=260 steps=66560 eps=481 collect=269.0/s vloss=0.3024 ent=0.795 kl=0.0071 clip_frac=3.7% blue_samples=0
+[hard] it=270 steps=69120 eps=505 collect=267.3/s vloss=0.3012 ent=0.678 kl=0.0066 clip_frac=5.1% blue_samples=0
+[hard] it=280 steps=71680 eps=527 collect=266.8/s vloss=0.2368 ent=1.168 kl=0.0073 clip_frac=3.5% blue_samples=0
+[hard] it=290 steps=74240 eps=566 collect=265.9/s vloss=0.3030 ent=0.666 kl=0.0064 clip_frac=4.5% blue_samples=0
+[hard] it=300 steps=76800 eps=591 collect=266.3/s vloss=0.1177 ent=1.399 kl=0.0086 clip_frac=4.2% blue_samples=0
+[hard] it=310 steps=79360 eps=628 collect=265.6/s vloss=0.3284 ent=0.640 kl=0.0062 clip_frac=3.8% blue_samples=0
+[hard] it=320 steps=81920 eps=665 collect=264.5/s vloss=0.1160 ent=1.340 kl=0.0115 clip_frac=9.4% blue_samples=0
+[hard] it=330 steps=84480 eps=699 collect=263.9/s vloss=0.2581 ent=0.500 kl=0.0062 clip_frac=3.9% blue_samples=0
+[hard] it=340 steps=87040 eps=726 collect=263.6/s vloss=0.1010 ent=0.804 kl=0.0058 clip_frac=3.7% blue_samples=0
+[hard] it=350 steps=89600 eps=750 collect=262.4/s vloss=0.2099 ent=0.516 kl=0.0039 clip_frac=2.8% blue_samples=0
+[hard] it=360 steps=92160 eps=794 collect=261.8/s vloss=0.2197 ent=0.717 kl=0.0048 clip_frac=3.2% blue_samples=0
+[hard] it=370 steps=94720 eps=830 collect=261.5/s vloss=0.1419 ent=1.331 kl=0.0108 clip_frac=3.7% blue_samples=0
+[hard] it=380 steps=97280 eps=857 collect=260.9/s vloss=0.2219 ent=0.957 kl=0.0087 clip_frac=3.0% blue_samples=0
+[hard] it=390 steps=99840 eps=881 collect=260.7/s vloss=0.2872 ent=0.556 kl=0.0060 clip_frac=3.8% blue_samples=0
+[hard] it=400 steps=102400 eps=919 collect=261.0/s vloss=0.1886 ent=1.327 kl=0.0100 clip_frac=6.2% blue_samples=0
+[hard] it=410 steps=104960 eps=963 collect=258.5/s vloss=0.2573 ent=0.524 kl=0.0088 clip_frac=4.9% blue_samples=0
+[hard] it=420 steps=107520 eps=1007 collect=256.0/s vloss=0.2896 ent=0.769 kl=0.0086 clip_frac=4.2% blue_samples=0
+[hard] it=430 steps=110080 eps=1043 collect=251.9/s vloss=0.0702 ent=0.211 kl=0.0037 clip_frac=2.5% blue_samples=0
+[hard] it=440 steps=112640 eps=1078 collect=247.3/s vloss=0.2622 ent=0.463 kl=0.0069 clip_frac=4.0% blue_samples=0
+[hard] it=450 steps=115200 eps=1119 collect=243.8/s vloss=0.1430 ent=0.387 kl=0.0054 clip_frac=2.9% blue_samples=0
+[hard] it=460 steps=117760 eps=1142 collect=240.3/s vloss=0.0689 ent=1.434 kl=0.0141 clip_frac=7.1% blue_samples=0
+[hard] it=470 steps=120320 eps=1157 collect=237.1/s vloss=0.1188 ent=0.619 kl=0.0045 clip_frac=2.4% blue_samples=0
+[hard] it=480 steps=122880 eps=1173 collect=233.5/s vloss=0.0955 ent=0.813 kl=0.0058 clip_frac=2.9% blue_samples=0
+[hard] it=490 steps=125440 eps=1202 collect=231.0/s vloss=0.0154 ent=0.345 kl=0.0045 clip_frac=2.5% blue_samples=0
+[hard] it=500 steps=128000 eps=1233 collect=227.9/s vloss=0.1625 ent=0.626 kl=0.0060 clip_frac=3.1% blue_samples=0
+[hard] it=510 steps=130560 eps=1253 collect=225.5/s vloss=0.0812 ent=0.833 kl=0.0078 clip_frac=5.3% blue_samples=0
+[hard] it=520 steps=133120 eps=1270 collect=222.5/s vloss=0.1415 ent=0.918 kl=0.0049 clip_frac=2.5% blue_samples=0
+[hard] it=530 steps=135680 eps=1293 collect=219.5/s vloss=0.0407 ent=0.455 kl=0.0072 clip_frac=4.9% blue_samples=47495
+[hard] it=540 steps=138240 eps=1298 collect=217.9/s vloss=0.0353 ent=0.438 kl=0.0044 clip_frac=2.3% blue_samples=150008
+[hard] it=550 steps=140800 eps=1308 collect=215.0/s vloss=0.0264 ent=0.466 kl=0.0073 clip_frac=4.6% blue_samples=221993
+[hard] it=560 steps=143360 eps=1316 collect=211.5/s vloss=0.0446 ent=1.128 kl=0.0075 clip_frac=4.1% blue_samples=263533
+[hard] it=570 steps=145920 eps=1326 collect=209.1/s vloss=0.0135 ent=0.740 kl=0.0073 clip_frac=5.4% blue_samples=372548
+[hard] it=580 steps=148480 eps=1331 collect=207.2/s vloss=0.0016 ent=1.736 kl=0.0151 clip_frac=11.0% blue_samples=401542
+[hard] selection at 0.55: {'score': 0.8923904885479674, 'episodes': 12, 'win_rate': 1.0, 'draw_rate': 0.0, 'kd_ratio': 1.4760432766615146, 'avg_red_alive': 27.083333333333332, 'avg_blue_alive': 1.4166666666666667}
+[hard] it=590 steps=151060 eps=1340 collect=206.8/s vloss=0.1284 ent=0.696 kl=0.0062 clip_frac=4.4% blue_samples=466565
+[hard] it=600 steps=153620 eps=1348 collect=205.8/s vloss=0.0682 ent=0.838 kl=0.0090 clip_frac=6.0% blue_samples=588364
+[hard] it=610 steps=156180 eps=1355 collect=204.3/s vloss=0.0129 ent=0.928 kl=0.0073 clip_frac=4.8% blue_samples=595633
+[hard] it=620 steps=158740 eps=1366 collect=201.7/s vloss=0.0366 ent=0.950 kl=0.0060 clip_frac=4.8% blue_samples=604948
+[hard] it=630 steps=161300 eps=1376 collect=200.4/s vloss=0.0222 ent=1.090 kl=0.0084 clip_frac=7.4% blue_samples=746217
+[hard] it=640 steps=163860 eps=1383 collect=197.8/s vloss=0.0032 ent=1.100 kl=0.0062 clip_frac=4.0% blue_samples=838941
+[hard] it=650 steps=166420 eps=1389 collect=194.1/s vloss=0.0007 ent=1.168 kl=0.0074 clip_frac=5.5% blue_samples=860408
+[hard] it=660 steps=168980 eps=1395 collect=192.7/s vloss=0.0447 ent=1.005 kl=0.0060 clip_frac=4.9% blue_samples=860408
+[hard] it=670 steps=171540 eps=1404 collect=191.6/s vloss=0.0035 ent=1.013 kl=0.0071 clip_frac=6.1% blue_samples=868751
+[hard] it=680 steps=174100 eps=1411 collect=190.5/s vloss=0.1190 ent=1.059 kl=0.0046 clip_frac=2.0% blue_samples=900763
+[hard] it=690 steps=176660 eps=1415 collect=189.6/s vloss=0.0015 ent=1.019 kl=0.0058 clip_frac=4.0% blue_samples=933568
+[hard] it=700 steps=179220 eps=1425 collect=188.7/s vloss=0.0612 ent=0.801 kl=0.0048 clip_frac=3.4% blue_samples=941263
+[hard] it=710 steps=181780 eps=1431 collect=187.4/s vloss=0.0017 ent=0.959 kl=0.0071 clip_frac=5.0% blue_samples=972723
+[hard] it=720 steps=184340 eps=1435 collect=186.9/s vloss=0.0011 ent=0.895 kl=0.0059 clip_frac=4.7% blue_samples=1051111
+[hard] selection at 0.75: {'score': 0.47412478267741426, 'episodes': 12, 'win_rate': 0.4166666666666667, 'draw_rate': 0.0, 'kd_ratio': 1.1920341394025604, 'avg_red_alive': 22.416666666666668, 'avg_blue_alive': 11.166666666666666}
+[hard] it=730 steps=187080 eps=1442 collect=186.0/s vloss=0.0049 ent=0.795 kl=0.0039 clip_frac=1.6% blue_samples=1112963
+[hard] it=740 steps=189640 eps=1448 collect=184.1/s vloss=0.0102 ent=0.785 kl=0.0041 clip_frac=2.0% blue_samples=1170859
+[hard] it=750 steps=192200 eps=1453 collect=183.4/s vloss=0.0280 ent=0.753 kl=0.0069 clip_frac=4.2% blue_samples=1243020
+[hard] it=760 steps=194760 eps=1459 collect=183.0/s vloss=0.0290 ent=0.846 kl=0.0045 clip_frac=2.2% blue_samples=1310968
+[hard] it=770 steps=197320 eps=1468 collect=182.3/s vloss=0.1380 ent=0.786 kl=0.0043 clip_frac=2.1% blue_samples=1331820
+[hard] it=780 steps=199880 eps=1475 collect=181.8/s vloss=0.0173 ent=0.769 kl=0.0036 clip_frac=2.4% blue_samples=1440398
+[hard] it=790 steps=202440 eps=1481 collect=181.0/s vloss=0.0149 ent=0.810 kl=0.0041 clip_frac=1.2% blue_samples=1499626
+[hard] it=800 steps=205000 eps=1487 collect=179.1/s vloss=0.0758 ent=0.759 kl=0.0051 clip_frac=3.7% blue_samples=1596092
+[hard] it=810 steps=207560 eps=1491 collect=178.0/s vloss=0.0223 ent=1.011 kl=0.0030 clip_frac=0.7% blue_samples=1596092
+[hard] it=820 steps=210120 eps=1497 collect=178.0/s vloss=0.0290 ent=0.795 kl=0.0031 clip_frac=1.1% blue_samples=1635726
+[hard] it=830 steps=212680 eps=1503 collect=177.0/s vloss=0.0106 ent=0.695 kl=0.0045 clip_frac=2.3% blue_samples=1653176
+[hard] selection at 0.90: {'score': 0.3904137894957104, 'episodes': 12, 'win_rate': 0.3333333333333333, 'draw_rate': 0.0, 'kd_ratio': 0.9915254237288136, 'avg_red_alive': 22.0, 'avg_blue_alive': 22.5}
+[hard] it=840 steps=215400 eps=1507 collect=176.8/s vloss=0.0018 ent=0.704 kl=0.0039 clip_frac=1.9% blue_samples=1742319
+[hard] it=850 steps=217960 eps=1512 collect=176.2/s vloss=0.0056 ent=0.712 kl=0.0045 clip_frac=2.9% blue_samples=1774600
+[hard] it=860 steps=220520 eps=1520 collect=175.8/s vloss=0.0611 ent=0.670 kl=0.0022 clip_frac=1.1% blue_samples=1803493
+[hard] it=870 steps=223080 eps=1524 collect=174.9/s vloss=0.0121 ent=0.638 kl=0.0019 clip_frac=0.3% blue_samples=1832572
+[hard] it=880 steps=225640 eps=1528 collect=174.2/s vloss=0.0035 ent=0.618 kl=0.0035 clip_frac=1.8% blue_samples=1867572
+[hard] it=890 steps=228200 eps=1533 collect=173.9/s vloss=0.0054 ent=0.770 kl=0.0016 clip_frac=0.6% blue_samples=1882753
+[hard] it=900 steps=230760 eps=1540 collect=173.7/s vloss=0.0607 ent=0.567 kl=0.0012 clip_frac=0.3% blue_samples=1889152
+[hard] it=910 steps=233320 eps=1546 collect=172.9/s vloss=0.0275 ent=0.653 kl=0.0007 clip_frac=0.1% blue_samples=1953861
+[hard] selection at 1.00: {'score': 0.6421275083789403, 'episodes': 12, 'win_rate': 0.6666666666666666, 'draw_rate': 0.08333333333333333, 'kd_ratio': 1.3195876288659794, 'avg_red_alive': 24.416666666666668, 'avg_blue_alive': 6.333333333333333}
+[hard] temperature validation: scores={1.0: 0.8923904885479674, 0.7: 0.8983073219970495, 0.55: 0.9066651362105909, 0.4: 0.9123504273504275}, selected=0.7
+[hard] 2528.0s, 234856 train steps, 172.7 collection env steps/s, 92.9 overall
+Hard training and export: 2528.1s
+Hard completed training episodes: {'random': 52, 'self_play': 464, 'self_play_latest': 58, 'heur_hold': 26, 'heur_aggressive': 243, 'heur_zone': 253, 'heur_slow_advance': 82, 'heur_formation': 133, 'heur_flank': 90, 'heur_retreat': 65, 'heur_green_kiting': 41, 'heur_commander': 42}
+Total training and export: 3202.4s
+[Notebook cell 20]
+PASS easy: TorchScript batch 81, finite logits and exact legal mask
+PASS easy: TorchScript batch 17, finite logits and exact legal mask
+PASS hard: TorchScript batch 81, finite logits and exact legal mask
+PASS hard: TorchScript batch 17, finite logits and exact legal mask
+[Notebook cell 22]
+/tmp/mappo_v12_gpu_j7lqh9na/notebook_cells.py:1588: UserWarning: FigureCanvasAgg is non-interactive, and thus cannot be shown
+  plt.show()
+[Notebook cell 24]
+easy_to_easy random [easy] win 100.0% | draw   0.0% | loss   0.0% | kill  89.8% | death   0.1% | K/D 1455.00 | len 500
+easy_to_easy base_policy [easy] win  60.0% | draw   0.0% | loss  40.0% | kill  85.7% | death  80.9% | K/D 1.06 | len 479
+hard_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill 100.0% | death   0.0% | K/D 4049.00 | len 107
+hard_to_hard base_policy [hard] win 100.0% | draw   0.0% | loss   0.0% | kill 100.0% | death  39.9% | K/D 2.50 | len 132
+easy_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill  88.4% | death   0.0% | K/D 3581.00 | len 500
+easy_to_hard base_policy [hard] win  44.0% | draw   4.0% | loss  52.0% | kill  83.8% | death  84.9% | K/D 0.99 | len 430
+setting | deterministic | opponent | W-D-L | win_rate | K/D | avg_red_alive | avg_blue_alive
+easy | False | heur_aggressive | 0-0-10 | 0.0% | 0.72 | 3.2 | 24.9
+easy | False | heur_zone | 0-0-10 | 0.0% | 0.74 | 2.4 | 22.7
+easy | False | heur_formation | 0-0-10 | 0.0% | 0.74 | 3.0 | 23.1
+easy | False | STAFF_BASELINE | 6-0-4 | 60.0% | 1.02 | 12.6 | 11.2
+easy | True | heur_aggressive | 0-0-10 | 0.0% | 0.76 | 0.6 | 19.7
+easy | True | heur_zone | 0-0-10 | 0.0% | 0.78 | 0.4 | 18.0
+easy | True | heur_formation | 0-0-10 | 0.0% | 0.80 | 1.7 | 17.4
+easy | True | STAFF_BASELINE | 10-0-0 | 100.0% | 1.37 | 27.3 | 7.3
+hard | False | heur_aggressive | 9-0-1 | 90.0% | 1.20 | 15.6 | 2.5
+hard | False | heur_zone | 10-0-0 | 100.0% | 1.26 | 17.8 | 1.6
+hard | False | heur_formation | 10-0-0 | 100.0% | 1.25 | 16.2 | 0.3
+hard | False | heur_green_kiting | 10-0-0 | 100.0% | 3.90 | 60.3 | 0.2
+hard | False | STAFF_BASELINE | 10-0-0 | 100.0% | 2.60 | 49.8 | 0.0
+hard | True | heur_aggressive | 10-0-0 | 100.0% | 1.21 | 16.2 | 2.7
+hard | True | heur_zone | 10-0-0 | 100.0% | 1.27 | 19.1 | 2.6
+hard | True | heur_formation | 9-0-1 | 90.0% | 1.18 | 14.6 | 2.9
+hard | True | heur_green_kiting | 10-0-0 | 100.0% | 3.95 | 60.5 | 0.0
+hard | True | STAFF_BASELINE | 10-0-0 | 100.0% | 2.97 | 53.7 | 0.0
+Saved outputs/results_A.json
