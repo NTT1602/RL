@@ -1,0 +1,144 @@
+{
+  "n_eps": 20,
+  "elapsed_sec": 340.7,
+  "summary": {
+    "best_online": {
+      "H7": 0.8861,
+      "rand_len": 79.4,
+      "rand_win": 1.0,
+      "cmd": 0.7981,
+      "cresc": 0.8927,
+      "lanch": 0.9446,
+      "hedg": 0.9004,
+      "hedg_len": 472.4,
+      "zone": 0.9472,
+      "base_win_RO": 1.0,
+      "base_death_RO": 0.0549,
+      "base_len_RO": 186.2
+    },
+    "best_target": {
+      "H7": 0.9407,
+      "rand_len": 58.5,
+      "rand_win": 1.0,
+      "cmd": 0.9431,
+      "cresc": 0.8994,
+      "lanch": 0.958,
+      "hedg": 0.913,
+      "hedg_len": 423.2,
+      "zone": 0.9535,
+      "base_win_RO": 1.0,
+      "base_death_RO": 0.1093,
+      "base_len_RO": 124.1
+    }
+  },
+  "rows": {
+    "best_online|random": {
+      "term": 1.0,
+      "win": 1.0,
+      "death": 0.0,
+      "length": 79.4
+    },
+    "best_online|aggr@0.1": {
+      "term": 0.9489,
+      "win": 1.0,
+      "death": 0.5111,
+      "length": 168.2
+    },
+    "best_online|teacher": {
+      "term": 0.7706,
+      "win": 0.8,
+      "death": 0.5833,
+      "length": 292.4
+    },
+    "best_online|commander": {
+      "term": 0.7981,
+      "win": 0.85,
+      "death": 0.734,
+      "length": 361.6
+    },
+    "best_online|crescent": {
+      "term": 0.8927,
+      "win": 0.95,
+      "death": 0.6568,
+      "length": 332.2
+    },
+    "best_online|lanchester": {
+      "term": 0.9446,
+      "win": 1.0,
+      "death": 0.5414,
+      "length": 279.3
+    },
+    "best_online|hedgehog": {
+      "term": 0.9004,
+      "win": 0.95,
+      "death": 0.4796,
+      "length": 472.4
+    },
+    "best_online|zoneeco": {
+      "term": 0.9472,
+      "win": 1.0,
+      "death": 0.5154,
+      "length": 305.1
+    },
+    "best_online|base": {
+      "term": 0.9945,
+      "win": 1.0,
+      "death": 0.0549,
+      "length": 186.2
+    },
+    "best_target|random": {
+      "term": 1.0,
+      "win": 1.0,
+      "death": 0.0,
+      "length": 58.5
+    },
+    "best_target|aggr@0.1": {
+      "term": 0.9593,
+      "win": 1.0,
+      "death": 0.4074,
+      "length": 141.3
+    },
+    "best_target|teacher": {
+      "term": 0.9585,
+      "win": 1.0,
+      "death": 0.4154,
+      "length": 179.0
+    },
+    "best_target|commander": {
+      "term": 0.9431,
+      "win": 1.0,
+      "death": 0.5685,
+      "length": 195.2
+    },
+    "best_target|crescent": {
+      "term": 0.8994,
+      "win": 0.95,
+      "death": 0.5975,
+      "length": 242.6
+    },
+    "best_target|lanchester": {
+      "term": 0.958,
+      "win": 1.0,
+      "death": 0.4198,
+      "length": 165.8
+    },
+    "best_target|hedgehog": {
+      "term": 0.913,
+      "win": 0.95,
+      "death": 0.4272,
+      "length": 423.2
+    },
+    "best_target|zoneeco": {
+      "term": 0.9535,
+      "win": 1.0,
+      "death": 0.4605,
+      "length": 189.5
+    },
+    "best_target|base": {
+      "term": 0.9891,
+      "win": 1.0,
+      "death": 0.1093,
+      "length": 124.1
+    }
+  }
+}

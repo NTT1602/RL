@@ -1,0 +1,20 @@
+2026-12-03 22:13:28 0 training runs to do
+2026-12-03 22:13:28 evaluating
+2026-12-03 23:27:51 evaluation done
+2026-12-03 23:27:57 stage 2: combo of ['team_reward', 'time_penalty', 'critic_sub']
+2026-12-03 23:27:57 6 training runs to do
+2026-12-03 23:27:57 started combo_s1
+2026-12-03 23:27:57 started combo_s2
+2026-12-03 23:27:57 started combo_s3
+2026-12-03 23:47:57 finished combo_s1 (exit 0)
+2026-12-03 23:47:57 finished combo_s2 (exit 0)
+2026-12-03 23:47:57 finished combo_s3 (exit 0)
+2026-12-03 23:47:57 started combo_s4
+2026-12-03 23:47:57 started combo_s5
+2026-12-03 23:47:57 started combo_s6
+2026-12-04 00:07:47 finished combo_s6 (exit 0)
+2026-12-04 00:07:57 finished combo_s4 (exit 0)
+2026-12-04 00:07:57 finished combo_s5 (exit 0)
+2026-12-04 00:07:57 evaluating
+2026-12-04 00:16:13 evaluation done
+2026-12-04 00:16:17 ALL DONE

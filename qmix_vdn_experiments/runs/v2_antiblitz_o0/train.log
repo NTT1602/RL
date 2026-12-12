@@ -1,0 +1,63 @@
+=== RUN v2_antiblitz (seed_off=0, seed=456) | target_steps=316000 | device=cuda ===
+CFG overrides: {'n_step': 3, 'lr_end': 1.5e-05, 'updates_per_train': 3, 'target_tau': 0.003, 'iql_coef': 0.65, 'vflip_aug': True, 'use_blitz_opp': True, 'val_include_blitz': True, 'snapshot_from_target': True, 'sp_start_frac': 0.25, 'noise_zero_frac': 0.55, 'cmd_weight': 2.0, 'blitz_weight': 1.5, 'cresc_weight': 1.5, 'sp_weight': 1.25, 'aggr_zero_noise': True, 'approach_end': 0.02, 'advance_coef': 0.008, 'etax_coef': 0.008}
+[hard]  2.8m step=12000 upd=822 stg=0 p=0.04 eps=0.21 win25=84% death25=10.8% len25=472 loss=0.0051
+[hard GATE OPEN] step=16000 (win20=0.90, death20=10.1%) -> Stage 1!
+[hard]  4.4m step=17912 upd=1377 stg=1 p=0.06 eps=0.15 win25=88% death25=22.9% len25=182 loss=0.0062
+[hard]  5.3m step=21088 upd=1674 stg=1 p=0.07 eps=0.15 win25=88% death25=69.0% len25=171 loss=0.0381
+[hard]  5.8m step=22792 upd=1836 stg=1 p=0.07 eps=0.15 win25=100% death25=60.9% len25=56 loss=0.0488
+[hard]  6.2m step=24096 upd=1956 stg=1 p=0.08 eps=0.14 win25=100% death25=50.5% len25=74 loss=0.0878
+[hard]  6.5m step=25344 upd=2073 stg=1 p=0.08 eps=0.14 win25=100% death25=52.1% len25=54 loss=0.1094
+[hard]  6.9m step=26688 upd=2199 stg=1 p=0.08 eps=0.14 win25=88% death25=62.2% len25=51 loss=0.0953
+[hard]  7.4m step=28488 upd=2370 stg=1 p=0.09 eps=0.14 win25=96% death25=56.9% len25=58 loss=0.0942
+[hard]  7.7m step=29880 upd=2499 stg=1 p=0.09 eps=0.14 win25=100% death25=51.5% len25=57 loss=0.1046
+[hard]  8.2m step=31528 upd=2655 stg=1 p=0.10 eps=0.14 win25=100% death25=46.6% len25=50 loss=0.1562
+[hard]  8.8m step=33568 upd=2844 stg=1 p=0.11 eps=0.14 win25=100% death25=46.4% len25=90 loss=0.1421
+[hard]  9.5m step=35904 upd=3063 stg=1 p=0.11 eps=0.14 win25=100% death25=50.1% len25=86 loss=0.1909
+[hard] 10.6m step=39824 upd=3432 stg=1 p=0.13 eps=0.14 win25=92% death25=58.2% len25=128 loss=0.1814
+[hard] 11.8m step=44392 upd=3861 stg=1 p=0.14 eps=0.13 win25=72% death25=65.0% len25=207 loss=0.1674
+[hard] 13.2m step=50120 upd=4398 stg=1 p=0.16 eps=0.13 win25=40% death25=80.2% len25=228 loss=0.1421
+[hard] 14.0m step=53248 upd=4689 stg=1 p=0.17 eps=0.13 win25=36% death25=84.5% len25=119 loss=0.0860
+[hard] 15.1m step=57368 upd=5076 stg=1 p=0.18 eps=0.12 win25=36% death25=81.0% len25=170 loss=0.1290
+[hard] 16.9m step=64896 upd=5781 stg=1 p=0.21 eps=0.12 win25=24% death25=92.6% len25=278 loss=0.1411
+[hard] 18.6m step=71312 upd=6384 stg=1 p=0.23 eps=0.12 win25=72% death25=61.5% len25=261 loss=0.0915
+[hard] 20.6m step=79416 upd=7143 stg=1 p=0.25 eps=0.11 win25=60% death25=79.0% len25=312 loss=0.0524
+[hard] 22.7m step=87232 upd=7875 stg=1 p=0.28 eps=0.11 win25=76% death25=70.7% len25=338 loss=0.0521
+[hard] 24.1m step=92840 upd=8403 stg=1 p=0.29 eps=0.10 win25=96% death25=53.3% len25=217 loss=0.0433
+[hard] 27.1m step=103096 upd=9363 stg=1 p=0.33 eps=0.10 win25=44% death25=57.9% len25=393 loss=0.0384
+[hard] 28.9m step=109960 upd=10008 stg=1 p=0.35 eps=0.09 win25=80% death25=52.6% len25=261 loss=0.0332
+[hard] 30.7m step=116504 upd=10620 stg=1 p=0.37 eps=0.09 win25=80% death25=54.0% len25=300 loss=0.0343
+[VAL] 34.8m step=120000 | ON=0.764 {'aggr@0.1': 0.956, 'cmd@0.0': 0.924, 'cresc@0.0': 0.614, 'lanch@0.0': 0.946, 'bast@0.0': 0.947, 'blitz@0.0': 0.708} *BEST_ON* | TG=0.873 {'aggr@0.1': 0.963, 'cmd@0.0': 0.77, 'cresc@0.0': 0.938, 'lanch@0.0': 0.887, 'bast@0.0': 0.963, 'blitz@0.0': 0.933} *BEST_TG*
+[hard] 36.5m step=125664 upd=11478 stg=1 p=0.40 eps=0.08 win25=92% death25=49.8% len25=347 loss=0.0281
+[hard] 38.8m step=134096 upd=12270 stg=1 p=0.42 eps=0.08 win25=80% death25=47.3% len25=333 loss=0.0218
+[hard] 41.1m step=142568 upd=13065 stg=1 p=0.45 eps=0.07 win25=72% death25=44.7% len25=365 loss=0.0120
+[hard] 44.1m step=153184 upd=14058 stg=1 p=0.48 eps=0.07 win25=68% death25=66.9% len25=398 loss=0.0175
+[hard] 46.7m step=162360 upd=14919 stg=1 p=0.51 eps=0.06 win25=72% death25=50.6% len25=358 loss=0.0329
+[VAL] 50.0m step=165000 | ON=0.500 {'aggr@0.1': 0.962, 'cmd@0.0': 0.821, 'cresc@0.0': 0.387, 'lanch@0.0': 0.825, 'bast@0.0': 0.947, 'blitz@0.0': 0.162} | TG=0.690 {'aggr@0.1': 0.965, 'cmd@0.0': 0.821, 'cresc@0.0': 0.821, 'lanch@0.0': 0.935, 'bast@0.0': 0.961, 'blitz@0.0': 0.293}
+[hard] 51.2m step=169232 upd=15564 stg=1 p=0.54 eps=0.06 win25=64% death25=64.8% len25=314 loss=0.0391
+[hard] 53.9m step=178920 upd=16473 stg=1 p=0.57 eps=0.05 win25=68% death25=58.6% len25=364 loss=0.0371
+[hard] 56.2m step=187256 upd=17253 stg=1 p=0.59 eps=0.04 win25=64% death25=61.1% len25=332 loss=0.0183
+[hard] 59.0m step=196840 upd=18153 stg=1 p=0.62 eps=0.04 win25=64% death25=70.2% len25=390 loss=0.0254
+[hard] 61.1m step=204608 upd=18879 stg=1 p=0.65 eps=0.03 win25=76% death25=60.0% len25=310 loss=0.0445
+[VAL] 64.6m step=210000 | ON=0.915 {'aggr@0.1': 0.976, 'cmd@0.0': 0.948, 'cresc@0.0': 0.945, 'lanch@0.0': 0.961, 'bast@0.0': 0.944, 'blitz@0.0': 0.836} *BEST_ON* | TG=0.948 {'aggr@0.1': 0.973, 'cmd@0.0': 0.936, 'cresc@0.0': 0.946, 'lanch@0.0': 0.953, 'bast@0.0': 0.97, 'blitz@0.0': 0.944} *BEST_TG*
+[hard] 64.9m step=211088 upd=19488 stg=1 p=0.67 eps=0.03 win25=96% death25=49.3% len25=267 loss=0.0348
+[hard] 66.7m step=217416 upd=20082 stg=1 p=0.69 eps=0.03 win25=84% death25=55.9% len25=264 loss=0.0542
+[hard] 68.3m step=223952 upd=20694 stg=1 p=0.71 eps=0.02 win25=84% death25=49.8% len25=240 loss=0.0446
+[hard] 71.0m step=232784 upd=21522 stg=1 p=0.74 eps=0.02 win25=68% death25=52.8% len25=364 loss=0.0186
+[hard] 72.9m step=239840 upd=22182 stg=1 p=0.76 eps=0.02 win25=80% death25=40.4% len25=287 loss=0.0207
+[VAL] 75.4m step=240000 | ON=0.940 {'aggr@0.1': 0.968, 'cmd@0.0': 0.935, 'cresc@0.0': 0.936, 'lanch@0.0': 0.946, 'bast@0.0': 0.955, 'blitz@0.0': 0.932} *BEST_ON* | TG=0.941 {'aggr@0.1': 0.973, 'cmd@0.0': 0.928, 'cresc@0.0': 0.943, 'lanch@0.0': 0.952, 'bast@0.0': 0.958, 'blitz@0.0': 0.935}
+[hard] 77.5m step=247464 upd=22899 stg=1 p=0.78 eps=0.02 win25=76% death25=52.1% len25=298 loss=0.0249
+[hard] 80.3m step=256992 upd=23790 stg=1 p=0.81 eps=0.02 win25=84% death25=52.0% len25=373 loss=0.0445
+[hard] 82.3m step=264256 upd=24471 stg=1 p=0.84 eps=0.02 win25=80% death25=54.3% len25=283 loss=0.0441
+[VAL] 86.0m step=270000 | ON=0.909 {'aggr@0.1': 0.968, 'cmd@0.0': 0.935, 'cresc@0.0': 0.944, 'lanch@0.0': 0.946, 'bast@0.0': 0.96, 'blitz@0.0': 0.829} | TG=0.943 {'aggr@0.1': 0.974, 'cmd@0.0': 0.935, 'cresc@0.0': 0.945, 'lanch@0.0': 0.951, 'bast@0.0': 0.963, 'blitz@0.0': 0.933}
+[hard] 86.5m step=271656 upd=25167 stg=1 p=0.86 eps=0.02 win25=72% death25=45.4% len25=303 loss=0.0531
+[hard] 88.8m step=279528 upd=25905 stg=1 p=0.88 eps=0.02 win25=76% death25=51.3% len25=310 loss=0.0315
+[hard] 91.2m step=287952 upd=26694 stg=1 p=0.91 eps=0.02 win25=72% death25=60.8% len25=335 loss=0.0486
+[hard] 93.6m step=295664 upd=27417 stg=1 p=0.94 eps=0.02 win25=96% death25=56.1% len25=302 loss=0.0475
+[VAL] 96.8m step=300000 | ON=0.942 {'aggr@0.1': 0.975, 'cmd@0.0': 0.933, 'cresc@0.0': 0.933, 'lanch@0.0': 0.951, 'bast@0.0': 0.962, 'blitz@0.0': 0.937} | TG=0.946 {'aggr@0.1': 0.972, 'cmd@0.0': 0.935, 'cresc@0.0': 0.943, 'lanch@0.0': 0.953, 'bast@0.0': 0.965, 'blitz@0.0': 0.943}
+[hard] 97.9m step=302984 upd=28104 stg=1 p=0.96 eps=0.02 win25=72% death25=58.0% len25=303 loss=0.0497
+[hard] 100.3m step=309640 upd=28728 stg=1 p=0.98 eps=0.02 win25=80% death25=54.1% len25=273 loss=0.0256
+[VAL-END] 105.1m step=316000 | ON=0.936 {'aggr@0.1': 0.967, 'cmd@0.0': 0.923, 'cresc@0.0': 0.942, 'lanch@0.0': 0.944, 'bast@0.0': 0.963, 'blitz@0.0': 0.927} | TG=0.872 {'aggr@0.1': 0.971, 'cmd@0.0': 0.71, 'cresc@0.0': 0.946, 'lanch@0.0': 0.95, 'bast@0.0': 0.965, 'blitz@0.0': 0.935}
+[DONE] v2_antiblitz_o0 | 105.1m | steps=316000 upd=29325 | gate=16000 | best_ON=0.940 best_TG=0.948
+[EVAL-V2 v2_antiblitz_o0] (835.0s)
+  best_online: H7=0.9266 (hedg=0.948/325b) base(RO)=100% d=13.3%/103b || H2H: mappo_hard=0%(451b) | vdn_hard=0%(404b) | friend_hard=10%(481b)
+  best_target: H7=0.9315 (hedg=0.863/419b) base(RO)=100% d=6.9%/111b || H2H: mappo_hard=20%(500b) | vdn_hard=0%(442b) | friend_hard=10%(481b)

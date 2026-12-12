@@ -1,0 +1,101 @@
+2026-12-03 16:43:53 48 training runs to do
+2026-12-03 16:43:53 started baseline_s1
+2026-12-03 16:43:53 started critic_sub_s1
+2026-12-03 16:43:53 started state_token_s1
+2026-12-03 17:02:53 finished state_token_s1 (exit 0)
+2026-12-03 17:02:53 started valuenorm_s1
+2026-12-03 17:03:33 finished baseline_s1 (exit 0)
+2026-12-03 17:03:33 started epochs8_s1
+2026-12-03 17:03:43 finished critic_sub_s1 (exit 0)
+2026-12-03 17:03:43 started lr_x3_s1
+2026-12-03 17:22:33 finished valuenorm_s1 (exit 0)
+2026-12-03 17:22:33 started all_agents_s1
+2026-12-03 17:23:03 finished epochs8_s1 (exit 0)
+2026-12-03 17:23:03 finished lr_x3_s1 (exit 0)
+2026-12-03 17:23:03 started time_penalty_s1
+2026-12-03 17:23:03 started team_reward_s1
+2026-12-03 17:42:13 finished all_agents_s1 (exit 0)
+2026-12-03 17:42:13 started entropy_decay_s1
+2026-12-03 17:42:53 finished time_penalty_s1 (exit 0)
+2026-12-03 17:42:53 finished team_reward_s1 (exit 0)
+2026-12-03 17:42:53 started self_play_s1
+2026-12-03 17:42:53 started curriculum_s1
+2026-12-03 18:01:53 finished entropy_decay_s1 (exit 0)
+2026-12-03 18:01:53 started baseline_s2
+2026-12-03 18:02:23 finished self_play_s1 (exit 0)
+2026-12-03 18:02:23 finished curriculum_s1 (exit 0)
+2026-12-03 18:02:23 started critic_sub_s2
+2026-12-03 18:02:23 started state_token_s2
+2026-12-03 18:21:23 finished baseline_s2 (exit 0)
+2026-12-03 18:21:23 started valuenorm_s2
+2026-12-03 18:22:13 finished critic_sub_s2 (exit 0)
+2026-12-03 18:22:13 finished state_token_s2 (exit 0)
+2026-12-03 18:22:13 started epochs8_s2
+2026-12-03 18:22:13 started lr_x3_s2
+2026-12-03 18:41:13 finished valuenorm_s2 (exit 0)
+2026-12-03 18:41:13 finished epochs8_s2 (exit 0)
+2026-12-03 18:41:13 started all_agents_s2
+2026-12-03 18:41:13 started time_penalty_s2
+2026-12-03 18:41:53 finished lr_x3_s2 (exit 0)
+2026-12-03 18:41:53 started team_reward_s2
+2026-12-03 19:00:43 finished all_agents_s2 (exit 0)
+2026-12-03 19:00:43 started entropy_decay_s2
+2026-12-03 19:00:53 finished time_penalty_s2 (exit 0)
+2026-12-03 19:00:53 started self_play_s2
+2026-12-03 19:01:53 finished team_reward_s2 (exit 0)
+2026-12-03 19:01:53 started curriculum_s2
+2026-12-03 19:20:23 finished entropy_decay_s2 (exit 0)
+2026-12-03 19:20:23 started baseline_s3
+2026-12-03 19:20:33 finished self_play_s2 (exit 0)
+2026-12-03 19:20:33 started critic_sub_s3
+2026-12-03 19:21:53 finished curriculum_s2 (exit 0)
+2026-12-03 19:21:53 started state_token_s3
+2026-12-03 19:40:03 finished baseline_s3 (exit 0)
+2026-12-03 19:40:03 started valuenorm_s3
+2026-12-03 19:40:43 finished critic_sub_s3 (exit 0)
+2026-12-03 19:40:43 started epochs8_s3
+2026-12-03 19:41:43 finished state_token_s3 (exit 0)
+2026-12-03 19:41:43 started lr_x3_s3
+2026-12-03 19:59:53 finished valuenorm_s3 (exit 0)
+2026-12-03 19:59:53 started all_agents_s3
+2026-12-03 20:00:23 finished epochs8_s3 (exit 0)
+2026-12-03 20:00:23 started time_penalty_s3
+2026-12-03 20:01:23 finished lr_x3_s3 (exit 0)
+2026-12-03 20:01:23 started team_reward_s3
+2026-12-03 20:19:23 finished all_agents_s3 (exit 0)
+2026-12-03 20:19:23 started entropy_decay_s3
+2026-12-03 20:20:03 finished time_penalty_s3 (exit 0)
+2026-12-03 20:20:03 started self_play_s3
+2026-12-03 20:21:23 finished team_reward_s3 (exit 0)
+2026-12-03 20:21:23 started curriculum_s3
+2026-12-03 20:39:03 finished entropy_decay_s3 (exit 0)
+2026-12-03 20:39:03 started baseline_s4
+2026-12-03 20:39:33 finished self_play_s3 (exit 0)
+2026-12-03 20:39:33 started critic_sub_s4
+2026-12-03 20:41:03 finished curriculum_s3 (exit 0)
+2026-12-03 20:41:03 started state_token_s4
+2026-12-03 20:58:53 finished baseline_s4 (exit 0)
+2026-12-03 20:58:53 started valuenorm_s4
+2026-12-03 20:59:23 finished critic_sub_s4 (exit 0)
+2026-12-03 20:59:23 started epochs8_s4
+2026-12-03 21:00:53 finished state_token_s4 (exit 0)
+2026-12-03 21:00:53 started lr_x3_s4
+2026-12-03 21:18:23 finished valuenorm_s4 (exit 0)
+2026-12-03 21:18:23 finished epochs8_s4 (exit 0)
+2026-12-03 21:18:23 started all_agents_s4
+2026-12-03 21:18:23 started time_penalty_s4
+2026-12-03 21:20:53 finished lr_x3_s4 (exit 0)
+2026-12-03 21:20:53 started team_reward_s4
+2026-12-03 21:37:53 finished all_agents_s4 (exit 0)
+2026-12-03 21:37:53 started entropy_decay_s4
+2026-12-03 21:38:03 finished time_penalty_s4 (exit 0)
+2026-12-03 21:38:03 started self_play_s4
+2026-12-03 21:40:23 finished team_reward_s4 (exit 0)
+2026-12-03 21:40:23 started curriculum_s4
+2026-12-03 21:57:43 finished entropy_decay_s4 (exit 0)
+2026-12-03 21:57:53 finished self_play_s4 (exit 0)
+2026-12-03 22:00:23 finished curriculum_s4 (exit 0)
+2026-12-03 22:00:23 evaluating
+2026-12-03 22:12:11 evaluation done
+2026-12-03 22:12:13 stage 2 skipped: no trick improved the ladder score
+2026-12-03 22:12:13 ALL DONE

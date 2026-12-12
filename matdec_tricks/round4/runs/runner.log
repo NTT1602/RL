@@ -1,0 +1,37 @@
+2026-12-06 08:58:05 curve evaluator started (pid 833)
+2026-12-06 08:58:05 12 training runs to do
+2026-12-06 08:58:05 started baseline_s1
+2026-12-06 08:58:05 started lr_anneal_s1
+2026-12-06 08:58:05 started late_mixed60_s1
+2026-12-06 14:04:02 finished lr_anneal_s1 (exit 0)
+2026-12-06 14:04:02 started late_self60_s1
+2026-12-06 14:04:22 finished baseline_s1 (exit 0)
+2026-12-06 14:04:22 finished late_mixed60_s1 (exit 0)
+2026-12-06 14:04:22 started big_actor_s1
+2026-12-06 14:04:22 started baseline_s2
+2026-12-06 15:41:52 removed the partial run late_self60_s1
+2026-12-06 15:41:52 removed the partial run big_actor_s1
+2026-12-06 15:41:52 removed the partial run baseline_s2
+2026-12-06 15:41:52 curve evaluator started (pid 43)
+2026-12-06 15:41:52 9 training runs to do
+2026-12-06 15:41:52 started late_self60_s1
+2026-12-06 15:41:52 started big_actor_s1
+2026-12-06 15:41:52 started baseline_s2
+2026-12-06 18:41:42 finished big_actor_s1 (exit 0)
+2026-12-06 18:41:42 finished baseline_s2 (exit 0)
+2026-12-06 18:41:42 started lr_anneal_s2
+2026-12-06 18:41:42 started late_mixed60_s2
+2026-12-06 18:41:52 finished late_self60_s1 (exit 0)
+2026-12-06 18:41:52 started late_self60_s2
+2026-12-06 21:41:31 finished lr_anneal_s2 (exit 0)
+2026-12-06 21:41:31 started big_actor_s2
+2026-12-06 21:41:41 finished late_mixed60_s2 (exit 0)
+2026-12-06 21:41:41 started baseline_s3
+2026-12-06 21:42:01 finished late_self60_s2 (exit 0)
+2026-12-06 21:42:01 started baseline_s4
+2026-12-07 00:40:51 finished big_actor_s2 (exit 0)
+2026-12-07 00:41:41 finished baseline_s3 (exit 0)
+2026-12-07 00:41:51 finished baseline_s4 (exit 0)
+2026-12-07 00:41:51 training done - the evaluator now uses EVAL_CONC workers
+2026-12-07 00:43:56 curve evaluation done (exit 0)
+2026-12-07 00:44:01 ALL DONE

@@ -1,0 +1,80 @@
+09:14:17 15 runs
+09:14:17 started final_o0
+09:15:17 started final_o1000
+09:37:12 queue2: 19 runs
+10:25:46 queue2: 19 runs
+10:46:17 started strong_gated_o0
+10:47:17 started strong_late_o0
+10:47:47 finished strong_late_o0 exit 1
+10:57:48 started big_actor_o0
+11:45:21 finished strong_gated_o0 exit 0
+11:45:21 started lr_anneal_o0
+12:16:24 finished big_actor_o0 exit 0
+12:16:24 started strong_gated_o1000
+12:56:59 finished lr_anneal_o0 exit 0
+12:56:59 started strong_late_o1000
+12:57:29 finished strong_late_o1000 exit 1
+13:07:31 started big_actor_o1000
+13:36:36 finished strong_gated_o1000 exit 0
+13:36:36 started lr_anneal_o1000
+14:41:25 queue2: 15 runs
+14:41:25 started strong_late_o0
+14:41:25 started strong_late_o1000
+15:58:39 finished strong_late_o0 exit 0
+15:58:39 finished strong_late_o1000 exit 0
+15:58:40 started big_actor_o1000
+15:58:40 started lr_anneal_o1000
+17:09:50 finished lr_anneal_o1000 exit 0
+17:09:50 started final_o2000
+17:22:52 finished big_actor_o1000 exit 0
+17:22:52 started v1_o0
+18:27:33 finished v1_o0 exit 0
+18:27:33 started v1_o1000
+18:41:06 finished final_o2000 exit 0
+18:41:07 started no_mask_o0
+19:32:47 finished v1_o1000 exit 0
+19:32:47 started no_attn_o0
+19:46:21 finished no_mask_o0 exit 0
+19:46:21 started no_combo_o0
+20:38:34 finished no_attn_o0 exit 0
+20:38:34 started mixed_early_o0
+21:17:43 finished no_combo_o0 exit 0
+21:17:43 started no_mask_o1000
+21:46:21 finished mixed_early_o0 exit 0
+21:46:22 started no_attn_o1000
+22:23:33 finished no_mask_o1000 exit 0
+22:23:33 started no_combo_o1000
+22:50:10 finished no_attn_o1000 exit 0
+22:50:10 started mixed_early_o1000
+23:44:52 finished no_combo_o1000 exit 0
+23:46:23 finished mixed_early_o1000 exit 0
+23:46:53 QUEUE2 DONE
+03:56:43 queue3: 3 runs
+03:56:43 started pfsp_curr_o0
+03:56:43 started pfsp_curr_o1000
+05:16:21 finished pfsp_curr_o1000 exit 0
+05:16:21 started pfsp_curr_o2000
+05:16:51 finished pfsp_curr_o0 exit 0
+06:18:05 finished pfsp_curr_o2000 exit 0
+06:18:35 QUEUE3 DONE
+06:28:11 queue4: 3 runs
+06:28:11 started pfsp_passive_o0
+06:28:11 started pfsp_passive_o1000
+06:32:13 finished pfsp_passive_o1000 exit 1
+07:27:59 queue4: 3 runs
+07:27:59 started pfsp_passive_o0
+07:27:59 started pfsp_passive_o1000
+09:06:26 finished pfsp_passive_o0 exit 0
+09:06:26 started pfsp_passive_o2000
+09:07:57 finished pfsp_passive_o1000 exit 0
+10:10:47 finished pfsp_passive_o2000 exit 0
+10:11:17 QUEUE4 DONE
+10:12:19 queue5: 2 runs
+10:12:19 started v3_o0
+10:12:19 started v3_o1000
+11:16:52 finished v3_o0 exit 0
+11:17:22 finished v3_o1000 exit 0
+11:17:52 QUEUE5 DONE
+11:23:13 queue6: 2 runs
+11:23:13 started mixed_early_o2000
+11:23:13 started mixed_early_o3000

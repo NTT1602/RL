@@ -1,0 +1,27 @@
+{
+ "tricks": [
+  "team_reward",
+  "time_penalty",
+  "critic_sub"
+ ],
+ "overrides": {
+  "team_mix": 0.5,
+  "time_coef": 0.005,
+  "critic_every": 4
+ },
+ "deltas": {
+  "all_agents": -0.17691936728395063,
+  "critic_sub": 0.027570408950617242,
+  "curriculum": -0.08673804012345676,
+  "entropy_decay": 0.01616994598765431,
+  "epochs8": -0.17487943672839512,
+  "lr_x3": -0.024797453703703898,
+  "self_play": -0.282638888888889,
+  "state_token": -0.009886188271605034,
+  "team_reward": 0.032566550925925974,
+  "time_penalty": 0.02857831790123455,
+  "valuenorm": -0.024315200617283983
+ },
+ "margin": 0.02,
+ "reason": "ladder delta >= 0.02 (or the best two positive), one per exclusive group"
+}

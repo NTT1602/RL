@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8" />
+<title>Battle Zones — H2H Replay Viewer</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; background: #0f1117; color: #e6edf3; margin: 0; padding: 24px; }
+  h1 { margin: 0 0 6px; font-size: 22px; }
+  p.sub { margin: 0 0 20px; color: #9aa4b2; font-size: 14px; }
+  .controls { margin-bottom: 18px; display: flex; gap: 10px; flex-wrap: wrap; }
+  button { background: #21262d; color: #e6edf3; border: 1px solid #30363d; padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 13px; }
+  button:hover { background: #30363d; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 20px; }
+  .card { background: #161b22; border: 1px solid #30363d; border-radius: 12px; padding: 14px; }
+  .card h2 { margin: 0 0 6px; font-size: 16px; display: flex; justify-content: space-between; align-items: center; }
+  .badge { font-size: 12px; padding: 2px 8px; border-radius: 999px; font-weight: 600; }
+  .win { background: #1f4d2e; color: #7ee787; }
+  .loss { background: #5a1e24; color: #ff7b72; }
+  .note { color: #9aa4b2; font-size: 13px; margin: 0 0 10px; line-height: 1.45; }
+  img { width: 100%; height: auto; border-radius: 8px; image-rendering: pixelated; border: 1px solid #2b313a; display: block; }
+</style>
+</head>
+<body>
+  <h1>Battle Zones (Hard) — H2H Replay Viewer</h1>
+  <p class="sub">Seed 64,000,000 | Đỏ (RED) bên trái vs Xanh (BLUE) bên phải | Nhấn "Phát lại tất cả" để đồng bộ các trận từ t=0.</p>
+  <div class="controls">
+    <button onclick="restartAll()">🔄 Phát lại tất cả từ t=0</button>
+  </div>
+  <div class="grid">
+    <div class="card">
+      <h2>1. QMIX q0 vs Friend MAPPO <span class="badge win">RED WIN (H2H 37-3)</span></h2>
+      <p class="note"><b>Quan sát:</b> Cả hai vào giao tranh cân bằng, nhưng QMIX q0 (H7=0.947) bắn tập trung &amp; giữ đội hình vượt trội nên tiêu diệt sạch 81 quân MAPPO.</p>
+      <img class="gif" data-src="q0_vs_mappo_hard.gif" src="q0_vs_mappo_hard.gif" alt="q0 vs mappo" />
+    </div>
+    <div class="card">
+      <h2>2. QMIX q0 vs Friend hard.zip <span class="badge loss">BLUE WIN (H2H 0-40)</span></h2>
+      <p class="note"><b>Quan sát t=0..50:</b> Xanh (hard.zip) phóng 2 ô/bước thẳng sang nhà Đỏ ngay tick 20 rồi bọc ra sau lưng (x=8.4) trong khi Đỏ còn đứng chờ gần nhà!</p>
+      <img class="gif" data-src="q0_vs_friend_hard.gif" src="q0_vs_friend_hard.gif" alt="q0 vs hard.zip" />
+    </div>
+    <div class="card">
+      <h2>3. QMIX q0 vs Friend VDN <span class="badge loss">BLUE WIN (H2H 1-39)</span></h2>
+      <p class="note"><b>Quan sát t=0..50:</b> VDN ép sườn tốc độ cao dồn Đỏ sát tường trái (x=6.6), ăn 26 mạng đầu tiên không mất quân nào.</p>
+      <img class="gif" data-src="q0_vs_vdn_hard.gif" src="q0_vs_vdn_hard.gif" alt="q0 vs vdn" />
+    </div>
+    <div class="card">
+      <h2>4. QMIX q3 vs Friend hard.zip <span class="badge loss">BLUE WIN (H2H 0-20)</span></h2>
+      <p class="note"><b>Quan sát:</b> Dù q3 đánh base_policy cực nhanh (124 bước, H7=0.941), không có self-play &amp; blitz nên vẫn bị hard.zip bọc sườn và né giao tranh tới 500 bước.</p>
+      <img class="gif" data-src="q3_vs_friend_hard.gif" src="q3_vs_friend_hard.gif" alt="q3 vs hard.zip" />
+    </div>
+    <div class="card">
+      <h2>5. [NEW] QMIX v3b_sp70 vs Friend hard.zip <span class="badge loss">CÂN KÈO (458b, H2H AVG 51.7%)</span></h2>
+      <p class="note"><b>Quan sát:</b> Đã đụng thẳng trung tâm ngay t=15 (13 vs 14 đòn đánh), không còn bị dồn tường trái! (Bản này ăn mappo_hard 80%, vdn_hard 55–65%, H7=0.927.)</p>
+      <img class="gif" data-src="sp70_vs_hard.gif" src="sp70_vs_hard.gif" alt="sp70 vs hard.zip" />
+    </div>
+    <div class="card">
+      <h2>6. [NEW] VDN v3b_exp1 vs Friend hard.zip <span class="badge win">RED WIN! (H2H 40% vs hard.zip)</span></h2>
+      <p class="note"><b>Quan sát:</b> Bản VDN v3 Exp 1 giết 76 quân thắng luôn hard.zip ở seed 64M! Giao tranh ngang ngửa 49 vs 50 ở t=60.</p>
+      <img class="gif" data-src="vdn1_vs_hard.gif" src="vdn1_vs_hard.gif" alt="vdn1 vs hard.zip" />
+    </div>
+    <div class="card">
+      <h2>7. [NEW] VDN v3b_exp1 vs Friend VDN <span class="badge win">RED WIN! (H2H 85–90%)</span></h2>
+      <p class="note"><b>Quan sát:</b> Phục thù ngoạn mục (từ 0% hôm qua lên 85–90% hôm nay), tiêu diệt sạch 81/81 quân VDN đối thủ ở tick 437!</p>
+      <img class="gif" data-src="vdn1_vs_vdn_rival.gif" src="vdn1_vs_vdn_rival.gif" alt="vdn1 vs vdn_rival" />
+    </div>
+    <div class="card">
+      <h2>8. [NEW] QMIX combat_lethal (H7=0.9533) vs hard.zip <span class="badge loss">BLUE WIN (t=15 ít ra đòn)</span></h2>
+      <p class="note"><b>Quan sát:</b> Kỷ lục H7=0.9533 (hedg 223b), nhưng dead_penalty=-1.5 khiến hơi rụt rè pha đầu (a=1 vs 5 ở t=15) → đang sửa về dead=-1.0 trong v4!</p>
+      <img class="gif" data-src="lethal_vs_hard.gif" src="lethal_vs_hard.gif" alt="lethal vs hard.zip" />
+    </div>
+  </div>
+<script>
+function restartAll() {
+  const ts = Date.now();
+  document.querySelectorAll('img.gif').forEach(img => {
+    img.src = img.dataset.src + '?t=' + ts;
+  });
+}
+</script>
+</body>
+</html>

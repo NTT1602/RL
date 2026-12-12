@@ -1,0 +1,299 @@
+% Báo cáo MAT-Dec theo form hội nghị KSE (IEEE conference template). Biên dịch: xelatex main.tex (2 lần)
+\documentclass[conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{fontspec}
+\setmainfont{Times New Roman}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,backgrounds}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\usepackage{cite}
+\usepackage{url}
+\graphicspath{{figs/}}
+\renewcommand{\algorithmicrequire}{\textbf{Vào:}}
+\renewcommand{\algorithmicensure}{\textbf{Ra:}}
+\floatname{algorithm}{Thuật toán}
+\renewcommand{\figurename}{Hình}
+\renewcommand{\tablename}{Bảng}
+\renewcommand{\IEEEkeywordsname}{Từ khoá}
+\renewcommand{\abstractname}{Tóm tắt}
+\renewcommand{\refname}{Tài liệu tham khảo}
+\newcommand{\Hseven}{\mathrm{H7}}
+
+\begin{document}
+
+\title{MAT-Dec: Actor phân tán, critic Transformer và lịch đối thủ theo entropy cho MARL 81~đấu~81 trong ngân sách huấn luyện 60 phút}
+
+\author{\IEEEauthorblockN{Nhóm thực hiện}
+\IEEEauthorblockA{\textit{Học phần Học tăng cường} \\
+\textit{(điền tên trường / khoa)}\\
+(điền email)}}
+
+\maketitle
+
+\begin{abstract}
+Chúng tôi nghiên cứu bài toán học tăng cường đa tác tử (MARL) trên môi trường MAgent Battle-Zones. Mỗi đội có 81 quân, mỗi quân chỉ quan sát một ô $13\times13\times7$ quanh mình. Toàn bộ quá trình huấn luyện cho hai bản đồ phải gói trong 60 phút trên Kaggle, và chính sách cơ sở (base policy) của ban tổ chức không được dùng cho huấn luyện. Bài báo tổng hợp hơn 300 lần chạy qua bảy vòng thí nghiệm: thang ablation RL thuần, học bắt chước (BC/DAgger, kickstarting), sàng lọc 40 trick trên PPO, các lần chạy dài 180 phút, đối thủ heuristic mạnh, và mô phỏng đúng ngân sách Kaggle trên GPU. Hai phát hiện chính như sau. (i) Học có một \emph{bước nhảy pha} ở khoảng 100 vòng PPO, gắn với số vòng cập nhật chứ không gắn với thời gian, nên các so sánh 20 phút trên CPU trước đó chỉ đo được pha trước bước nhảy. (ii) Độ khó của đối thủ quyết định chất lượng. Chỉ đấu Random thì thắng base nhưng thua mọi heuristic ($\Hseven=0.06$). Đối thủ quá mạnh thì entropy tăng trở lại và policy thành thụ động. Phương pháp cuối cùng, MAT-Dec, gồm actor CNN có action mask, critic Transformer xem mỗi quân là một token, ba trick ``combo1'', cổng đối thủ mở khi entropy~$<1$, và chọn snapshot theo ván gặp heuristic. Trên Kaggle, MAT-Dec thắng base 100\% ở Hard và đạt $\Hseven=0.66$ (3~seed) trên tập 7 heuristic. Chúng tôi phân tích các điểm yếu còn lại: phương sai giữa seed lớn, yếu trước đội hình bao vây \emph{crescent}, và xu hướng thụ động khi gặp đối thủ khó.
+\end{abstract}
+
+\begin{IEEEkeywords}
+học tăng cường đa tác tử, MAPPO, critic Transformer, curriculum đối thủ, action masking, MAgent
+\end{IEEEkeywords}
+
+% =====================================================================
+\section{Giới thiệu}
+Các trận chiến quy mô lớn trong MAgent~\cite{zheng2018magent} là bài kiểm tra khó cho MARL. Có ba lý do: số tác tử lớn (81 mỗi bên), quan sát chỉ cục bộ, và phần thưởng phụ thuộc mạnh vào phối hợp như dồn hoả lực hay giữ đội hình. Môn học đặt thêm hai ràng buộc thực tế. Thứ nhất, \textbf{60 phút huấn luyện} cho cả Easy và Hard trên Kaggle. Thứ hai, \textbf{base policy chỉ dùng để đánh giá}: không làm đối thủ, thầy, dữ liệu validation hay khởi tạo. Chính sách nộp phải là một TorchScript $(N,13,13,7)\rightarrow(N,21)$ chỉ dùng quan sát cục bộ.
+
+Bài báo có ba đóng góp. (1) Một tổng kết có số liệu đo về các hướng đã thử, kể cả các hướng \emph{thất bại}, cùng cách đánh giá không bị bão hoà. (2) Phân tích nguyên nhân các điểm yếu: bước nhảy pha theo số vòng cập nhật, tín hiệu học khi đối thủ quá dễ hoặc quá khó, và phương sai giữa seed. (3) Phương pháp MAT-Dec, mô tả đầy đủ và có ablation từng thành phần ở đúng ngân sách Kaggle.
+
+% =====================================================================
+\section{Môi trường và giao thức đánh giá}
+\subsection{Bài toán}
+Mỗi bước, mỗi quân chọn 1 trong 21 hành động: 13 hành động di chuyển (kể cả đứng yên) và 8 hành động tấn công ô kề. Một ván kết thúc khi một đội bị tiêu diệt hết hoặc sau 500 bước. Quan sát gồm 7 kênh: vật cản, đồng đội, HP bản thân, địch, HP địch, vùng đỏ và vùng xanh. Điểm của một đối thủ được tính theo công thức của Subtask~B:
+\begin{equation}
+\mathrm{term}=0.8\,(W+0.5D)+0.2\,\frac{k-d+100}{200}\in[0,1],
+\end{equation}
+trong đó $W,D$ là tỉ lệ thắng và hoà, còn $k,d$ là \% quân địch bị giết và \% quân mình bị chết.
+
+\subsection{Ba quan sát làm thay đổi cách đánh giá}
+\textbf{(a) Engine không đối xứng.} Red đi trước. Hai heuristic dồn hoả lực đấu nhau thì blue thắng 98\%. Mọi đánh giá của chúng tôi đều cho policy cầm red, đúng như Subtask~B.
+
+\textbf{(b) Base không còn phân biệt được các policy.} Heuristic \emph{aggressive} 30 dòng code thắng base 100\%. Policy chỉ học với Random thắng base 0.93 dù thua mọi heuristic (Mục~\ref{sec:gpu}). Khi đã thắng 100\%, khác biệt chỉ còn nằm ở \% quân chết.
+
+\textbf{(c) Bộ đối thủ đánh giá.} Chúng tôi tự viết các heuristic (được phép theo luật). Gọi $\Hseven$ là trung bình term gặp 7 đối thủ:
+\begin{itemize}
+\item \emph{aggr@0.1}: heuristic \emph{aggressive} với 10\% quân hành động ngẫu nhiên;
+\item \emph{teacher}: \emph{aggressive}, nhắm địch HP cao nhất;
+\item năm heuristic mạnh có dồn hoả lực không thừa (no-overkill): \emph{commander}, \emph{crescent} (bao vây hình trăng khuyết), \emph{lanchester}, \emph{hedgehog} (đội hình phòng thủ) và \emph{zoneeco}.
+\end{itemize}
+\emph{hedgehog} và \emph{zoneeco} không bao giờ dùng lúc train. Khi cầm blue, các heuristic này rất mạnh: \emph{lanchester} 0.99 và \emph{crescent} 0.97. Mọi lựa chọn mô hình đều dựa trên \texttt{validation\_seeds()}, không bao giờ dùng \texttt{EVAL\_SEED}.
+
+% =====================================================================
+\section{Các phương pháp đã thử}
+\label{sec:methods}
+Bảng~\ref{tab:rounds} tóm tắt toàn bộ chương trình thí nghiệm theo thứ tự thời gian.
+
+\begin{table*}[t]
+\centering
+\caption{Tổng hợp các hướng đã thử. ``Thang'' là trung bình term gặp Random, aggr@0.5/0.2/0.1. $\sigma$ là độ lệch chuẩn giữa các seed.}
+\label{tab:rounds}
+\small
+\begin{tabular}{@{}p{2.6cm}p{5.3cm}p{8.0cm}@{}}
+\toprule
+Hướng & Thiết kế & Kết quả đo được \\
+\midrule
+Thang RL thuần (policy gradient) & 8 bậc cộng dồn, 3 seed $\times$ 20 phút CPU (Hình~\ref{fig:ladder}) & Action mask: thang $0.024\rightarrow0.751$. League heuristic, phần thưởng S\_B, UPGO và actor đối xứng đều \emph{giảm} điểm. Kickstarting 0.767. \\
+Thang value-based (PR-SQL) & DQN $\rightarrow$ $n$-step/double/dueling $\rightarrow$ \dots{} $\rightarrow$ prior bắt chước & Gần như toàn bộ sức mạnh đến từ prior bắt chước (thang 0.808). \\
+Học bắt chước & DAgger từ heuristic; nghiên cứu ablation heuristic & DAgger 10 phút: 0.920 gặp base. Sức mạnh của heuristic đến từ hai điều: luôn tấn công khi kề địch, và cả đội tiến cùng nhau. Mạng học được chỉ áp sát địch 30--36\% số lần (thầy 77\%). \\
+MAT-Dec cơ bản & Actor MAPPO + critic Transformer, 3 seed $\times$ 20 phút & Thang 0.816 (bậc PG1 là 0.751). Mỗi run chỉ được khoảng 20 vòng PPO. \\
+Vòng 1: 11 trick & 4 seed $\times$ 20 phút, từng trick một & \emph{team\_reward}, \emph{time\_penalty}, \emph{critic\_sub}: mỗi cái $+0.03$ ($<2$\,SE). Self-play $-0.28$. Học trên mọi quân / 8 epoch: $-0.18$. Combo1 gặp base 0.925 (6 seed). \\
+Vòng 2: 10 trick trên combo1 & 4 seed $\times$ 20 phút & Không trick nào hơn rõ. Đối thủ khó: $-0.14$ đến $-0.25$ (thụ động, hết giờ). \emph{team\_mix}$=1$: $-0.52$. \\
+Vòng 3: 19 trick + xác nhận & Top-3 chạy lại trên seed mới & Cả top-3 đều thua baseline trên seed mới. Một trick \emph{giả dược} đứng hạng 3 vòng sàng lọc. $\sigma\approx0.06$, nên phát hiện hiệu ứng $+0.03$ cần khoảng 32 seed mỗi nhánh. \\
+Vòng 4: chạy dài 180 phút & 12 run, chấm theo mốc thời gian & \textbf{Bước nhảy pha ở khoảng 100 vòng PPO} (Hình~\ref{fig:phase}). Đổi sang aggr@0.5/0.2 ở phút 60: aggr@0.1 lên 0.93 và tổng quát sang heuristic chưa gặp. Self-play muộn sụp. Actor lớn: tốt hơn tính theo vòng nhưng chậm gấp đôi. \\
+Vòng 5--6: heuristic mạnh, khởi động ấm & League mạnh; DAgger 8 phút từ \emph{lanchester} & Sau BC: khớp 85--95\% hành động nhưng khi tự chơi chỉ đạt 0.07 (sai số cộng dồn), entropy sụp về 0.05. Một seed đạt 0.94 sau 120 phút, seed kia 0.60. \\
+Mô phỏng Kaggle (GPU) & 315/840 vòng = đúng ngân sách Kaggle; 11 biến thể $\times$ 2--3 seed & Mục~\ref{sec:gpu}, Hình~\ref{fig:variants}--\ref{fig:heatmap}. \\
+\bottomrule
+\end{tabular}
+\end{table*}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_ladder.pdf}
+\caption{Thang ablation RL thuần (policy gradient), 3 seed $\times$ 20 phút CPU. Action mask là bước nhảy lớn nhất. Đối thủ khó (league) và phần thưởng phức tạp làm giảm điểm khi ngân sách ngắn.}
+\label{fig:ladder}
+\end{figure}
+
+% =====================================================================
+\section{Kết quả}
+\subsection{Bước nhảy pha và thời điểm đưa đối thủ khó vào}
+Hình~\ref{fig:phase}a cho thấy entropy của policy giữ quanh 1.8 rồi \emph{rơi đột ngột} xuống khoảng 0.5 ở vòng PPO 90--130. Điều này đúng cho cả 4 run CPU 180 phút và 3 run GPU theo ngân sách Kaggle, dù tốc độ hai bên chênh nhau khoảng 7 lần (21 so với 2.85 giây/vòng). Như vậy bước nhảy gắn với \emph{số lần cập nhật}. Trong 40 phút Hard, CPU chỉ đạt khoảng 110 vòng, tức vừa kịp chạm bước nhảy. GPU của Kaggle đạt khoảng 840 vòng. Hình~\ref{fig:phase}b cho thấy thời điểm đổi đối thủ là then chốt: thêm aggr@0.5/0.2 \emph{sau} bước nhảy nâng aggr@0.1 từ 0.75 lên 0.93, còn self-play cùng thời điểm thì làm sụp xuống 0.20.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{fig_phase.pdf}
+\caption{(a) Entropy (trung bình trượt) theo vòng PPO: bước nhảy xảy ra ở khoảng vòng 100 trên cả CPU lẫn GPU. (b) Điểm gặp aggr@0.1 theo thời gian, trung bình 2--4 seed: đối thủ có nhiễu được thêm sau bước nhảy thì giúp, self-play thì làm sụp.}
+\label{fig:phase}
+\end{figure*}
+
+\subsection{Mô phỏng đúng ngân sách Kaggle trên GPU}
+\label{sec:gpu}
+Kaggle không cho chạy nhiều thí nghiệm, nên chúng tôi đo tốc độ trên Kaggle (2.85 giây/vòng) rồi mô phỏng trên GPU cục bộ (RTX~3050) với \textbf{cùng số vòng}: Easy 315, Hard 840. Lần mô phỏng cùng seed khớp với lần chạy thật: cổng mở ở vòng 125, còn trên Kaggle là vòng 117. Bảng~\ref{tab:kaggle} so sánh tỉ lệ chết khi gặp base. Hình~\ref{fig:variants} so sánh 11 biến thể theo $\Hseven$. Hình~\ref{fig:heatmap} tách điểm theo từng đối thủ.
+
+\begin{table}[t]
+\centering
+\caption{Kết quả chính thức trên Kaggle của MAT-Dec v2 (đánh giá của kit, \texttt{EVAL\_SEED}) và lần mô phỏng cục bộ cùng seed train (20 ván, seed validation).}
+\label{tab:kaggle}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Gặp base & \multicolumn{2}{c}{Kaggle} & Mô phỏng \\
+ & thắng & chết & chết \\
+\midrule
+hard$\rightarrow$hard (50 ván) & 100\% & 42.4\% & 48.2\% \\
+easy$\rightarrow$easy (20 ván) & 100\% & 51.1\% & 54.3\% \\
+easy$\rightarrow$hard (50 ván) & 96\% & 60.2\% & 64.1\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_variants.pdf}
+\caption{$\Hseven$ của các biến thể ở đúng ngân sách Kaggle. Mỗi chấm là một seed. Đường đứt nét là v2 final. Dấu ``$-$'' là ablation (bỏ một thành phần).}
+\label{fig:variants}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_heatmap.pdf}
+\caption{Term trung bình theo từng đối thủ (map Hard, policy cầm red, 20 ván mỗi ô). Cột base được tách riêng vì chỉ dùng để báo cáo.}
+\label{fig:heatmap}
+\end{figure}
+
+Có bốn điểm đáng chú ý:
+\begin{itemize}
+\item \textbf{Đổi đối thủ là thành phần quan trọng nhất.} v1 (chỉ Random) đạt $\Hseven=0.063$, còn v2 đạt 0.661. Trong khi đó điểm gặp base gần như không đổi (0.935 so với 0.956).
+\item \textbf{Critic Transformer và combo1 có ích ở đúng ngân sách.} Bỏ attention còn 0.437, bỏ combo1 còn 0.448. Bỏ action mask thì bước nhảy chậm gấp đôi (khoảng vòng 240) nhưng điểm cuối gần như không đổi (0.667).
+\item \textbf{Bốn ứng viên ``mạnh hơn'' đều không thắng v2 trên cùng seed:} actor lớn, thêm heuristic mạnh sau cổng (\emph{strong\_gated}), thêm muộn (\emph{strong\_late}), và giảm dần learning rate.
+\item \textbf{Hai hướng hứa hẹn.} \emph{mixed\_early} (gặp aggr@0.5/0.2 ngay từ vòng 1) đạt 0.787 nhưng chỉ hơn v2 ở 1/2 seed. Curriculum PFSP (Mục~\ref{sec:weak}) ổn định nhất (0.746--0.775) nhưng bị thụ động, kể cả khi thêm đối thủ thụ động (0.747).
+\end{itemize}
+
+% =====================================================================
+\section{Phân tích điểm yếu và nguyên nhân}
+\label{sec:weak}
+\textbf{W1 -- Bị giới hạn bởi tính toán.} Chất lượng tăng theo số vòng PPO \emph{đủ dữ liệu}. Các trick làm giảm số vòng trong cùng thời gian đều hại: actor lớn, học trên mọi quân, 8 epoch. Các trick tăng số vòng bằng cách bớt dữ liệu mỗi vòng cũng hại: rollout 32 bước, 2 epoch. Khi chạy một mình trên GPU, khoảng 2/3 thời gian mỗi vòng là chạy môi trường trên CPU. Vì vậy chúng tôi đang thử chạy thu thập song song với cập nhật (v3), giống ý tưởng actor--learner tách rời của IMPALA~\cite{espeholt2018impala}. Đo cục bộ, cách này nhanh gấp $1.25$ lần. Tuy vậy, rollout bị cũ một vòng làm bước nhảy pha đến muộn khoảng 80 vòng (vòng 194--201 so với 98--125) và KL tăng khoảng gấp đôi. Ở cùng số vòng, $\Hseven$ giảm từ 0.661 xuống 0.567 ($n=2$). Tốc độ tăng 25\% không bù được độ trễ này, nên thu thập song song không được dùng cho bài nộp.
+
+\textbf{W2 -- Tín hiệu học ở hai đầu độ khó.} Khi đối thủ quá dễ (Random, thắng 100\% từ phút 20), lợi thế (advantage) chỉ còn đến từ shaping, nên policy không học được gì về đối thủ thật. Điều này giải thích $\Hseven=0.06$ của v1. Khi đối thủ quá khó (heuristic mạnh không nhiễu cầm blue), gần như mọi ván đều thua, nên advantage gần bằng 0 và chỉ còn nhiễu. Lúc đó số hạng thưởng entropy (hệ số cố định 0.01) chiếm ưu thế và kéo policy về phía ngẫu nhiên. Ở \emph{strong\_late}, entropy tăng từ 0.44 lên 1.69 sau khi thêm heuristic mạnh, và tỉ lệ thắng tụt từ 100\% xuống 53\%. Self-play muộn và \emph{strong\_gated} (entropy cuối 0.94--1.45) sụp theo cùng cơ chế.
+
+\textbf{W3 -- Học đúng kiểu đối thủ đã gặp.} Curriculum PFSP~\cite{vinyals2019alphastar} mở heuristic mạnh ở nhiễu 0.5, rồi giảm nhiễu 0.1 mỗi khi thắng $\ge60\%$ và tăng lại khi $<30\%$. Nhờ vậy nó đạt \emph{crescent} 0.92 (v2: 0.18). Nhưng policy học cách \emph{chờ địch lao vào}. Ván gặp Random dài 128--147 bước so với khoảng 40 của v2. Gặp đối thủ không chủ động tấn công thì hết giờ: base 0.72 (một seed chỉ 0.26), \emph{hedgehog} 0.29. Đây là quá khớp vào \emph{phong cách} của đối thủ train. Thêm đối thủ thụ động (\emph{hold}, \emph{greenhold}) vào nhóm đối thủ \emph{không} sửa được lỗi này. $\Hseven$ đạt 0.747 nhưng base chỉ 0.87, hedgehog 0.18, và gặp base ở 2/3 seed các ván đều kéo dài hết 500 bước. Một giải thích hợp lý là \emph{hold} không bắn trả, nên ăn được nó không dạy policy cách tấn công một đội hình biết phản công.
+
+\textbf{W4 -- Yếu trước đội hình bao vây.} v2 chỉ đạt 0.18 trước \emph{crescent}, trong khi đạt 0.58--0.72 trước các heuristic mạnh khác. Giả thuyết của chúng tôi là MAT-Dec học tiến thành khối về phía địch gần nhất. Kiểu tiến này rất tốt trước đối thủ cũng lao lên, nhưng bị hai cánh của đội hình trăng khuyết dồn hoả lực. Quan sát cục bộ $13\times13$ không cho quân ở giữa đội hình thấy hai cánh địch.
+
+\textbf{W5 -- Phương sai giữa các seed lớn.} Cùng một cấu hình, $\Hseven$ của v2 là 0.78, 0.78 và 0.42 trên 3 seed. Khi $\sigma\approx0.06$ (đo ở 20 phút) đến $0.2$ (ngân sách đầy đủ), các so sánh 2 seed chỉ mang tính gợi ý. Vòng 3 cho thấy cụ thể rủi ro này: trick giả dược đứng hạng 3, và cả top-3 đều thua khi chạy lại trên seed mới. Điểm Kaggle cuối cùng vì thế phụ thuộc đáng kể vào seed.
+
+\textbf{W6 -- Bắt chước ngắn không đủ.} Mạng khớp 85--95\% hành động với thầy nhưng khi tự chơi chỉ đạt 0.07, vì lỗi nhỏ ở mỗi bước cộng dồn qua cả ván (compounding error~\cite{ross2011dagger}). Sau BC, entropy còn 0.05, nên RL tiếp theo gần như mất khả năng khám phá. Kickstarting~\cite{schmitt2018kick} cũng không cải thiện trong ngân sách này.
+
+% =====================================================================
+\section{Phương pháp MAT-Dec}
+\label{sec:matdec}
+MAT-Dec theo mô hình huấn luyện tập trung, thực thi phân tán (CTDE)~\cite{lowe2017maddpg,yu2022mappo}. Actor chỉ nhìn ô quan sát của mỗi quân và là phần được export. Critic nhìn cả đội, chỉ dùng lúc train. Tên gọi lấy cảm hứng từ Multi-Agent Transformer~\cite{wen2022mat}, nhưng chúng tôi chỉ dùng Transformer ở \emph{critic}, còn actor vẫn phân tán (``Dec''), đúng luật quan sát cục bộ.
+
+\begin{figure}[t]
+\centering
+\begin{tikzpicture}[font=\scriptsize, node distance=3mm,
+  box/.style={draw, rounded corners=2pt, align=center, minimum height=6mm, inner sep=2pt},
+  act/.style={box, fill=blue!8}, cri/.style={box, fill=orange!12}, ar/.style={-{Latex[length=1.6mm]}}]
+\node[box] (o) {Quan sát $o_i$\\$13{\times}13{\times}7$};
+\node[act, right=5mm of o] (t) {Trunk CNN\\32 kênh, 128 ẩn\\(+ nhánh $3{\times}3$ sát quân)};
+\node[act, right=5mm of t] (m) {Action mask\\$\to$ logits 21};
+\node[act, below=2mm of m] (pi) {$\pi_\theta(a_i|o_i)$\\\textbf{export}};
+\node[cri, below=9mm of t] (e) {Trunk CNN nhỏ\\(16 kênh) $\to$ token $\in\mathbb{R}^{64}$};
+\node[box, left=5mm of e] (all) {$o_1,\dots,o_{81}$\\+ mặt nạ quân sống};
+\node[cri, below=3mm of e] (tr) {Transformer 2 lớp, 4 đầu\\self-attention giữa 81 token};
+\node[cri, right=5mm of tr] (v) {$V_\phi(i\,|\,o_{1..81})$\\chỉ lúc train};
+\draw[ar] (o) -- (t); \draw[ar] (t) -- (m); \draw[ar] (m) -- (pi);
+\draw[ar] (all) -- (e); \draw[ar] (e) -- (tr); \draw[ar] (tr) -- (v);
+\begin{scope}[on background layer]
+\node[draw=blue!50, dashed, rounded corners, fit=(o)(t)(m)(pi), inner sep=2pt, label={[blue!60!black]above:Actor phân tán (mỗi quân)}] {};
+\node[draw=orange!70, dashed, rounded corners, fit=(all)(e)(tr)(v), inner sep=2pt, label={[orange!60!black]below:Critic tập trung (cả đội)}] {};
+\end{scope}
+\end{tikzpicture}
+\caption{Kiến trúc MAT-Dec. Actor (xanh) được export thành TorchScript. Critic (cam) xem mỗi quân là một token; quân đã chết được che bằng padding mask.}
+\label{fig:arch}
+\end{figure}
+
+\subsection{Kiến trúc}
+\textbf{Actor.} Ba lớp tích chập $3\times3$ (32 kênh, lớp cuối stride 2). Đầu ra được nối với đặc trưng của vùng $3\times3$ sát quân ở độ phân giải đầy đủ, vì đó là nơi chứa mục tiêu tấn công, rồi qua một lớp ẩn 128. Lớp logits được khởi tạo trực giao với hệ số 0.01, nên policy ban đầu gần đều. \textbf{Action mask}~\cite{huang2022mask} nằm \emph{bên trong} mạng: nó gán logit $-10^9$ cho hành động đi vào ô đã có vật cản, đồng đội hoặc địch, và cho hành động tấn công ô không có địch. Mask chỉ cần quan sát cục bộ, nên đi theo file \texttt{.pt} khi export.
+
+\textbf{Critic.} Mỗi quân $i$ được nhúng thành token $x_i\in\mathbb{R}^{64}$ bằng một CNN nhỏ (16 kênh). Hai lớp Transformer encoder~\cite{vaswani2017attention} (4 đầu) cho phép token của mỗi quân ``nhìn'' cả đội. Quân đã chết bị che. Đầu ra là $V_\phi(i\,|\,o_1,\dots,o_{81})$ cho từng quân. Critic có thông tin toàn đội trong khi actor vẫn phân tán. Bỏ attention làm $\Hseven$ giảm từ 0.66 xuống 0.44.
+
+\subsection{Mục tiêu tối ưu}
+Hàm mục tiêu là PPO~\cite{schulman2017ppo} với GAE~\cite{schulman2016gae} ($\gamma=0.98$, $\lambda=0.95$):
+\begin{equation}
+L^{\pi}=-\mathbb{E}\big[\min(\rho\hat A,\ \mathrm{clip}(\rho,1\pm0.2)\hat A)\big]-0.01\,\mathcal{H}[\pi_\theta],
+\end{equation}
+với $\rho=\pi_\theta(a|o)/\pi_{\text{old}}(a|o)$. Critic dùng value clipping 0.2. Phần thưởng cho quân $i$ trong env $e$ là
+\begin{equation}
+r_i=(1-\beta)\,\tilde r_i+\beta\,\frac{1}{|A_e|}\sum_{j\in A_e}\tilde r_j-\kappa,
+\end{equation}
+trong đó $\tilde r_i=r^{\text{env}}_i+0.05(\gamma\phi'_i-\phi_i)$, với $\phi$ là số địch nhìn thấy (shaping theo thế năng), và $A_e$ là tập quân còn sống. Ba trick ``combo1'' là: $\beta=0.5$ (nửa phần thưởng cá nhân, nửa của đội, giúp gán công), $\kappa=0.005$ (phạt mỗi bước còn sống, chống câu giờ), và critic chỉ cập nhật ở 1/4 số minibatch để có thêm vòng PPO. Minibatch gồm 32 \emph{env-step nguyên vẹn}, vì critic cần thấy đủ 81 token. Actor chỉ học trên 25\% số quân được chọn ngẫu nhiên: 81 quân dùng chung tham số nên mẫu của chúng rất tương quan.
+
+\subsection{Cổng đối thủ theo entropy và chọn snapshot}
+Từ W2, đối thủ cần ``vừa sức'' và chỉ nên đưa vào sau bước nhảy pha. Vì tốc độ Kaggle khác với máy thí nghiệm, cổng được mở theo \emph{entropy} chứ không theo phút. Gọi $\bar{\mathcal H}$ là trung bình trượt mũ của entropy ($\bar{\mathcal H}\leftarrow0.8\bar{\mathcal H}+0.2\mathcal H$). Khi $\bar{\mathcal H}<1$ và đã qua ít nhất 20 vòng, đối thủ cho mỗi ván mới được chọn đều trong \{Random, aggr@0.5, aggr@0.2\}. Sau đó, cứ mỗi 5 vòng, policy được chấm trên các ván gặp heuristic bằng điểm $s=W+0.1(1-d)$ và bản tốt nhất được giữ lại. Cơ chế này bảo vệ trước hiện tượng sụp cuối run (một run CPU 180 phút tụt từ 0.92 xuống 0.61). Thuật toán~\ref{alg:matdec} tóm tắt toàn bộ quy trình.
+
+\begin{algorithm}[t]
+\caption{Huấn luyện MAT-Dec cho một map}
+\label{alg:matdec}
+\begin{algorithmic}[1]
+\Require ngân sách $B$ giây; $K{=}8$ env song song; $T{=}64$
+\State khởi tạo actor $\pi_\theta$, critic $V_\phi$; đối thủ $\leftarrow$ Random
+\While{thời gian $+1.2\,\times$ thời gian một vòng $< B$}
+  \State thu $T$ bước ở $K$ env (red: $\pi_\theta$, blue: đối thủ của ván)
+  \State tính $V_\phi$ cho mọi bước $\to$ GAE $\to$ chuẩn hoá $\hat A$
+  \For{4 epoch, minibatch 32 env-step}
+    \State mỗi minibatch thứ 4: cập nhật critic (value clip)
+    \State cập nhật actor trên 25\% số quân (PPO-clip + entropy)
+  \EndFor
+  \If{chưa mở cổng \textbf{and} $\bar{\mathcal H}<1$ \textbf{and} vòng $\ge20$}
+     \State đối thủ $\sim\mathcal U\{$Random, aggr@0.5, aggr@0.2$\}$
+  \EndIf
+  \If{đã mở cổng \textbf{and} vòng chia hết cho 5}
+     \State $s\leftarrow W+0.1(1-d)$ trên ván gặp heuristic; giữ $\theta^\star$ nếu $s$ cao nhất
+  \EndIf
+\EndWhile
+\State \Return $\theta^\star$ (hoặc $\theta$ nếu cổng chưa mở) $\to$ export TorchScript
+\end{algorithmic}
+\end{algorithm}
+
+\subsection{Vì sao MAT-Dec hoạt động}
+Bảng~\ref{tab:why} gom bằng chứng cho từng thành phần, đều đo ở đúng ngân sách Kaggle. Tóm lại, MAT-Dec thắng nhờ ba điều. (1) Nó \emph{có đủ vòng cập nhật} để qua bước nhảy pha: actor nhỏ, học trên 25\% số quân, critic cập nhật thưa, và GPU. (2) Critic Transformer cùng phần thưởng nửa đội cho tín hiệu gán công tốt hơn trên 81 quân. (3) Sau bước nhảy, nó \emph{gặp đối thủ vừa sức}, đủ khó để có tín hiệu nhưng chưa khó đến mức làm sụp entropy. Ngân sách được chia Easy 15 / Hard 40 phút (còn 5 phút dự phòng), vì Hard quan trọng hơn trong Subtask~B. Base policy không xuất hiện ở bất kỳ bước huấn luyện hay lựa chọn nào.
+
+\begin{table}[t]
+\centering
+\caption{Đóng góp của từng thành phần (ngân sách Kaggle, $\Hseven$ trung bình theo seed; v2 = 0.661, $n=3$).}
+\label{tab:why}
+\small
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Biến thể & $\Hseven$ & so với v2 \\
+\midrule
+v1: không có cổng (chỉ Random) & 0.063 & $-0.60$ \\
+bỏ attention trong critic & 0.437 & $-0.22$ \\
+bỏ combo1 & 0.448 & $-0.21$ \\
+bỏ action mask (bước nhảy chậm gấp đôi) & 0.667 & $\approx0$ \\
+actor lớn (64 kênh, 256 ẩn) & 0.685 & $+0.02$\,* \\
+\bottomrule
+\multicolumn{3}{@{}l@{}}{\footnotesize * thua v2 trên cả 2 seed chung.}
+\end{tabular}
+\end{table}
+
+% =====================================================================
+\section{Kết luận và hướng tiếp theo}
+Trong ngân sách 60 phút, chất lượng MARL ở bài toán này bị chi phối bởi \emph{số vòng cập nhật} và \emph{độ khó vừa sức của đối thủ} nhiều hơn bởi các trick tối ưu. MAT-Dec kết hợp hai yếu tố này với một critic Transformer, và đạt 100\% thắng base cùng $\Hseven=0.66$ trên Kaggle. Các hướng đang thực hiện gồm:
+\begin{itemize}
+\item curriculum PFSP có thêm đối thủ \emph{biết phản công} nhưng không lao lên (một heuristic phòng thủ mới; hedgehog vẫn được giữ riêng để đánh giá), để sửa W3;
+\item tăng tốc mà không làm rollout cũ: giữ thu thập đồng bộ, chỉ gom lô cho đối thủ (W1);
+\item xác nhận \emph{mixed\_early} trên thêm seed;
+\item hệ số entropy tự điều chỉnh theo mục tiêu, để chống sụp khi gặp đối thủ khó (W2).
+\end{itemize}
+
+\begin{thebibliography}{99}
+\bibitem{zheng2018magent} L. Zheng \emph{et al.}, ``MAgent: A many-agent reinforcement learning platform for artificial collective intelligence,'' in \emph{Proc. AAAI}, 2018.
+\bibitem{schulman2017ppo} J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, ``Proximal policy optimization algorithms,'' arXiv:1707.06347, 2017.
+\bibitem{schulman2016gae} J. Schulman, P. Moritz, S. Levine, M. Jordan, and P. Abbeel, ``High-dimensional continuous control using generalized advantage estimation,'' in \emph{Proc. ICLR}, 2016.
+\bibitem{yu2022mappo} C. Yu \emph{et al.}, ``The surprising effectiveness of PPO in cooperative multi-agent games,'' in \emph{Proc. NeurIPS Datasets and Benchmarks}, 2022.
+\bibitem{lowe2017maddpg} R. Lowe \emph{et al.}, ``Multi-agent actor-critic for mixed cooperative-competitive environments,'' in \emph{Proc. NeurIPS}, 2017.
+\bibitem{wen2022mat} M. Wen \emph{et al.}, ``Multi-agent reinforcement learning is a sequence modeling problem,'' in \emph{Proc. NeurIPS}, 2022.
+\bibitem{vaswani2017attention} A. Vaswani \emph{et al.}, ``Attention is all you need,'' in \emph{Proc. NeurIPS}, 2017.
+\bibitem{huang2022mask} S. Huang and S. Ontañón, ``A closer look at invalid action masking in policy gradient algorithms,'' in \emph{Proc. FLAIRS}, 2022.
+\bibitem{vinyals2019alphastar} O. Vinyals \emph{et al.}, ``Grandmaster level in StarCraft II using multi-agent reinforcement learning,'' \emph{Nature}, vol. 575, pp. 350--354, 2019.
+\bibitem{ross2011dagger} S. Ross, G. Gordon, and D. Bagnell, ``A reduction of imitation learning and structured prediction to no-regret online learning,'' in \emph{Proc. AISTATS}, 2011.
+\bibitem{schmitt2018kick} S. Schmitt \emph{et al.}, ``Kickstarting deep reinforcement learning,'' arXiv:1803.03835, 2018.
+\bibitem{espeholt2018impala} L. Espeholt \emph{et al.}, ``IMPALA: Scalable distributed deep-RL with importance weighted actor-learner architectures,'' in \emph{Proc. ICML}, 2018.
+\end{thebibliography}
+
+\end{document}

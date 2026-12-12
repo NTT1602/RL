@@ -1,0 +1,26 @@
+{
+ "tricks": [
+  "small_critic"
+ ],
+ "overrides": {
+  "team_mix": 0.5,
+  "time_coef": 0.005,
+  "critic_every": 4,
+  "d_model": 32,
+  "n_layers": 1
+ },
+ "deltas": {
+  "anchored_self_play": -0.2466820987654319,
+  "critic_every8": -0.04431905864197527,
+  "curriculum_fast": -0.20824652777777763,
+  "epochs2": -0.05895061728395057,
+  "lam_0.9": -0.033145254629629584,
+  "mixed_opp": -0.14124710648148142,
+  "small_critic": 0.043740354938271775,
+  "team_mix1": -0.5202739197530863,
+  "time_x2": -0.04442997685185168,
+  "valuenorm_slow": -0.0066647376543209624
+ },
+ "margin": 0.02,
+ "reason": "ladder delta >= 0.02 (or the best two positive), one per exclusive group"
+}

@@ -1,0 +1,24 @@
+=== RUN v2_n3_etax008 (seed_off=0, seed=456) | target_steps=316000 | device=cuda ===
+CFG overrides: {'n_step': 3, 'lr_end': 1.5e-05, 'updates_per_train': 3, 'target_tau': 0.003, 'iql_coef': 0.65, 'vflip_aug': True, 'snapshot_from_target': True, 'sp_start_frac': 0.25, 'noise_zero_frac': 0.55, 'cmd_weight': 2.0, 'cresc_weight': 1.5, 'sp_weight': 1.1, 'aggr_zero_noise': True, 'approach_end': 0.02, 'etax_coef': 0.008}
+[hard]  1.6m step=12000 upd=822 stg=0 p=0.04 eps=0.21 win25=84% death25=13.6% len25=428 loss=0.0107
+[hard]  2.1m step=15376 upd=1140 stg=0 p=0.05 eps=0.16 win25=100% death25=7.5% len25=140 loss=0.0273
+[hard GATE OPEN] step=16272 (win20=1.00, death20=3.6%) -> Stage 1!
+[hard]  2.5m step=17568 upd=1344 stg=1 p=0.06 eps=0.15 win25=100% death25=40.6% len25=104 loss=0.0158
+[hard]  2.7m step=19328 upd=1509 stg=1 p=0.06 eps=0.15 win25=100% death25=53.9% len25=65 loss=0.0225
+[hard]  2.9m step=20752 upd=1644 stg=1 p=0.07 eps=0.15 win25=100% death25=53.9% len25=74 loss=0.0718
+[hard]  3.2m step=22400 upd=1797 stg=1 p=0.07 eps=0.15 win25=100% death25=51.0% len25=62 loss=0.0741
+[hard]  3.4m step=24040 upd=1953 stg=1 p=0.08 eps=0.15 win25=100% death25=59.4% len25=75 loss=0.0776
+[hard]  3.8m step=26912 upd=2220 stg=1 p=0.09 eps=0.14 win25=92% death25=56.4% len25=63 loss=0.0889
+[hard]  4.0m step=28480 upd=2367 stg=1 p=0.09 eps=0.14 win25=100% death25=50.4% len25=103 loss=0.1424
+[hard]  4.2m step=29872 upd=2499 stg=1 p=0.09 eps=0.14 win25=100% death25=49.8% len25=70 loss=0.1558
+[hard]  4.4m step=31368 upd=2640 stg=1 p=0.10 eps=0.14 win25=100% death25=45.6% len25=53 loss=0.1076
+[hard]  4.7m step=33384 upd=2829 stg=1 p=0.11 eps=0.14 win25=100% death25=48.3% len25=82 loss=0.1396
+[hard]  4.9m step=35136 upd=2991 stg=1 p=0.11 eps=0.14 win25=100% death25=42.2% len25=51 loss=0.1532
+[hard]  5.1m step=37112 upd=3177 stg=1 p=0.12 eps=0.14 win25=96% death25=52.6% len25=75 loss=0.1808
+[hard]  5.4m step=38704 upd=3327 stg=1 p=0.12 eps=0.14 win25=100% death25=49.5% len25=93 loss=0.1689
+[hard]  5.6m step=40128 upd=3459 stg=1 p=0.13 eps=0.14 win25=92% death25=54.2% len25=56 loss=0.1720
+[hard]  5.8m step=41680 upd=3606 stg=1 p=0.13 eps=0.13 win25=96% death25=52.8% len25=54 loss=0.1670
+[hard]  6.0m step=43104 upd=3738 stg=1 p=0.14 eps=0.13 win25=96% death25=48.5% len25=51 loss=0.1657
+[hard]  6.2m step=44664 upd=3885 stg=1 p=0.14 eps=0.13 win25=92% death25=47.9% len25=71 loss=0.1725
+[hard]  6.7m step=48328 upd=4230 stg=1 p=0.15 eps=0.13 win25=92% death25=57.1% len25=115 loss=0.1574
+[hard]  7.0m step=51120 upd=4491 stg=1 p=0.16 eps=0.13 win25=72% death25=75.3% len25=128 loss=0.1565

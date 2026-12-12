@@ -1,0 +1,228 @@
+VARIANT pfsp_curr SEED_OFF 0
+ITER_BUDGET {'easy': 1, 'hard': 840}
+battle_zones 1.0.0 | torch 2.14.1+cu130 | device cuda NVIDIA GeForce RTX 3050 Laptop GPU
+random vs random [easy] win  40.0% | draw   0.0% | loss  60.0% | kill   1.0% | death   1.0% | K/D 1.00 | len 500
+random vs random [hard] win  60.0% | draw   0.0% | loss  40.0% | kill   2.7% | death   2.5% | K/D 1.10 | len 500
+Staff base policy: not attached (pending evaluations)
+[MAT-Dec easy] it=1 0.2min steps=512 eps=0 win40=nan death40=nan% ent=2.42 kl=0.0023 EV=-1.15 10s/it (collect 4s)
+MAT-Dec easy: chưa qua bước nhảy pha / chưa đủ ván để chấm -> dùng bản cuối
+MAT-Dec easy elapsed 12.9 sec / iterations 1 / steps 512 / final entropy 2.42 / gate at iteration None
+[MAT-Dec hard] it=1 0.1min steps=512 eps=0 win40=nan death40=nan% ent=2.43 kl=0.0022 EV=-2.44 8s/it (collect 3s)
+[MAT-Dec hard] it=5 0.8min steps=2560 eps=0 win40=nan death40=nan% ent=2.22 kl=0.0060 EV=0.00 8s/it (collect 3s)
+[MAT-Dec hard] it=10 1.5min steps=5120 eps=8 win40=1.00 death40=2.6% ent=2.37 kl=0.0111 EV=0.10 6s/it (collect 3s)
+[MAT-Dec hard] it=15 2.2min steps=7680 eps=13 win40=1.00 death40=1.7% ent=1.85 kl=0.0082 EV=0.53 9s/it (collect 2s)
+[MAT-Dec hard] it=20 3.0min steps=10240 eps=32 win40=1.00 death40=0.8% ent=1.67 kl=0.0083 EV=0.76 9s/it (collect 4s)
+[MAT-Dec hard] it=25 3.8min steps=12800 eps=40 win40=1.00 death40=0.6% ent=1.73 kl=0.0056 EV=0.79 11s/it (collect 6s)
+[MAT-Dec hard] it=30 4.5min steps=15360 eps=46 win40=1.00 death40=0.2% ent=1.88 kl=0.0041 EV=0.86 8s/it (collect 4s)
+[MAT-Dec hard] it=35 5.3min steps=17920 eps=53 win40=1.00 death40=0.1% ent=1.87 kl=0.0054 EV=0.87 8s/it (collect 2s)
+[MAT-Dec hard] it=40 6.0min steps=20480 eps=58 win40=1.00 death40=0.1% ent=1.85 kl=0.0052 EV=0.84 7s/it (collect 4s)
+[MAT-Dec hard] it=45 6.7min steps=23040 eps=70 win40=1.00 death40=0.0% ent=1.77 kl=0.0049 EV=0.82 11s/it (collect 3s)
+[MAT-Dec hard] it=50 7.3min steps=25600 eps=73 win40=1.00 death40=0.0% ent=1.90 kl=0.0050 EV=0.86 7s/it (collect 3s)
+[MAT-Dec hard] it=55 8.0min steps=28160 eps=82 win40=1.00 death40=0.0% ent=1.76 kl=0.0040 EV=0.84 7s/it (collect 2s)
+[MAT-Dec hard] it=60 8.6min steps=30720 eps=90 win40=1.00 death40=0.0% ent=1.86 kl=0.0051 EV=0.82 8s/it (collect 3s)
+[MAT-Dec hard] it=65 9.3min steps=33280 eps=100 win40=1.00 death40=0.0% ent=1.74 kl=0.0060 EV=0.88 9s/it (collect 4s)
+[MAT-Dec hard] it=70 9.9min steps=35840 eps=108 win40=1.00 death40=0.0% ent=1.89 kl=0.0051 EV=0.81 8s/it (collect 4s)
+[MAT-Dec hard] it=75 10.6min steps=38400 eps=123 win40=1.00 death40=0.0% ent=1.64 kl=0.0085 EV=0.81 8s/it (collect 3s)
+[MAT-Dec hard] it=80 11.3min steps=40960 eps=138 win40=1.00 death40=0.0% ent=1.65 kl=0.0049 EV=0.86 10s/it (collect 5s)
+[MAT-Dec hard] it=85 12.1min steps=43520 eps=148 win40=1.00 death40=0.0% ent=1.85 kl=0.0068 EV=0.83 11s/it (collect 5s)
+[MAT-Dec hard] it=90 12.8min steps=46080 eps=159 win40=1.00 death40=0.0% ent=1.70 kl=0.0074 EV=0.85 8s/it (collect 4s)
+[MAT-Dec hard] it=95 13.6min steps=48640 eps=172 win40=1.00 death40=0.0% ent=1.99 kl=0.0067 EV=0.78 10s/it (collect 4s)
+[MAT-Dec hard] it=100 14.4min steps=51200 eps=184 win40=1.00 death40=0.0% ent=1.77 kl=0.0065 EV=0.85 11s/it (collect 6s)
+[MAT-Dec hard] it=105 15.1min steps=53760 eps=195 win40=1.00 death40=0.0% ent=1.57 kl=0.0045 EV=0.84 9s/it (collect 3s)
+[MAT-Dec hard] it=110 15.8min steps=56320 eps=212 win40=1.00 death40=0.0% ent=1.55 kl=0.0088 EV=0.83 7s/it (collect 3s)
+[MAT-Dec hard] it=115 16.7min steps=58880 eps=235 win40=1.00 death40=0.0% ent=1.62 kl=0.0051 EV=0.82 14s/it (collect 5s)
+[MAT-Dec hard] it=120 17.3min steps=61440 eps=278 win40=1.00 death40=0.0% ent=1.42 kl=0.0058 EV=0.85 5s/it (collect 2s)
+[MAT-Dec hard] it=125 17.7min steps=64000 eps=323 win40=1.00 death40=0.0% ent=0.81 kl=0.0057 EV=0.77 5s/it (collect 2s)
+[MAT-Dec hard] it=127 17.9min: entropy 0.95 < 1.0 -> thêm đối thủ ['aggr@0.5', 'aggr@0.2']
+[MAT-Dec hard] it=130 18.1min steps=66560 eps=388 win40=1.00 death40=13.3% ent=0.34 kl=0.0073 EV=0.53 5s/it (collect 2s)
+[MAT-Dec hard] it=135 18.5min steps=69120 eps=451 win40=1.00 death40=19.8% ent=0.91 kl=0.0050 EV=0.75 4s/it (collect 2s)
+[curr hard] it=137: win vs aggr@0.2 1.00 -> unlock ['commander@0.5', 'crescent@0.5', 'lanchester@0.5']
+[MAT-Dec hard] it=140 18.9min steps=71680 eps=495 win40=1.00 death40=34.0% ent=1.07 kl=0.0063 EV=0.74 5s/it (collect 3s)
+[MAT-Dec hard] it=145 19.4min steps=74240 eps=527 win40=1.00 death40=30.6% ent=1.29 kl=0.0056 EV=0.76 6s/it (collect 3s)
+[MAT-Dec hard] it=150 19.8min steps=76800 eps=563 win40=1.00 death40=32.7% ent=0.92 kl=0.0054 EV=0.72 6s/it (collect 3s)
+[curr hard] it=152: lanchester@0.5 win 1.00 -> lanchester@0.4
+[curr hard] it=154: crescent@0.5 win 1.00 -> crescent@0.4
+[MAT-Dec hard] it=155 20.3min steps=79360 eps=611 win40=1.00 death40=37.1% ent=0.75 kl=0.0071 EV=0.64 6s/it (collect 3s)
+[curr hard] it=157: commander@0.5 win 1.00 -> commander@0.4
+[MAT-Dec hard] it=160 20.8min steps=81920 eps=661 win40=1.00 death40=39.2% ent=0.58 kl=0.0089 EV=0.59 6s/it (collect 3s)
+[curr hard] it=163: lanchester@0.4 win 1.00 -> lanchester@0.3
+[MAT-Dec hard] it=165 21.4min steps=84480 eps=724 win40=1.00 death40=39.4% ent=0.51 kl=0.0049 EV=0.56 7s/it (collect 3s)
+[curr hard] it=166: crescent@0.4 win 1.00 -> crescent@0.3
+[MAT-Dec hard] it=170 22.0min steps=87040 eps=774 win40=1.00 death40=49.8% ent=0.86 kl=0.0045 EV=0.64 6s/it (collect 3s)
+[curr hard] it=171: commander@0.4 win 1.00 -> commander@0.3
+[curr hard] it=175: lanchester@0.3 win 1.00 -> lanchester@0.2
+[MAT-Dec hard] it=175 22.5min steps=89600 eps=823 win40=1.00 death40=48.8% ent=0.55 kl=0.0067 EV=0.51 6s/it (collect 3s)
+[curr hard] it=176: crescent@0.3 win 1.00 -> crescent@0.2
+[curr hard] it=177: commander@0.3 win 1.00 -> commander@0.2
+[MAT-Dec hard] it=180 23.1min steps=92160 eps=874 win40=1.00 death40=62.6% ent=0.83 kl=0.0077 EV=0.62 7s/it (collect 3s)
+[MAT-Dec hard] it=185 23.6min steps=94720 eps=893 win40=0.97 death40=54.8% ent=1.35 kl=0.0095 EV=0.78 6s/it (collect 3s)
+[MAT-Dec hard] it=190 24.1min steps=97280 eps=918 win40=0.95 death40=46.3% ent=0.67 kl=0.0052 EV=0.54 6s/it (collect 3s)
+[curr hard] it=194: crescent@0.2 win 0.95 -> crescent@0.1
+[MAT-Dec hard] it=195 24.7min steps=99840 eps=953 win40=0.97 death40=53.1% ent=0.53 kl=0.0052 EV=0.45 6s/it (collect 3s)
+[curr hard] it=199: commander@0.2 win 0.90 -> commander@0.1
+[MAT-Dec hard] it=200 25.2min steps=102400 eps=968 win40=0.93 death40=52.9% ent=1.88 kl=0.0114 EV=0.59 6s/it (collect 3s)
+[curr hard] it=202: lanchester@0.2 win 0.95 -> lanchester@0.1
+[MAT-Dec hard] it=205 25.7min steps=104960 eps=979 win40=0.78 death40=62.2% ent=1.31 kl=0.0098 EV=0.65 6s/it (collect 3s)
+[MAT-Dec hard] it=210 26.2min steps=107520 eps=1001 win40=0.57 death40=70.4% ent=1.47 kl=0.0106 EV=0.75 6s/it (collect 3s)
+[MAT-Dec hard] it=215 26.7min steps=110080 eps=1024 win40=0.65 death40=55.9% ent=1.05 kl=0.0069 EV=0.61 5s/it (collect 2s)
+[MAT-Dec hard] it=220 27.1min steps=112640 eps=1038 win40=0.65 death40=58.4% ent=1.10 kl=0.0070 EV=0.55 5s/it (collect 2s)
+[MAT-Dec hard] it=225 27.5min steps=115200 eps=1050 win40=0.70 death40=61.2% ent=1.13 kl=0.0080 EV=0.61 5s/it (collect 3s)
+[MAT-Dec hard] it=230 27.9min steps=117760 eps=1079 win40=0.75 death40=54.6% ent=0.90 kl=0.0085 EV=0.48 5s/it (collect 2s)
+[MAT-Dec hard] it=235 28.3min steps=120320 eps=1101 win40=0.70 death40=54.4% ent=0.96 kl=0.0059 EV=0.57 4s/it (collect 2s)
+[curr hard] it=240: crescent@0.1 win 0.20 -> crescent@0.2
+[MAT-Dec hard] it=240 28.7min steps=122880 eps=1116 win40=0.60 death40=63.4% ent=0.86 kl=0.0048 EV=0.56 5s/it (collect 2s)
+[MAT-Dec hard] it=245 29.2min steps=125440 eps=1132 win40=0.60 death40=60.2% ent=0.89 kl=0.0080 EV=0.52 6s/it (collect 3s)
+[MAT-Dec hard] it=250 29.7min steps=128000 eps=1142 win40=0.57 death40=64.8% ent=1.36 kl=0.0118 EV=0.65 5s/it (collect 3s)
+[MAT-Dec hard] it=255 30.1min steps=130560 eps=1153 win40=0.70 death40=64.7% ent=1.51 kl=0.0093 EV=0.68 5s/it (collect 2s)
+[MAT-Dec hard] it=260 30.5min steps=133120 eps=1165 win40=0.82 death40=58.8% ent=0.99 kl=0.0083 EV=0.56 5s/it (collect 2s)
+[MAT-Dec hard] it=265 30.9min steps=135680 eps=1175 win40=0.80 death40=59.2% ent=1.29 kl=0.0089 EV=0.67 5s/it (collect 3s)
+[curr hard] it=266: commander@0.1 win 0.00 -> commander@0.2
+[MAT-Dec hard] it=270 31.3min steps=138240 eps=1182 win40=0.82 death40=61.0% ent=1.61 kl=0.0049 EV=0.78 5s/it (collect 2s)
+[MAT-Dec hard] it=275 31.8min steps=140800 eps=1193 win40=0.80 death40=58.2% ent=1.50 kl=0.0075 EV=0.69 7s/it (collect 3s)
+[curr hard] it=280: crescent@0.2 win 1.00 -> crescent@0.1
+[MAT-Dec hard] it=280 32.4min steps=143360 eps=1210 win40=0.82 death40=65.5% ent=0.91 kl=0.0061 EV=0.62 7s/it (collect 4s)
+[MAT-Dec hard] it=285 33.0min steps=145920 eps=1234 win40=0.88 death40=57.5% ent=0.84 kl=0.0067 EV=0.53 7s/it (collect 3s)
+[MAT-Dec hard] it=290 33.6min steps=148480 eps=1256 win40=0.78 death40=56.1% ent=1.07 kl=0.0145 EV=0.56 7s/it (collect 3s)
+[curr hard] it=293: lanchester@0.1 win 0.20 -> lanchester@0.2
+[MAT-Dec hard] it=295 34.2min steps=151040 eps=1265 win40=0.68 death40=64.2% ent=1.72 kl=0.0145 EV=0.64 8s/it (collect 4s)
+[MAT-Dec hard] it=300 34.8min steps=153600 eps=1282 win40=0.65 death40=73.5% ent=1.40 kl=0.0057 EV=0.75 7s/it (collect 3s)
+[MAT-Dec hard] it=305 35.3min steps=156160 eps=1305 win40=0.85 death40=65.9% ent=0.71 kl=0.0062 EV=0.55 6s/it (collect 3s)
+[curr hard] it=308: commander@0.2 win 1.00 -> commander@0.1
+[MAT-Dec hard] it=310 35.8min steps=158720 eps=1324 win40=0.97 death40=47.5% ent=1.21 kl=0.0140 EV=0.67 5s/it (collect 3s)
+[curr hard] it=315: crescent@0.1 win 0.60 -> crescent@0.0
+[MAT-Dec hard] it=315 36.3min steps=161280 eps=1340 win40=0.90 death40=57.0% ent=0.93 kl=0.0113 EV=0.67 5s/it (collect 3s)
+[MAT-Dec hard] it=320 36.7min steps=163840 eps=1355 win40=0.82 death40=61.1% ent=0.85 kl=0.0072 EV=0.65 5s/it (collect 3s)
+[MAT-Dec hard] it=325 37.1min steps=166400 eps=1375 win40=0.80 death40=63.4% ent=0.87 kl=0.0085 EV=0.62 5s/it (collect 3s)
+[curr hard] it=330: commander@0.1 win 0.70 -> commander@0.0
+[MAT-Dec hard] it=330 37.6min steps=168960 eps=1391 win40=0.70 death40=68.4% ent=0.72 kl=0.0043 EV=0.52 5s/it (collect 2s)
+[MAT-Dec hard] it=335 38.0min steps=171520 eps=1417 win40=0.60 death40=65.5% ent=0.93 kl=0.0064 EV=0.66 4s/it (collect 2s)
+[MAT-Dec hard] it=340 38.4min steps=174080 eps=1434 win40=0.65 death40=61.0% ent=1.02 kl=0.0069 EV=0.67 5s/it (collect 3s)
+[curr hard] it=343: lanchester@0.2 win 1.00 -> lanchester@0.1
+[MAT-Dec hard] it=345 38.9min steps=176640 eps=1459 win40=0.70 death40=63.1% ent=0.99 kl=0.0094 EV=0.64 6s/it (collect 3s)
+[MAT-Dec hard] it=350 39.4min steps=179200 eps=1478 win40=0.60 death40=65.9% ent=0.93 kl=0.0087 EV=0.65 6s/it (collect 3s)
+[curr hard] it=354: crescent@0.0 win 0.10 -> crescent@0.1
+[MAT-Dec hard] it=355 39.8min steps=181760 eps=1492 win40=0.55 death40=64.6% ent=1.29 kl=0.0097 EV=0.61 6s/it (collect 3s)
+[MAT-Dec hard] it=360 40.3min steps=184320 eps=1512 win40=0.65 death40=60.2% ent=1.23 kl=0.0067 EV=0.62 6s/it (collect 3s)
+[MAT-Dec hard] it=365 40.8min steps=186880 eps=1531 win40=0.88 death40=54.4% ent=0.94 kl=0.0058 EV=0.56 6s/it (collect 3s)
+[MAT-Dec hard] it=370 41.2min steps=189440 eps=1546 win40=0.85 death40=58.5% ent=1.23 kl=0.0075 EV=0.55 6s/it (collect 3s)
+[curr hard] it=374: lanchester@0.1 win 0.60 -> lanchester@0.0
+[MAT-Dec hard] it=375 41.7min steps=192000 eps=1570 win40=0.80 death40=58.1% ent=0.96 kl=0.0055 EV=0.57 5s/it (collect 2s)
+[MAT-Dec hard] it=380 42.1min steps=194560 eps=1589 win40=0.80 death40=54.3% ent=1.00 kl=0.0103 EV=0.56 5s/it (collect 2s)
+[curr hard] it=383: commander@0.0 win 0.00 -> commander@0.1
+[MAT-Dec hard] it=385 42.5min steps=197120 eps=1614 win40=0.65 death40=61.1% ent=0.86 kl=0.0111 EV=0.61 5s/it (collect 3s)
+[MAT-Dec hard] it=390 42.9min steps=199680 eps=1640 win40=0.75 death40=64.0% ent=0.72 kl=0.0096 EV=0.52 5s/it (collect 2s)
+[MAT-Dec hard] it=395 43.3min steps=202240 eps=1659 win40=0.90 death40=65.2% ent=1.08 kl=0.0080 EV=0.63 5s/it (collect 2s)
+[curr hard] it=399: commander@0.1 win 0.80 -> commander@0.0
+[MAT-Dec hard] it=400 43.7min steps=204800 eps=1671 win40=0.82 death40=68.5% ent=1.23 kl=0.0213 EV=0.58 5s/it (collect 2s)
+[curr hard] it=404: lanchester@0.0 win 0.00 -> lanchester@0.1
+[MAT-Dec hard] it=405 44.1min steps=207360 eps=1684 win40=0.72 death40=67.6% ent=1.24 kl=0.0103 EV=0.74 5s/it (collect 2s)
+[MAT-Dec hard] it=410 44.5min steps=209920 eps=1700 win40=0.62 death40=66.3% ent=1.34 kl=0.0174 EV=0.67 5s/it (collect 2s)
+[curr hard] it=415: crescent@0.1 win 1.00 -> crescent@0.0
+[MAT-Dec hard] it=415 44.9min steps=212480 eps=1713 win40=0.62 death40=64.8% ent=1.02 kl=0.0091 EV=0.56 5s/it (collect 3s)
+[MAT-Dec hard] it=420 45.3min steps=215040 eps=1733 win40=0.65 death40=67.3% ent=0.94 kl=0.0078 EV=0.60 5s/it (collect 2s)
+[MAT-Dec hard] it=425 45.7min steps=217600 eps=1755 win40=0.65 death40=67.2% ent=1.07 kl=0.0074 EV=0.63 4s/it (collect 2s)
+[MAT-Dec hard] it=430 46.1min steps=220160 eps=1781 win40=0.78 death40=61.5% ent=0.95 kl=0.0085 EV=0.63 5s/it (collect 2s)
+[MAT-Dec hard] it=435 46.5min steps=222720 eps=1805 win40=0.85 death40=52.8% ent=0.71 kl=0.0075 EV=0.54 5s/it (collect 2s)
+[curr hard] it=439: lanchester@0.1 win 0.60 -> lanchester@0.0
+[MAT-Dec hard] it=440 46.9min steps=225280 eps=1829 win40=0.85 death40=52.9% ent=0.73 kl=0.0090 EV=0.54 5s/it (collect 2s)
+[MAT-Dec hard] it=445 47.3min steps=227840 eps=1852 win40=0.82 death40=54.4% ent=0.98 kl=0.0070 EV=0.60 5s/it (collect 2s)
+[MAT-Dec hard] it=450 47.7min steps=230400 eps=1876 win40=0.80 death40=45.8% ent=0.97 kl=0.0069 EV=0.54 5s/it (collect 2s)
+[MAT-Dec hard] it=455 48.1min steps=232960 eps=1901 win40=0.80 death40=50.0% ent=0.73 kl=0.0103 EV=0.59 5s/it (collect 2s)
+[MAT-Dec hard] it=460 48.5min steps=235520 eps=1923 win40=0.75 death40=58.5% ent=0.85 kl=0.0069 EV=0.56 5s/it (collect 2s)
+[MAT-Dec hard] it=465 48.9min steps=238080 eps=1944 win40=0.75 death40=60.3% ent=0.99 kl=0.0074 EV=0.55 5s/it (collect 2s)
+[MAT-Dec hard] it=470 49.3min steps=240640 eps=1965 win40=0.88 death40=57.6% ent=1.00 kl=0.0063 EV=0.59 5s/it (collect 2s)
+[MAT-Dec hard] it=475 49.7min steps=243200 eps=1985 win40=0.82 death40=63.9% ent=1.17 kl=0.0090 EV=0.58 5s/it (collect 2s)
+[curr hard] it=478: commander@0.0 win 0.05 -> commander@0.1
+[MAT-Dec hard] it=480 50.0min steps=245760 eps=1999 win40=0.68 death40=63.0% ent=1.28 kl=0.0118 EV=0.66 4s/it (collect 2s)
+[MAT-Dec hard] it=485 50.4min steps=248320 eps=2013 win40=0.60 death40=65.0% ent=1.01 kl=0.0111 EV=0.51 4s/it (collect 2s)
+[curr hard] it=489: crescent@0.0 win 0.25 -> crescent@0.1
+[MAT-Dec hard] it=490 50.7min steps=250880 eps=2021 win40=0.50 death40=70.5% ent=1.92 kl=0.0075 EV=0.58 4s/it (collect 2s)
+[MAT-Dec hard] it=495 51.0min steps=253440 eps=2028 win40=0.50 death40=70.4% ent=1.91 kl=0.0096 EV=0.72 4s/it (collect 2s)
+[MAT-Dec hard] it=500 51.3min steps=256000 eps=2033 win40=0.55 death40=69.9% ent=1.72 kl=0.0106 EV=0.66 4s/it (collect 2s)
+[MAT-Dec hard] it=505 51.6min steps=258560 eps=2042 win40=0.55 death40=71.0% ent=1.58 kl=0.0071 EV=0.61 4s/it (collect 2s)
+[MAT-Dec hard] it=510 51.9min steps=261120 eps=2057 win40=0.60 death40=75.7% ent=1.24 kl=0.0109 EV=0.49 5s/it (collect 3s)
+[curr hard] it=513: lanchester@0.0 win 0.05 -> lanchester@0.1
+[MAT-Dec hard] it=515 52.5min steps=263680 eps=2077 win40=0.80 death40=76.6% ent=1.34 kl=0.0061 EV=0.64 7s/it (collect 3s)
+[curr hard] it=519: commander@0.1 win 0.70 -> commander@0.0
+[MAT-Dec hard] it=520 53.0min steps=266240 eps=2095 win40=0.93 death40=72.3% ent=1.52 kl=0.0108 EV=0.56 6s/it (collect 3s)
+[curr hard] it=523: crescent@0.1 win 0.85 -> crescent@0.0
+[MAT-Dec hard] it=525 53.5min steps=268800 eps=2114 win40=0.93 death40=60.7% ent=1.21 kl=0.0081 EV=0.48 4s/it (collect 2s)
+[MAT-Dec hard] it=530 53.9min steps=271360 eps=2130 win40=0.85 death40=56.0% ent=1.20 kl=0.0101 EV=0.61 5s/it (collect 3s)
+[MAT-Dec hard] it=535 54.2min steps=273920 eps=2144 win40=0.78 death40=54.8% ent=1.31 kl=0.0068 EV=0.66 4s/it (collect 2s)
+[MAT-Dec hard] it=540 54.6min steps=276480 eps=2160 win40=0.72 death40=48.3% ent=0.94 kl=0.0083 EV=0.64 4s/it (collect 2s)
+[MAT-Dec hard] it=545 55.0min steps=279040 eps=2180 win40=0.68 death40=57.1% ent=0.70 kl=0.0083 EV=0.51 4s/it (collect 2s)
+[MAT-Dec hard] it=550 55.3min steps=281600 eps=2199 win40=0.70 death40=58.0% ent=1.15 kl=0.0069 EV=0.66 5s/it (collect 2s)
+[curr hard] it=551: crescent@0.0 win 0.20 -> crescent@0.1
+[MAT-Dec hard] it=555 55.7min steps=284160 eps=2215 win40=0.65 death40=61.9% ent=1.16 kl=0.0085 EV=0.53 4s/it (collect 2s)
+[MAT-Dec hard] it=560 56.1min steps=286720 eps=2236 win40=0.80 death40=61.6% ent=1.34 kl=0.0050 EV=0.56 4s/it (collect 2s)
+[MAT-Dec hard] it=565 56.4min steps=289280 eps=2250 win40=0.80 death40=61.5% ent=1.25 kl=0.0093 EV=0.65 5s/it (collect 2s)
+[MAT-Dec hard] it=570 56.8min steps=291840 eps=2265 win40=0.90 death40=60.0% ent=1.25 kl=0.0095 EV=0.58 4s/it (collect 2s)
+[curr hard] it=571: commander@0.0 win 0.10 -> commander@0.1
+[MAT-Dec hard] it=575 57.2min steps=294400 eps=2279 win40=0.85 death40=55.1% ent=1.15 kl=0.0085 EV=0.54 4s/it (collect 2s)
+[curr hard] it=576: crescent@0.1 win 0.95 -> crescent@0.0
+[MAT-Dec hard] it=580 57.6min steps=296960 eps=2306 win40=0.88 death40=56.8% ent=1.15 kl=0.0065 EV=0.60 4s/it (collect 2s)
+[curr hard] it=584: lanchester@0.1 win 1.00 -> lanchester@0.0
+[MAT-Dec hard] it=585 57.9min steps=299520 eps=2331 win40=0.95 death40=55.1% ent=1.00 kl=0.0078 EV=0.56 4s/it (collect 2s)
+[MAT-Dec hard] it=590 58.3min steps=302080 eps=2355 win40=0.88 death40=49.5% ent=1.21 kl=0.0067 EV=0.73 4s/it (collect 2s)
+[MAT-Dec hard] it=595 58.7min steps=304640 eps=2373 win40=0.80 death40=42.9% ent=1.25 kl=0.0093 EV=0.63 4s/it (collect 2s)
+[MAT-Dec hard] it=600 59.0min steps=307200 eps=2388 win40=0.80 death40=54.1% ent=1.02 kl=0.0115 EV=0.53 4s/it (collect 2s)
+[MAT-Dec hard] it=605 59.4min steps=309760 eps=2406 win40=0.68 death40=67.2% ent=1.02 kl=0.0077 EV=0.62 4s/it (collect 2s)
+[MAT-Dec hard] it=610 59.8min steps=312320 eps=2426 win40=0.80 death40=59.2% ent=1.27 kl=0.0077 EV=0.74 4s/it (collect 2s)
+[curr hard] it=612: lanchester@0.0 win 0.20 -> lanchester@0.1
+[MAT-Dec hard] it=615 60.1min steps=314880 eps=2452 win40=0.88 death40=50.2% ent=0.93 kl=0.0046 EV=0.51 4s/it (collect 2s)
+[MAT-Dec hard] it=620 60.5min steps=317440 eps=2475 win40=0.95 death40=40.3% ent=0.90 kl=0.0091 EV=0.54 4s/it (collect 2s)
+[MAT-Dec hard] it=625 60.9min steps=320000 eps=2496 win40=0.97 death40=42.5% ent=1.03 kl=0.0095 EV=0.57 4s/it (collect 2s)
+[MAT-Dec hard] it=630 61.2min steps=322560 eps=2519 win40=0.90 death40=47.5% ent=0.86 kl=0.0069 EV=0.55 4s/it (collect 2s)
+[MAT-Dec hard] it=635 61.6min steps=325120 eps=2534 win40=0.85 death40=53.8% ent=0.92 kl=0.0115 EV=0.57 5s/it (collect 2s)
+[curr hard] it=640: commander@0.1 win 1.00 -> commander@0.0
+[MAT-Dec hard] it=640 62.0min steps=327680 eps=2554 win40=0.93 death40=60.1% ent=1.16 kl=0.0086 EV=0.67 4s/it (collect 2s)
+[MAT-Dec hard] it=645 62.3min steps=330240 eps=2574 win40=0.95 death40=52.7% ent=0.91 kl=0.0075 EV=0.58 4s/it (collect 2s)
+[MAT-Dec hard] it=650 62.6min steps=332800 eps=2589 win40=0.88 death40=52.6% ent=0.97 kl=0.0123 EV=0.58 4s/it (collect 2s)
+[MAT-Dec hard] it=655 62.9min steps=335360 eps=2603 win40=0.82 death40=55.9% ent=1.05 kl=0.0088 EV=0.60 4s/it (collect 2s)
+[MAT-Dec hard] it=660 63.2min steps=337920 eps=2623 win40=0.78 death40=60.9% ent=0.96 kl=0.0064 EV=0.58 4s/it (collect 2s)
+[MAT-Dec hard] it=665 63.5min steps=340480 eps=2648 win40=0.72 death40=46.5% ent=0.66 kl=0.0079 EV=0.48 4s/it (collect 2s)
+[curr hard] it=667: commander@0.0 win 0.20 -> commander@0.1
+[MAT-Dec hard] it=670 63.8min steps=343040 eps=2677 win40=0.75 death40=55.1% ent=0.79 kl=0.0088 EV=0.55 3s/it (collect 2s)
+[MAT-Dec hard] it=675 64.1min steps=345600 eps=2705 win40=0.93 death40=61.9% ent=0.92 kl=0.0060 EV=0.51 4s/it (collect 2s)
+[MAT-Dec hard] it=680 64.4min steps=348160 eps=2735 win40=1.00 death40=54.7% ent=0.78 kl=0.0051 EV=0.56 4s/it (collect 2s)
+[curr hard] it=682: lanchester@0.1 win 1.00 -> lanchester@0.0
+[curr hard] it=684: commander@0.1 win 1.00 -> commander@0.0
+[MAT-Dec hard] it=685 64.7min steps=350720 eps=2760 win40=0.95 death40=62.8% ent=0.68 kl=0.0067 EV=0.45 3s/it (collect 2s)
+[MAT-Dec hard] it=690 65.0min steps=353280 eps=2781 win40=0.80 death40=66.6% ent=0.86 kl=0.0075 EV=0.53 4s/it (collect 2s)
+[MAT-Dec hard] it=695 65.4min steps=355840 eps=2795 win40=0.80 death40=65.0% ent=1.23 kl=0.0099 EV=0.68 4s/it (collect 2s)
+[MAT-Dec hard] it=700 65.7min steps=358400 eps=2815 win40=0.78 death40=56.5% ent=0.88 kl=0.0090 EV=0.58 4s/it (collect 2s)
+[MAT-Dec hard] it=705 66.0min steps=360960 eps=2838 win40=0.82 death40=56.7% ent=1.14 kl=0.0044 EV=0.66 4s/it (collect 2s)
+[MAT-Dec hard] it=710 66.3min steps=363520 eps=2851 win40=0.93 death40=53.1% ent=1.55 kl=0.0078 EV=0.60 4s/it (collect 2s)
+[MAT-Dec hard] it=715 66.7min steps=366080 eps=2867 win40=0.97 death40=39.3% ent=0.86 kl=0.0120 EV=0.50 4s/it (collect 2s)
+[MAT-Dec hard] it=720 67.0min steps=368640 eps=2878 win40=0.90 death40=48.6% ent=1.15 kl=0.0119 EV=0.66 4s/it (collect 2s)
+[MAT-Dec hard] it=725 67.3min steps=371200 eps=2889 win40=0.85 death40=45.5% ent=1.16 kl=0.0077 EV=0.61 5s/it (collect 2s)
+[MAT-Dec hard] it=730 67.7min steps=373760 eps=2899 win40=0.80 death40=44.8% ent=1.32 kl=0.0076 EV=0.76 4s/it (collect 2s)
+[MAT-Dec hard] it=735 68.0min steps=376320 eps=2905 win40=0.78 death40=48.0% ent=1.48 kl=0.0100 EV=0.78 4s/it (collect 2s)
+[MAT-Dec hard] it=740 68.3min steps=378880 eps=2914 win40=0.78 death40=40.2% ent=1.33 kl=0.0071 EV=0.73 4s/it (collect 2s)
+[MAT-Dec hard] it=745 68.7min steps=381440 eps=2922 win40=0.80 death40=34.1% ent=1.83 kl=0.0058 EV=0.74 4s/it (collect 2s)
+[MAT-Dec hard] it=750 69.0min steps=384000 eps=2936 win40=0.75 death40=35.5% ent=1.32 kl=0.0100 EV=0.59 4s/it (collect 2s)
+[MAT-Dec hard] it=755 69.4min steps=386560 eps=2949 win40=0.72 death40=40.9% ent=1.10 kl=0.0096 EV=0.56 4s/it (collect 2s)
+[MAT-Dec hard] it=760 69.7min steps=389120 eps=2965 win40=0.80 death40=52.4% ent=1.37 kl=0.0081 EV=0.67 4s/it (collect 2s)
+[MAT-Dec hard] it=765 70.0min steps=391680 eps=2984 win40=0.85 death40=56.1% ent=1.17 kl=0.0093 EV=0.54 3s/it (collect 2s)
+[MAT-Dec hard] it=770 70.2min steps=394240 eps=3003 win40=0.93 death40=44.8% ent=0.94 kl=0.0095 EV=0.61 4s/it (collect 2s)
+[MAT-Dec hard] it=775 70.5min steps=396800 eps=3025 win40=0.97 death40=43.8% ent=1.19 kl=0.0059 EV=0.61 4s/it (collect 2s)
+[MAT-Dec hard] it=780 70.8min steps=399360 eps=3036 win40=1.00 death40=43.1% ent=1.32 kl=0.0169 EV=0.78 4s/it (collect 2s)
+[MAT-Dec hard] it=785 71.1min steps=401920 eps=3050 win40=0.95 death40=45.0% ent=1.13 kl=0.0083 EV=0.60 3s/it (collect 2s)
+[MAT-Dec hard] it=790 71.4min steps=404480 eps=3059 win40=0.93 death40=42.7% ent=1.80 kl=0.0172 EV=0.66 3s/it (collect 2s)
+[MAT-Dec hard] it=795 71.7min steps=407040 eps=3067 win40=0.85 death40=51.4% ent=1.15 kl=0.0106 EV=0.66 3s/it (collect 2s)
+[MAT-Dec hard] it=800 72.0min steps=409600 eps=3083 win40=0.75 death40=56.2% ent=1.01 kl=0.0077 EV=0.63 4s/it (collect 2s)
+[MAT-Dec hard] it=805 72.3min steps=412160 eps=3093 win40=0.78 death40=52.2% ent=1.45 kl=0.0081 EV=0.70 4s/it (collect 2s)
+[MAT-Dec hard] it=810 72.6min steps=414720 eps=3107 win40=0.88 death40=41.1% ent=1.41 kl=0.0044 EV=0.68 3s/it (collect 2s)
+[MAT-Dec hard] it=815 72.8min steps=417280 eps=3115 win40=0.93 death40=40.8% ent=1.55 kl=0.0087 EV=0.82 3s/it (collect 2s)
+[MAT-Dec hard] it=820 73.1min steps=419840 eps=3126 win40=0.90 death40=42.9% ent=1.45 kl=0.0094 EV=0.71 4s/it (collect 2s)
+[MAT-Dec hard] it=825 73.5min steps=422400 eps=3138 win40=0.90 death40=42.4% ent=1.25 kl=0.0088 EV=0.69 4s/it (collect 2s)
+[MAT-Dec hard] it=830 73.8min steps=424960 eps=3147 win40=0.88 death40=48.2% ent=1.45 kl=0.0075 EV=0.70 4s/it (collect 2s)
+[MAT-Dec hard] it=835 74.1min steps=427520 eps=3158 win40=0.85 death40=44.2% ent=1.53 kl=0.0049 EV=0.79 4s/it (collect 2s)
+[MAT-Dec hard] it=840 74.4min steps=430080 eps=3172 win40=0.88 death40=44.5% ent=1.13 kl=0.0073 EV=0.68 4s/it (collect 2s)
+MAT-Dec hard: dùng checkpoint vòng 812 (điểm gặp heuristic 1.05)
+MAT-Dec hard elapsed 4464.0 sec / iterations 840 / steps 430080 / final entropy 1.13 / gate at iteration 127
+Total training seconds:  4477.0
+PASS TorchScript interface easy (81, 21)
+PASS TorchScript interface hard (81, 21)
+SIM DONE wall 4488s
+pfsp_curr_o0 {'hard|random': 1.0, 'hard|aggr@0.5': 0.983, 'hard|aggr@0.2': 0.95, 'hard|aggr@0.1': 0.852, 'hard|teacher': 0.902, 'hard|commander': 0.484, 'hard|crescent': 0.93, 'hard|lanchester': 0.792, 'hard|hedgehog': 0.747, 'hard|zoneeco': 0.715, 'hard|base': 0.256}

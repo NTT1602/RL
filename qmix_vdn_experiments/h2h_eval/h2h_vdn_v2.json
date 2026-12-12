@@ -1,0 +1,78 @@
+{
+  "friend_hard": {
+    "overall_win": 0.05,
+    "as_red": {
+      "win": 0.1,
+      "draw": 0.0,
+      "loss": 0.9,
+      "kill": 0.2975,
+      "death": 0.6741,
+      "length": 500.0
+    },
+    "as_blue": {
+      "win": 1.0,
+      "draw": 0.0,
+      "loss": 0.0,
+      "kill": 0.7074,
+      "death": 0.2988,
+      "length": 485.6
+    }
+  },
+  "vdn_hard": {
+    "overall_win": 0.0,
+    "as_red": {
+      "win": 0.0,
+      "draw": 0.0,
+      "loss": 1.0,
+      "kill": 0.4099,
+      "death": 0.9259,
+      "length": 500.0
+    },
+    "as_blue": {
+      "win": 1.0,
+      "draw": 0.0,
+      "loss": 0.0,
+      "kill": 0.9136,
+      "death": 0.4062,
+      "length": 436.6
+    }
+  },
+  "mappo_hard": {
+    "overall_win": 0.35,
+    "as_red": {
+      "win": 0.3,
+      "draw": 0.0,
+      "loss": 0.7,
+      "kill": 0.321,
+      "death": 0.5704,
+      "length": 500.0
+    },
+    "as_blue": {
+      "win": 0.6,
+      "draw": 0.0,
+      "loss": 0.4,
+      "kill": 0.6185,
+      "death": 0.3494,
+      "length": 486.5
+    }
+  },
+  "our_q0": {
+    "overall_win": 0.35,
+    "as_red": {
+      "win": 0.3,
+      "draw": 0.0,
+      "loss": 0.7,
+      "kill": 0.2568,
+      "death": 0.3531,
+      "length": 500.0
+    },
+    "as_blue": {
+      "win": 0.5,
+      "draw": 0.1,
+      "loss": 0.4,
+      "kill": 0.3333,
+      "death": 0.3,
+      "length": 500.0
+    }
+  }
+}

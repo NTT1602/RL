@@ -1,0 +1,42 @@
+battle_zones 1.0.0 | torch 2.15.0+cpu | device cpu 
+random vs random [easy] win  40.0% | draw   0.0% | loss  60.0% | kill   1.0% | death   1.0% | K/D 1.00 | len 500
+random vs random [hard] win  60.0% | draw   0.0% | loss  40.0% | kill   2.7% | death   2.5% | K/D 1.10 | len 500
+Staff base policy: not attached (pending evaluations)
+[MAT-Dec easy] it=1 0.4min steps=512 eps=0 win40=nan death40=nan% ent=2.43 kl=0.0039 EV=-1.00 22s/it (collect 6s)
+[MAT-Dec easy] it=5 1.8min steps=2560 eps=0 win40=nan death40=nan% ent=2.17 kl=0.0072 EV=0.00 21s/it (collect 4s)
+[MAT-Dec easy] it=10 3.6min steps=5120 eps=8 win40=1.00 death40=2.3% ent=2.33 kl=0.0107 EV=0.18 21s/it (collect 4s)
+[MAT-Dec easy] it=15 5.3min steps=7680 eps=23 win40=1.00 death40=0.8% ent=1.89 kl=0.0095 EV=0.37 19s/it (collect 4s)
+[MAT-Dec easy] it=20 7.1min steps=10240 eps=39 win40=1.00 death40=0.5% ent=1.62 kl=0.0079 EV=0.80 21s/it (collect 5s)
+[MAT-Dec easy] it=25 8.8min steps=12800 eps=52 win40=1.00 death40=0.0% ent=1.74 kl=0.0068 EV=0.82 22s/it (collect 4s)
+[MAT-Dec easy] it=30 10.6min steps=15360 eps=56 win40=1.00 death40=0.0% ent=1.84 kl=0.0058 EV=0.84 21s/it (collect 4s)
+[MAT-Dec easy] it=35 12.4min steps=17920 eps=67 win40=1.00 death40=0.0% ent=1.80 kl=0.0038 EV=0.86 21s/it (collect 5s)
+[MAT-Dec easy] it=40 14.2min steps=20480 eps=74 win40=1.00 death40=0.0% ent=1.67 kl=0.0029 EV=0.84 22s/it (collect 5s)
+MAT-Dec easy elapsed 893.3 sec / iterations 42 / steps 21504 / final entropy 1.65
+[MAT-Dec hard] it=1 0.4min steps=512 eps=0 win40=nan death40=nan% ent=2.42 kl=0.0031 EV=-1.81 22s/it (collect 5s)
+[MAT-Dec hard] it=5 1.8min steps=2560 eps=0 win40=nan death40=nan% ent=2.08 kl=0.0072 EV=0.00 21s/it (collect 5s)
+[MAT-Dec hard] it=10 3.6min steps=5120 eps=8 win40=1.00 death40=1.7% ent=2.38 kl=0.0095 EV=0.12 23s/it (collect 4s)
+[MAT-Dec hard] it=15 5.3min steps=7680 eps=20 win40=1.00 death40=1.0% ent=1.80 kl=0.0079 EV=0.56 21s/it (collect 4s)
+[MAT-Dec hard] it=20 7.0min steps=10240 eps=32 win40=1.00 death40=0.6% ent=1.56 kl=0.0080 EV=0.70 21s/it (collect 4s)
+[MAT-Dec hard] it=25 8.7min steps=12800 eps=37 win40=1.00 death40=0.6% ent=1.85 kl=0.0070 EV=0.86 21s/it (collect 4s)
+[MAT-Dec hard] it=30 10.5min steps=15360 eps=44 win40=1.00 death40=0.3% ent=1.85 kl=0.0061 EV=0.80 21s/it (collect 4s)
+[MAT-Dec hard] it=35 12.3min steps=17920 eps=48 win40=1.00 death40=0.2% ent=1.99 kl=0.0065 EV=0.60 21s/it (collect 4s)
+[MAT-Dec hard] it=40 14.2min steps=20480 eps=58 win40=1.00 death40=0.1% ent=1.91 kl=0.0039 EV=0.85 22s/it (collect 4s)
+[MAT-Dec hard] it=45 15.9min steps=23040 eps=67 win40=1.00 death40=0.0% ent=1.78 kl=0.0025 EV=0.84 21s/it (collect 4s)
+[MAT-Dec hard] it=50 17.7min steps=25600 eps=79 win40=1.00 death40=0.0% ent=1.68 kl=0.0076 EV=0.79 21s/it (collect 4s)
+[MAT-Dec hard] it=55 19.5min steps=28160 eps=86 win40=1.00 death40=0.0% ent=1.72 kl=0.0068 EV=0.83 22s/it (collect 5s)
+[MAT-Dec hard] it=60 21.3min steps=30720 eps=94 win40=1.00 death40=0.0% ent=1.86 kl=0.0062 EV=0.86 21s/it (collect 4s)
+[MAT-Dec hard] it=65 22.9min steps=33280 eps=102 win40=1.00 death40=0.0% ent=1.82 kl=0.0071 EV=0.86 21s/it (collect 4s)
+[MAT-Dec hard] it=70 24.7min steps=35840 eps=105 win40=1.00 death40=0.0% ent=1.91 kl=0.0047 EV=0.77 21s/it (collect 4s)
+[MAT-Dec hard] it=75 26.5min steps=38400 eps=115 win40=1.00 death40=0.0% ent=1.89 kl=0.0080 EV=0.85 21s/it (collect 4s)
+[MAT-Dec hard] it=80 28.2min steps=40960 eps=123 win40=1.00 death40=0.0% ent=1.67 kl=0.0058 EV=0.86 21s/it (collect 4s)
+[MAT-Dec hard] it=85 30.0min steps=43520 eps=132 win40=1.00 death40=0.0% ent=1.71 kl=0.0056 EV=0.83 22s/it (collect 4s)
+[MAT-Dec hard] it=90 31.8min steps=46080 eps=149 win40=1.00 death40=0.0% ent=1.68 kl=0.0068 EV=0.84 21s/it (collect 4s)
+[MAT-Dec hard] it=95 33.6min steps=48640 eps=161 win40=1.00 death40=0.0% ent=1.75 kl=0.0094 EV=0.85 21s/it (collect 4s)
+[MAT-Dec hard] it=100 35.4min steps=51200 eps=181 win40=1.00 death40=0.0% ent=1.71 kl=0.0073 EV=0.82 22s/it (collect 4s)
+[MAT-Dec hard] it=105 37.3min steps=53760 eps=220 win40=1.00 death40=0.1% ent=0.92 kl=0.0066 EV=0.79 23s/it (collect 4s)
+[MAT-Dec hard] it=110 39.1min steps=56320 eps=274 win40=1.00 death40=0.0% ent=0.60 kl=0.0061 EV=0.73 20s/it (collect 3s)
+MAT-Dec hard elapsed 2382.7 sec / iterations 112 / steps 57344 / final entropy 0.69
+Total training seconds:  3276.1
+PASS TorchScript interface easy (81, 21)
+PASS TorchScript interface hard (81, 21)
+TRAIN EXIT 0

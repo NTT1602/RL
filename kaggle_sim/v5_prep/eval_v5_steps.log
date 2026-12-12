@@ -1,0 +1,14 @@
+
+[v5_bastion_o0] best_S=it750, best_kag750=it750 (2023.9s)
+  final_T1      H7=0.754 | hh win=0.00 len=500.0 | rnd len=174.3 | base(rep) win=1.00 len=500.0 (0.919)
+  stepS_T1      H7=0.811 | hh win=0.00 len=500.0 | rnd len=170.9 | base(rep) win=0.90 len=500.0 (0.854)
+  stepS_T07     H7=0.821 | hh win=0.00 len=500.0 | rnd len=189.2 | base(rep) win=0.95 len=500.0 (0.891)
+  stepS_argmax  H7=0.824 | hh win=0.15 len=500.0 | rnd len=254.4 | base(rep) win=0.90 len=500.0 (0.852)
+  kag750_T1     H7=0.811 | hh win=0.00 len=500.0 | rnd len=170.9 | base(rep) win=0.90 len=500.0 (0.854)
+
+[v5_bastion+adv0.05_o0] best_S=it810, best_kag750=it750 (1728.2s)
+  final_T1      H7=0.723 | hh win=0.00 len=499.0 | rnd len=162.5 | base(rep) win=0.85 len=500.0 (0.805)
+  stepS_T1      H7=0.804 | hh win=0.00 len=390.0 | rnd len=197.9 | base(rep) win=0.95 len=500.0 (0.867)
+  stepS_T07     H7=0.801 | hh win=0.00 len=379.6 | rnd len=182.8 | base(rep) win=0.90 len=500.0 (0.866)
+  stepS_argmax  H7=0.808 | hh win=0.05 len=492.6 | rnd len=182.8 | base(rep) win=0.35 len=500.0 (0.581)
+  kag750_T1     H7=0.760 | hh win=0.00 len=435.9 | rnd len=169.1 | base(rep) win=0.85 len=500.0 (0.825)

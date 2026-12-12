@@ -1,0 +1,32 @@
+{
+  "sp70_qmix": {
+    "v4_qmix": 1.0,
+    "vdn_exp1": 0.0,
+    "lethal_0953": 1.0,
+    "q0_base": 1.0
+  },
+  "v4_qmix": {
+    "sp70_qmix": 0.0,
+    "vdn_exp1": 0.0,
+    "lethal_0953": 0.5833,
+    "q0_base": 1.0
+  },
+  "vdn_exp1": {
+    "sp70_qmix": 1.0,
+    "v4_qmix": 1.0,
+    "lethal_0953": 1.0,
+    "q0_base": 1.0
+  },
+  "lethal_0953": {
+    "sp70_qmix": 0.0,
+    "v4_qmix": 0.4167,
+    "vdn_exp1": 0.0,
+    "q0_base": 1.0
+  },
+  "q0_base": {
+    "sp70_qmix": 0.0,
+    "v4_qmix": 0.0,
+    "vdn_exp1": 0.0,
+    "lethal_0953": 0.0
+  }
+}

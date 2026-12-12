@@ -1,0 +1,44 @@
+evaluating 48 runs
+concurrent.futures.process._RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/concurrent/futures/process.py", line 261, in _process_worker
+    r = call_item.fn(*call_item.args, **call_item.kwargs)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/process.py", line 210, in _process_chunk
+    return [fn(*args) for args in chunk]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/process.py", line 210, in <listcomp>
+    return [fn(*args) for args in chunk]
+            ^^^^^^^^^
+  File "/t/rl_ablation/eval_ladders.py", line 60, in evaluate_run
+    opp = L.build_policy(spec, seed=SEED0 + 7)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/t/work/bz_league.py", line 959, in build_policy
+    key = (path, os.path.getmtime(path), str(device))
+                 ^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen genericpath>", line 55, in getmtime
+FileNotFoundError: [Errno 2] No such file or directory: '/t/policies/base_policy_hard.pt'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/t/matdec_tricks/../rl_ablation/eval_ladders.py", line 84, in <module>
+    main(sys.argv[1])
+  File "/t/matdec_tricks/../rl_ablation/eval_ladders.py", line 79, in main
+    for name, terms in ex.map(evaluate_run, todo, [episodes] * len(todo)):
+  File "/usr/local/lib/python3.11/concurrent/futures/process.py", line 620, in _chain_from_iterable_of_lists
+    for element in iterable:
+  File "/usr/local/lib/python3.11/concurrent/futures/_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+FileNotFoundError: [Errno 2] No such file or directory: '/t/policies/base_policy_hard.pt'

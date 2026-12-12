@@ -1,0 +1,107 @@
+2026-12-04 13:34:38 44 training runs to do
+2026-12-04 13:34:38 started baseline_s1
+2026-12-04 13:34:38 started critic_every8_s1
+2026-12-04 13:34:38 started small_critic_s1
+2026-12-04 13:54:38 finished baseline_s1 (exit 0)
+2026-12-04 13:54:38 finished critic_every8_s1 (exit 0)
+2026-12-04 13:54:38 finished small_critic_s1 (exit 0)
+2026-12-04 13:54:38 started epochs2_s1
+2026-12-04 13:54:38 started valuenorm_slow_s1
+2026-12-04 13:54:38 started team_mix1_s1
+2026-12-04 14:14:18 finished valuenorm_slow_s1 (exit 0)
+2026-12-04 14:14:18 started time_x2_s1
+2026-12-04 14:14:28 finished team_mix1_s1 (exit 0)
+2026-12-04 14:14:28 started mixed_opp_s1
+2026-12-04 14:14:38 finished epochs2_s1 (exit 0)
+2026-12-04 14:14:38 started anchored_self_play_s1
+2026-12-04 14:34:18 finished time_x2_s1 (exit 0)
+2026-12-04 14:34:18 finished mixed_opp_s1 (exit 0)
+2026-12-04 14:34:18 finished anchored_self_play_s1 (exit 0)
+2026-12-04 14:34:18 started curriculum_fast_s1
+2026-12-04 14:34:18 started lam_0.9_s1
+2026-12-04 14:34:18 started baseline_s2
+2026-12-04 14:50:23 PAUSED by user request (no new runs); running ones finish
+2026-12-04 16:59:03 32 training runs to do
+2026-12-04 16:59:03 started critic_every8_s2
+2026-12-04 16:59:03 started small_critic_s2
+2026-12-04 16:59:03 started epochs2_s2
+2026-12-04 17:19:03 finished critic_every8_s2 (exit 0)
+2026-12-04 17:19:03 finished small_critic_s2 (exit 0)
+2026-12-04 17:19:03 finished epochs2_s2 (exit 0)
+2026-12-04 17:19:03 started valuenorm_slow_s2
+2026-12-04 17:19:03 started team_mix1_s2
+2026-12-04 17:19:03 started time_x2_s2
+2026-12-04 17:38:43 finished time_x2_s2 (exit 0)
+2026-12-04 17:38:43 started mixed_opp_s2
+2026-12-04 17:38:53 finished valuenorm_slow_s2 (exit 0)
+2026-12-04 17:38:53 finished team_mix1_s2 (exit 0)
+2026-12-04 17:38:53 started anchored_self_play_s2
+2026-12-04 17:38:53 started curriculum_fast_s2
+2026-12-04 17:58:33 finished mixed_opp_s2 (exit 0)
+2026-12-04 17:58:33 finished anchored_self_play_s2 (exit 0)
+2026-12-04 17:58:33 started lam_0.9_s2
+2026-12-04 17:58:33 started baseline_s3
+2026-12-04 17:58:43 finished curriculum_fast_s2 (exit 0)
+2026-12-04 17:58:43 started critic_every8_s3
+2026-12-04 18:18:23 finished baseline_s3 (exit 0)
+2026-12-04 18:18:23 started small_critic_s3
+2026-12-04 18:18:33 finished lam_0.9_s2 (exit 0)
+2026-12-04 18:18:33 started epochs2_s3
+2026-12-04 18:18:43 finished critic_every8_s3 (exit 0)
+2026-12-04 18:18:43 started valuenorm_slow_s3
+2026-12-04 18:38:13 finished small_critic_s3 (exit 0)
+2026-12-04 18:38:13 started team_mix1_s3
+2026-12-04 18:38:23 finished epochs2_s3 (exit 0)
+2026-12-04 18:38:23 started time_x2_s3
+2026-12-04 18:38:33 finished valuenorm_slow_s3 (exit 0)
+2026-12-04 18:38:33 started mixed_opp_s3
+2026-12-04 18:58:23 finished team_mix1_s3 (exit 0)
+2026-12-04 18:58:23 finished time_x2_s3 (exit 0)
+2026-12-04 18:58:23 finished mixed_opp_s3 (exit 0)
+2026-12-04 18:58:23 started anchored_self_play_s3
+2026-12-04 18:58:23 started curriculum_fast_s3
+2026-12-04 18:58:23 started lam_0.9_s3
+2026-12-04 19:18:13 finished anchored_self_play_s3 (exit 0)
+2026-12-04 19:18:13 finished curriculum_fast_s3 (exit 0)
+2026-12-04 19:18:13 finished lam_0.9_s3 (exit 0)
+2026-12-04 19:18:13 started baseline_s4
+2026-12-04 19:18:13 started critic_every8_s4
+2026-12-04 19:18:13 started small_critic_s4
+2026-12-04 19:38:03 finished baseline_s4 (exit 0)
+2026-12-04 19:38:03 finished critic_every8_s4 (exit 0)
+2026-12-04 19:38:03 finished small_critic_s4 (exit 0)
+2026-12-04 19:38:03 started epochs2_s4
+2026-12-04 19:38:03 started valuenorm_slow_s4
+2026-12-04 19:38:03 started team_mix1_s4
+2026-12-04 19:57:53 finished epochs2_s4 (exit 0)
+2026-12-04 19:57:53 finished valuenorm_slow_s4 (exit 0)
+2026-12-04 19:57:53 started time_x2_s4
+2026-12-04 19:57:53 started mixed_opp_s4
+2026-12-04 19:58:03 finished team_mix1_s4 (exit 0)
+2026-12-04 19:58:03 started anchored_self_play_s4
+2026-12-04 20:17:43 finished time_x2_s4 (exit 0)
+2026-12-04 20:17:43 started curriculum_fast_s4
+2026-12-04 20:17:53 finished mixed_opp_s4 (exit 0)
+2026-12-04 20:17:53 started lam_0.9_s4
+2026-12-04 20:18:03 finished anchored_self_play_s4 (exit 0)
+2026-12-04 20:37:43 finished curriculum_fast_s4 (exit 0)
+2026-12-04 20:37:43 finished lam_0.9_s4 (exit 0)
+2026-12-04 20:37:43 evaluating
+2026-12-04 22:00:24 evaluation done
+2026-12-04 22:00:28 stage 2: combo of ['small_critic']
+2026-12-04 22:00:28 6 training runs to do
+2026-12-04 22:00:28 started combo_s1
+2026-12-04 22:00:28 started combo_s2
+2026-12-04 22:00:28 started combo_s3
+2026-12-04 22:20:18 finished combo_s1 (exit 0)
+2026-12-04 22:20:18 started combo_s4
+2026-12-04 22:20:28 finished combo_s2 (exit 0)
+2026-12-04 22:20:28 finished combo_s3 (exit 0)
+2026-12-04 22:20:28 started combo_s5
+2026-12-04 22:20:28 started combo_s6
+2026-12-04 22:39:58 finished combo_s4 (exit 0)
+2026-12-04 22:40:08 finished combo_s5 (exit 0)
+2026-12-04 22:40:18 finished combo_s6 (exit 0)
+2026-12-04 22:40:18 evaluating
+2026-12-04 22:52:25 evaluation done
+2026-12-04 22:52:27 ALL DONE

@@ -1,0 +1,220 @@
+{
+  "variant": "q0_base",
+  "seed_off": 0,
+  "seed": 456,
+  "env_steps": 316000,
+  "updates": 19548,
+  "episodes": 1158,
+  "gate_step": 16000,
+  "elapsed_min": 84.02,
+  "best_online_val": 0.9498,
+  "best_target_val": 0.9405,
+  "val_log": [
+    {
+      "env_steps": 120000,
+      "minutes": 31.67,
+      "online_score": 0.3353,
+      "online_terms": {
+        "aggr@0.1": 0.731,
+        "cmd@0.0": 0.182,
+        "cresc@0.0": 0.282,
+        "lanch@0.0": 0.182,
+        "bast@0.0": 0.927
+      },
+      "target_score": 0.3934,
+      "target_terms": {
+        "aggr@0.1": 0.95,
+        "cmd@0.0": 0.075,
+        "cresc@0.0": 0.919,
+        "lanch@0.0": 0.173,
+        "bast@0.0": 0.952
+      }
+    },
+    {
+      "env_steps": 165000,
+      "minutes": 44.69,
+      "online_score": 0.3967,
+      "online_terms": {
+        "aggr@0.1": 0.948,
+        "cmd@0.0": 0.172,
+        "cresc@0.0": 0.165,
+        "lanch@0.0": 0.707,
+        "bast@0.0": 0.925
+      },
+      "target_score": 0.6196,
+      "target_terms": {
+        "aggr@0.1": 0.946,
+        "cmd@0.0": 0.333,
+        "cresc@0.0": 0.598,
+        "lanch@0.0": 0.92,
+        "bast@0.0": 0.931
+      }
+    },
+    {
+      "env_steps": 210000,
+      "minutes": 56.94,
+      "online_score": 0.88,
+      "online_terms": {
+        "aggr@0.1": 0.964,
+        "cmd@0.0": 0.877,
+        "cresc@0.0": 0.815,
+        "lanch@0.0": 0.94,
+        "bast@0.0": 0.943
+      },
+      "target_score": 0.9036,
+      "target_terms": {
+        "aggr@0.1": 0.97,
+        "cmd@0.0": 0.937,
+        "cresc@0.0": 0.822,
+        "lanch@0.0": 0.944,
+        "bast@0.0": 0.944
+      }
+    },
+    {
+      "env_steps": 240000,
+      "minutes": 64.72,
+      "online_score": 0.6286,
+      "online_terms": {
+        "aggr@0.1": 0.951,
+        "cmd@0.0": 0.388,
+        "cresc@0.0": 0.6,
+        "lanch@0.0": 0.815,
+        "bast@0.0": 0.94
+      },
+      "target_score": 0.7875,
+      "target_terms": {
+        "aggr@0.1": 0.952,
+        "cmd@0.0": 0.604,
+        "cresc@0.0": 0.82,
+        "lanch@0.0": 0.928,
+        "bast@0.0": 0.942
+      }
+    },
+    {
+      "env_steps": 270000,
+      "minutes": 73.01,
+      "online_score": 0.5098,
+      "online_terms": {
+        "aggr@0.1": 0.826,
+        "cmd@0.0": 0.281,
+        "cresc@0.0": 0.818,
+        "lanch@0.0": 0.388,
+        "bast@0.0": 0.953
+      },
+      "target_score": 0.6657,
+      "target_terms": {
+        "aggr@0.1": 0.939,
+        "cmd@0.0": 0.493,
+        "cresc@0.0": 0.605,
+        "lanch@0.0": 0.813,
+        "bast@0.0": 0.956
+      }
+    },
+    {
+      "env_steps": 300000,
+      "minutes": 79.66,
+      "online_score": 0.9059,
+      "online_terms": {
+        "aggr@0.1": 0.959,
+        "cmd@0.0": 0.936,
+        "cresc@0.0": 0.828,
+        "lanch@0.0": 0.95,
+        "bast@0.0": 0.954
+      },
+      "target_score": 0.9405,
+      "target_terms": {
+        "aggr@0.1": 0.964,
+        "cmd@0.0": 0.935,
+        "cresc@0.0": 0.932,
+        "lanch@0.0": 0.948,
+        "bast@0.0": 0.952
+      }
+    },
+    {
+      "env_steps": 316000,
+      "minutes": 84.02,
+      "online_score": 0.9498,
+      "online_terms": {
+        "aggr@0.1": 0.976,
+        "cmd@0.0": 0.944,
+        "cresc@0.0": 0.944,
+        "lanch@0.0": 0.959,
+        "bast@0.0": 0.95
+      },
+      "target_score": 0.9442,
+      "target_terms": {
+        "aggr@0.1": 0.969,
+        "cmd@0.0": 0.937,
+        "cresc@0.0": 0.938,
+        "lanch@0.0": 0.954,
+        "bast@0.0": 0.95
+      },
+      "final": true
+    }
+  ],
+  "cfg": {
+    "target_steps": 316000,
+    "n_envs": 8,
+    "channels": 32,
+    "hidden": 128,
+    "state_grid": 4,
+    "mix_embed_dim": 32,
+    "mix_hyper_hidden": 64,
+    "gamma": 0.98,
+    "n_step": 5,
+    "lr_start": 0.0003,
+    "lr_end": 5e-05,
+    "batch_size": 32,
+    "buffer_size": 20000,
+    "warmup_steps": 3200,
+    "train_every": 4,
+    "updates_per_train": 2,
+    "target_tau": 0.005,
+    "grad_clip": 5.0,
+    "iql_coef": 0.5,
+    "huber_beta": 1.0,
+    "recent_frac": 0.0,
+    "vflip_aug": false,
+    "eps_stage0_start": 0.4,
+    "eps_stage0_end": 0.15,
+    "eps_stage1_start": 0.15,
+    "eps_stage1_end": 0.02,
+    "eps_stage1_decay_frac": 0.7,
+    "gate_min_steps": 16000,
+    "gate_win20": 0.85,
+    "gate_max_death20": 35.0,
+    "gate_fallback_frac": 0.15,
+    "use_self_play": true,
+    "use_zone_opp": true,
+    "rand_share": 0.09,
+    "hold_share": 0.03,
+    "noise_zero_frac": 0.7,
+    "cresc_start_frac": 0.2,
+    "pfsp_power": 1.5,
+    "aggr_weight": 1.0,
+    "zone_weight": 1.0,
+    "cmd_weight": 1.5,
+    "bast_weight": 1.25,
+    "cresc_weight": 1.0,
+    "lanch_weight": 1.0,
+    "sp_weight": 0.55,
+    "aggr_zero_noise": false,
+    "approach_coef": 0.05,
+    "approach_end": null,
+    "team_mix": 0.5,
+    "time_coef": 0.005,
+    "etax_coef": 0.012,
+    "win_bonus": 0.5,
+    "red_zone_penalty": -0.02,
+    "green_heal_bonus": 0.02,
+    "snapshot_every_steps": 28000,
+    "val_start_step": 120000,
+    "val_every_steps": 45000,
+    "val_late_steps": 30000,
+    "val_episodes_per_opp": 8,
+    "val_n_envs": 4,
+    "val_seed": 41000000,
+    "val_margin": 0.005,
+    "print_every_eps": 25
+  }
+}

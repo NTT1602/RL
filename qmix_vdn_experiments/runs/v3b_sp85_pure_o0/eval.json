@@ -1,0 +1,475 @@
+{
+  "n_eps": 20,
+  "h2h_eps": 10,
+  "elapsed_sec": 1968.7,
+  "summary": {
+    "best_online": {
+      "H7": 0.6267,
+      "rand_len": 468.4,
+      "rand_win": 1.0,
+      "cmd": 0.3144,
+      "cresc": 0.7113,
+      "lanch": 0.733,
+      "hedg": 0.228,
+      "hedg_len": 455.8,
+      "zone": 0.8025,
+      "base_win_RO": 1.0,
+      "base_death_RO": 0.116,
+      "base_len_RO": 419.6
+    },
+    "best_target": {
+      "H7": 0.8434,
+      "rand_len": 102.0,
+      "rand_win": 1.0,
+      "cmd": 0.708,
+      "cresc": 0.849,
+      "lanch": 0.9375,
+      "hedg": 0.712,
+      "hedg_len": 486.4,
+      "zone": 0.9433,
+      "base_win_RO": 1.0,
+      "base_death_RO": 0.2019,
+      "base_len_RO": 201.9
+    },
+    "best_target_soft": {
+      "H7": 0.7638,
+      "rand_len": 306.9,
+      "rand_win": 1.0,
+      "cmd": 0.6658,
+      "cresc": 0.4524,
+      "lanch": 0.8966,
+      "hedg": 0.5597,
+      "hedg_len": 489.3,
+      "zone": 0.9356,
+      "base_win_RO": 1.0,
+      "base_death_RO": 0.2574,
+      "base_len_RO": 215.8
+    }
+  },
+  "h2h_summary": {
+    "best_online": {
+      "mappo_hard": {
+        "overall_win": 0.0,
+        "as_red_win": 0.0,
+        "as_blue_win": 0.0,
+        "len": 493.4
+      },
+      "vdn_hard": {
+        "overall_win": 0.0,
+        "as_red_win": 0.0,
+        "as_blue_win": 0.0,
+        "len": 432.4
+      },
+      "friend_hard": {
+        "overall_win": 0.05,
+        "as_red_win": 0.0,
+        "as_blue_win": 0.1,
+        "len": 500.0
+      }
+    },
+    "best_target": {
+      "mappo_hard": {
+        "overall_win": 0.05,
+        "as_red_win": 0.0,
+        "as_blue_win": 0.1,
+        "len": 500.0
+      },
+      "vdn_hard": {
+        "overall_win": 0.0,
+        "as_red_win": 0.0,
+        "as_blue_win": 0.0,
+        "len": 497.5
+      },
+      "friend_hard": {
+        "overall_win": 0.0,
+        "as_red_win": 0.0,
+        "as_blue_win": 0.0,
+        "len": 500.0
+      }
+    },
+    "best_target_soft": {
+      "mappo_hard": {
+        "overall_win": 0.0,
+        "as_red_win": 0.0,
+        "as_blue_win": 0.0,
+        "len": 478.6
+      },
+      "vdn_hard": {
+        "overall_win": 0.0,
+        "as_red_win": 0.0,
+        "as_blue_win": 0.0,
+        "len": 468.4
+      },
+      "friend_hard": {
+        "overall_win": 0.0,
+        "as_red_win": 0.0,
+        "as_blue_win": 0.0,
+        "len": 500.0
+      }
+    }
+  },
+  "rows": {
+    "best_online|random": {
+      "term": 0.9822,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.8222,
+      "death": 0.0,
+      "length": 468.4
+    },
+    "best_online|aggr@0.1": {
+      "term": 0.8875,
+      "win": 0.95,
+      "draw": 0.0,
+      "kill": 0.984,
+      "death": 0.7086,
+      "length": 269.7
+    },
+    "best_online|teacher": {
+      "term": 0.7103,
+      "win": 0.75,
+      "draw": 0.0,
+      "kill": 0.8648,
+      "death": 0.7617,
+      "length": 348.5
+    },
+    "best_online|commander": {
+      "term": 0.3144,
+      "win": 0.3,
+      "draw": 0.0,
+      "kill": 0.6778,
+      "death": 0.934,
+      "length": 368.2
+    },
+    "best_online|crescent": {
+      "term": 0.7113,
+      "win": 0.75,
+      "draw": 0.0,
+      "kill": 0.9204,
+      "death": 0.8074,
+      "length": 310.8
+    },
+    "best_online|lanchester": {
+      "term": 0.733,
+      "win": 0.75,
+      "draw": 0.05,
+      "kill": 0.9247,
+      "death": 0.7951,
+      "length": 420.8
+    },
+    "best_online|hedgehog": {
+      "term": 0.228,
+      "win": 0.2,
+      "draw": 0.0,
+      "kill": 0.5981,
+      "death": 0.9179,
+      "length": 455.8
+    },
+    "best_online|zoneeco": {
+      "term": 0.8025,
+      "win": 0.85,
+      "draw": 0.0,
+      "kill": 0.9481,
+      "death": 0.7228,
+      "length": 333.0
+    },
+    "best_online|base": {
+      "term": 0.967,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.7858,
+      "death": 0.116,
+      "length": 419.6
+    },
+    "best_target|random": {
+      "term": 1.0,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 1.0,
+      "death": 0.0,
+      "length": 102.0
+    },
+    "best_target|aggr@0.1": {
+      "term": 0.9428,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 1.0,
+      "death": 0.5722,
+      "length": 158.3
+    },
+    "best_target|teacher": {
+      "term": 0.8113,
+      "win": 0.85,
+      "draw": 0.0,
+      "kill": 0.9253,
+      "death": 0.6123,
+      "length": 255.4
+    },
+    "best_target|commander": {
+      "term": 0.708,
+      "win": 0.75,
+      "draw": 0.0,
+      "kill": 0.9099,
+      "death": 0.8296,
+      "length": 358.8
+    },
+    "best_target|crescent": {
+      "term": 0.849,
+      "win": 0.9,
+      "draw": 0.0,
+      "kill": 0.9877,
+      "death": 0.6981,
+      "length": 257.3
+    },
+    "best_target|lanchester": {
+      "term": 0.9375,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.9969,
+      "death": 0.6222,
+      "length": 268.7
+    },
+    "best_target|hedgehog": {
+      "term": 0.712,
+      "win": 0.75,
+      "draw": 0.0,
+      "kill": 0.8556,
+      "death": 0.7352,
+      "length": 486.4
+    },
+    "best_target|zoneeco": {
+      "term": 0.9433,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.9938,
+      "death": 0.5605,
+      "length": 238.4
+    },
+    "best_target|base": {
+      "term": 0.9798,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 1.0,
+      "death": 0.2019,
+      "length": 201.9
+    },
+    "best_target_soft|random": {
+      "term": 0.9996,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.9963,
+      "death": 0.0,
+      "length": 306.9
+    },
+    "best_target_soft|aggr@0.1": {
+      "term": 0.9374,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.9969,
+      "death": 0.6228,
+      "length": 211.0
+    },
+    "best_target_soft|teacher": {
+      "term": 0.8988,
+      "win": 0.95,
+      "draw": 0.0,
+      "kill": 0.9698,
+      "death": 0.5815,
+      "length": 273.8
+    },
+    "best_target_soft|commander": {
+      "term": 0.6658,
+      "win": 0.7,
+      "draw": 0.0,
+      "kill": 0.8525,
+      "death": 0.7944,
+      "length": 369.1
+    },
+    "best_target_soft|crescent": {
+      "term": 0.4524,
+      "win": 0.45,
+      "draw": 0.0,
+      "kill": 0.7889,
+      "death": 0.8648,
+      "length": 393.4
+    },
+    "best_target_soft|lanchester": {
+      "term": 0.8966,
+      "win": 0.95,
+      "draw": 0.0,
+      "kill": 0.9691,
+      "death": 0.6031,
+      "length": 287.2
+    },
+    "best_target_soft|hedgehog": {
+      "term": 0.5597,
+      "win": 0.55,
+      "draw": 0.05,
+      "kill": 0.7648,
+      "death": 0.7679,
+      "length": 489.3
+    },
+    "best_target_soft|zoneeco": {
+      "term": 0.9356,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.9944,
+      "death": 0.6389,
+      "length": 277.6
+    },
+    "best_target_soft|base": {
+      "term": 0.9743,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 1.0,
+      "death": 0.2574,
+      "length": 215.8
+    }
+  },
+  "h2h_rows": {
+    "best_online|as_red_vs_mappo_hard": {
+      "term": 0.0405,
+      "win": 0.0,
+      "draw": 0.0,
+      "kill": 0.3321,
+      "death": 0.9272,
+      "length": 486.8
+    },
+    "best_online|as_blue_vs_mappo_hard": {
+      "term": 0.9548,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.916,
+      "death": 0.3679,
+      "length": 500.0
+    },
+    "best_online|as_red_vs_vdn_hard": {
+      "term": 0.0481,
+      "win": 0.0,
+      "draw": 0.0,
+      "kill": 0.4617,
+      "death": 0.9802,
+      "length": 428.4
+    },
+    "best_online|as_blue_vs_vdn_hard": {
+      "term": 0.9562,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.9778,
+      "death": 0.416,
+      "length": 436.5
+    },
+    "best_online|as_red_vs_friend_hard": {
+      "term": 0.0668,
+      "win": 0.0,
+      "draw": 0.0,
+      "kill": 0.2617,
+      "death": 0.5938,
+      "length": 500.0
+    },
+    "best_online|as_blue_vs_friend_hard": {
+      "term": 0.8463,
+      "win": 0.9,
+      "draw": 0.0,
+      "kill": 0.5148,
+      "death": 0.2519,
+      "length": 500.0
+    },
+    "best_target|as_red_vs_mappo_hard": {
+      "term": 0.0709,
+      "win": 0.0,
+      "draw": 0.0,
+      "kill": 0.2358,
+      "death": 0.5272,
+      "length": 500.0
+    },
+    "best_target|as_blue_vs_mappo_hard": {
+      "term": 0.8433,
+      "win": 0.9,
+      "draw": 0.0,
+      "kill": 0.5481,
+      "death": 0.3148,
+      "length": 500.0
+    },
+    "best_target|as_red_vs_vdn_hard": {
+      "term": 0.0496,
+      "win": 0.0,
+      "draw": 0.0,
+      "kill": 0.2111,
+      "death": 0.7148,
+      "length": 500.0
+    },
+    "best_target|as_blue_vs_vdn_hard": {
+      "term": 0.9621,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.8309,
+      "death": 0.2099,
+      "length": 495.0
+    },
+    "best_target|as_red_vs_friend_hard": {
+      "term": 0.0667,
+      "win": 0.0,
+      "draw": 0.0,
+      "kill": 0.2568,
+      "death": 0.5901,
+      "length": 500.0
+    },
+    "best_target|as_blue_vs_friend_hard": {
+      "term": 0.946,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.6963,
+      "death": 0.2358,
+      "length": 500.0
+    },
+    "best_target_soft|as_red_vs_mappo_hard": {
+      "term": 0.0469,
+      "win": 0.0,
+      "draw": 0.0,
+      "kill": 0.2802,
+      "death": 0.8111,
+      "length": 482.8
+    },
+    "best_target_soft|as_blue_vs_mappo_hard": {
+      "term": 0.9551,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.7963,
+      "death": 0.2457,
+      "length": 474.3
+    },
+    "best_target_soft|as_red_vs_vdn_hard": {
+      "term": 0.0327,
+      "win": 0.0,
+      "draw": 0.0,
+      "kill": 0.2309,
+      "death": 0.9037,
+      "length": 468.1
+    },
+    "best_target_soft|as_blue_vs_vdn_hard": {
+      "term": 0.9658,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.8691,
+      "death": 0.2111,
+      "length": 468.6
+    },
+    "best_target_soft|as_red_vs_friend_hard": {
+      "term": 0.0447,
+      "win": 0.0,
+      "draw": 0.0,
+      "kill": 0.2259,
+      "death": 0.779,
+      "length": 500.0
+    },
+    "best_target_soft|as_blue_vs_friend_hard": {
+      "term": 0.9394,
+      "win": 1.0,
+      "draw": 0.0,
+      "kill": 0.6235,
+      "death": 0.2296,
+      "length": 500.0
+    }
+  }
+}

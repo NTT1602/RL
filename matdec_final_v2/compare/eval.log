@@ -1,0 +1,13 @@
+random       v1 1.000  v2 1.000
+aggr@0.5     v1 0.962  v2 0.960
+aggr@0.2     v1 0.921  v2 0.880
+aggr@0.1     v1 0.832  v2 0.502
+teacher      v1 0.545  v2 0.501
+commander    v1 0.071  v2 0.071
+crescent     v1 0.067  v2 0.063
+lanchester   v1 0.071  v2 0.072
+hedgehog     v1 0.071  v2 0.072
+zoneeco      v1 0.119  v2 0.099
+base         v1 0.881  v2 0.917
+EVAL EXIT 0
+ALL DONE

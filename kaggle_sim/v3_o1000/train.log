@@ -1,0 +1,188 @@
+VARIANT v3 SEED_OFF 1000
+ITER_BUDGET {'easy': 1, 'hard': 840}
+battle_zones 1.0.0 | torch 2.14.1+cu130 | device cuda NVIDIA GeForce RTX 3050 Laptop GPU
+random vs random [easy] win  40.0% | draw   0.0% | loss  60.0% | kill   1.0% | death   1.0% | K/D 1.00 | len 500
+random vs random [hard] win  60.0% | draw   0.0% | loss  40.0% | kill   2.7% | death   2.5% | K/D 1.10 | len 500
+Staff base policy: not attached (pending evaluations)
+[MAT-Dec easy] it=1 0.4min steps=1024 eps=0 win40=nan death40=nan% ent=2.43 kl=0.0005 EV=-1.95 | 16.19s/it: chờ dữ liệu 9.23s, cập nhật 6.95s; thu thập 9.22s = env 1.80 + đối thủ 0.13 + actor 6.64 + khác
+MAT-Dec easy: chưa qua bước nhảy pha / chưa đủ ván để chấm -> dùng bản cuối
+MAT-Dec easy elapsed 22.2 sec / iterations 1 / steps 1024 / final entropy 2.43 / gate at iteration None
+[timing easy] 1 vòng | 16.19 s/vòng | chờ dữ liệu 9.23 | cập nhật 6.95 | thu thập 9.22 (env 1.80, đối thủ 0.13, actor 6.64) | => 56 vòng trong 15 phút
+[MAT-Dec hard] it=1 0.2min steps=1024 eps=0 win40=nan death40=nan% ent=2.42 kl=0.0051 EV=-2.50 | 8.65s/it: chờ dữ liệu 3.66s, cập nhật 4.99s; thu thập 3.66s = env 1.82 + đối thủ 0.12 + actor 1.26 + khác
+[MAT-Dec hard] it=5 0.4min steps=3072 eps=0 win40=nan death40=nan% ent=2.35 kl=0.0078 EV=0.00 | 4.76s/it: chờ dữ liệu 0.01s, cập nhật 4.75s; thu thập 3.54s = env 1.61 + đối thủ 0.10 + actor 1.48 + khác
+[MAT-Dec hard] it=10 0.8min steps=5632 eps=8 win40=1.00 death40=1.9% ent=2.40 kl=0.0104 EV=0.03 | 4.14s/it: chờ dữ liệu 0.02s, cập nhật 4.13s; thu thập 3.67s = env 1.78 + đối thủ 0.12 + actor 1.43 + khác
+[MAT-Dec hard] it=15 1.2min steps=8192 eps=16 win40=1.00 death40=2.5% ent=2.16 kl=0.0070 EV=-0.02 | 4.25s/it: chờ dữ liệu 0.01s, cập nhật 4.25s; thu thập 3.33s = env 1.50 + đối thủ 0.10 + actor 1.44 + khác
+[MAT-Dec hard] it=20 1.5min steps=10752 eps=19 win40=1.00 death40=2.2% ent=2.06 kl=0.0077 EV=0.46 | 4.22s/it: chờ dữ liệu 0.01s, cập nhật 4.21s; thu thập 3.36s = env 1.48 + đối thủ 0.11 + actor 1.49 + khác
+[MAT-Dec hard] it=25 1.9min steps=13312 eps=28 win40=1.00 death40=1.7% ent=2.02 kl=0.0088 EV=0.70 | 4.33s/it: chờ dữ liệu 0.01s, cập nhật 4.32s; thu thập 3.51s = env 1.52 + đối thủ 0.10 + actor 1.60 + khác
+[MAT-Dec hard] it=30 2.2min steps=15872 eps=35 win40=1.00 death40=1.4% ent=1.98 kl=0.0049 EV=0.81 | 4.79s/it: chờ dữ liệu 0.01s, cập nhật 4.78s; thu thập 3.46s = env 1.52 + đối thủ 0.11 + actor 1.57 + khác
+[MAT-Dec hard] it=35 2.6min steps=18432 eps=43 win40=1.00 death40=1.0% ent=2.03 kl=0.0086 EV=0.85 | 4.24s/it: chờ dữ liệu 0.01s, cập nhật 4.23s; thu thập 3.51s = env 1.51 + đối thủ 0.11 + actor 1.62 + khác
+[MAT-Dec hard] it=40 3.0min steps=20992 eps=49 win40=1.00 death40=0.7% ent=1.78 kl=0.0093 EV=0.82 | 4.41s/it: chờ dữ liệu 0.01s, cập nhật 4.39s; thu thập 3.57s = env 1.57 + đối thủ 0.11 + actor 1.57 + khác
+[MAT-Dec hard] it=45 3.3min steps=23552 eps=58 win40=1.00 death40=0.2% ent=2.02 kl=0.0076 EV=0.90 | 4.37s/it: chờ dữ liệu 0.01s, cập nhật 4.37s; thu thập 3.53s = env 1.52 + đối thủ 0.11 + actor 1.62 + khác
+[MAT-Dec hard] it=50 3.7min steps=26112 eps=67 win40=1.00 death40=0.0% ent=1.73 kl=0.0124 EV=0.81 | 4.87s/it: chờ dữ liệu 0.01s, cập nhật 4.86s; thu thập 3.62s = env 1.63 + đối thủ 0.13 + actor 1.57 + khác
+[MAT-Dec hard] it=55 4.1min steps=28672 eps=76 win40=1.00 death40=0.0% ent=1.78 kl=0.0101 EV=0.84 | 4.35s/it: chờ dữ liệu 0.01s, cập nhật 4.34s; thu thập 3.43s = env 1.49 + đối thủ 0.10 + actor 1.56 + khác
+[MAT-Dec hard] it=60 4.4min steps=31232 eps=82 win40=1.00 death40=0.0% ent=1.78 kl=0.0091 EV=0.85 | 4.57s/it: chờ dữ liệu 0.01s, cập nhật 4.56s; thu thập 3.58s = env 1.61 + đối thủ 0.10 + actor 1.56 + khác
+[MAT-Dec hard] it=65 4.8min steps=33792 eps=94 win40=1.00 death40=0.0% ent=2.00 kl=0.0079 EV=0.96 | 4.42s/it: chờ dữ liệu 0.01s, cập nhật 4.41s; thu thập 3.46s = env 1.50 + đối thủ 0.11 + actor 1.56 + khác
+[MAT-Dec hard] it=70 5.2min steps=36352 eps=102 win40=1.00 death40=0.0% ent=1.69 kl=0.0090 EV=0.83 | 4.42s/it: chờ dữ liệu 0.01s, cập nhật 4.41s; thu thập 3.56s = env 1.64 + đối thủ 0.10 + actor 1.55 + khác
+[MAT-Dec hard] it=75 5.5min steps=38912 eps=110 win40=1.00 death40=0.0% ent=1.66 kl=0.0106 EV=0.85 | 3.79s/it: chờ dữ liệu 0.01s, cập nhật 3.79s; thu thập 3.30s = env 1.32 + đối thủ 0.09 + actor 1.67 + khác
+[MAT-Dec hard] it=80 5.8min steps=41472 eps=117 win40=1.00 death40=0.0% ent=1.71 kl=0.0107 EV=0.82 | 3.84s/it: chờ dữ liệu 0.01s, cập nhật 3.83s; thu thập 3.35s = env 1.36 + đối thủ 0.10 + actor 1.65 + khác
+[MAT-Dec hard] it=85 6.2min steps=44032 eps=125 win40=1.00 death40=0.0% ent=1.82 kl=0.0114 EV=0.82 | 3.88s/it: chờ dữ liệu 0.01s, cập nhật 3.87s; thu thập 3.26s = env 1.34 + đối thủ 0.10 + actor 1.61 + khác
+[MAT-Dec hard] it=90 6.5min steps=46592 eps=131 win40=1.00 death40=0.0% ent=2.01 kl=0.0104 EV=0.97 | 3.88s/it: chờ dữ liệu 0.01s, cập nhật 3.87s; thu thập 3.27s = env 1.30 + đối thủ 0.09 + actor 1.64 + khác
+[MAT-Dec hard] it=95 6.8min steps=49152 eps=141 win40=1.00 death40=0.0% ent=1.70 kl=0.0076 EV=0.82 | 3.78s/it: chờ dữ liệu 0.01s, cập nhật 3.77s; thu thập 3.22s = env 1.32 + đối thủ 0.09 + actor 1.59 + khác
+[MAT-Dec hard] it=100 7.2min steps=51712 eps=149 win40=1.00 death40=0.0% ent=1.90 kl=0.0113 EV=0.80 | 3.99s/it: chờ dữ liệu 0.01s, cập nhật 3.98s; thu thập 3.42s = env 1.44 + đối thủ 0.10 + actor 1.61 + khác
+[MAT-Dec hard] it=105 7.5min steps=54272 eps=162 win40=1.00 death40=0.0% ent=1.73 kl=0.0185 EV=0.86 | 4.02s/it: chờ dữ liệu 0.01s, cập nhật 4.01s; thu thập 3.36s = env 1.32 + đối thủ 0.09 + actor 1.72 + khác
+[MAT-Dec hard] it=110 7.8min steps=56832 eps=170 win40=1.00 death40=0.0% ent=1.85 kl=0.0093 EV=0.88 | 3.89s/it: chờ dữ liệu 0.01s, cập nhật 3.89s; thu thập 3.24s = env 1.31 + đối thủ 0.08 + actor 1.61 + khác
+[MAT-Dec hard] it=115 8.2min steps=59392 eps=177 win40=1.00 death40=0.0% ent=1.94 kl=0.0069 EV=0.84 | 4.03s/it: chờ dữ liệu 0.01s, cập nhật 4.02s; thu thập 2.97s = env 1.01 + đối thủ 0.06 + actor 1.71 + khác
+[MAT-Dec hard] it=120 8.5min steps=61952 eps=188 win40=1.00 death40=0.0% ent=1.90 kl=0.0121 EV=0.89 | 4.40s/it: chờ dữ liệu 0.02s, cập nhật 4.38s; thu thập 3.52s = env 1.50 + đối thủ 0.11 + actor 1.61 + khác
+[MAT-Dec hard] it=125 8.9min steps=64512 eps=199 win40=1.00 death40=0.0% ent=1.84 kl=0.0138 EV=0.84 | 4.31s/it: chờ dữ liệu 0.01s, cập nhật 4.30s; thu thập 3.47s = env 1.52 + đối thủ 0.10 + actor 1.57 + khác
+[MAT-Dec hard] it=130 9.2min steps=67072 eps=205 win40=1.00 death40=0.0% ent=1.87 kl=0.0074 EV=0.88 | 4.35s/it: chờ dữ liệu 0.01s, cập nhật 4.34s; thu thập 3.50s = env 1.57 + đối thủ 0.12 + actor 1.55 + khác
+[MAT-Dec hard] it=135 9.6min steps=69632 eps=214 win40=1.00 death40=0.0% ent=2.04 kl=0.0116 EV=0.90 | 4.34s/it: chờ dữ liệu 0.01s, cập nhật 4.33s; thu thập 3.47s = env 1.50 + đối thủ 0.10 + actor 1.63 + khác
+[MAT-Dec hard] it=140 9.9min steps=72192 eps=226 win40=1.00 death40=0.0% ent=1.91 kl=0.0193 EV=0.85 | 4.72s/it: chờ dữ liệu 0.01s, cập nhật 4.71s; thu thập 3.38s = env 1.46 + đối thủ 0.10 + actor 1.53 + khác
+[MAT-Dec hard] it=145 10.3min steps=74752 eps=243 win40=1.00 death40=0.0% ent=1.78 kl=0.0193 EV=0.81 | 4.36s/it: chờ dữ liệu 0.01s, cập nhật 4.35s; thu thập 3.52s = env 1.47 + đối thủ 0.11 + actor 1.65 + khác
+[MAT-Dec hard] it=150 10.7min steps=77312 eps=268 win40=1.00 death40=0.0% ent=1.54 kl=0.0154 EV=0.85 | 4.38s/it: chờ dữ liệu 0.01s, cập nhật 4.37s; thu thập 3.53s = env 1.54 + đối thủ 0.11 + actor 1.64 + khác
+[MAT-Dec hard] it=155 11.0min steps=79872 eps=282 win40=1.00 death40=0.0% ent=1.83 kl=0.0180 EV=0.82 | 4.19s/it: chờ dữ liệu 0.01s, cập nhật 4.18s; thu thập 3.59s = env 1.53 + đối thủ 0.10 + actor 1.66 + khác
+[MAT-Dec hard] it=160 11.4min steps=82432 eps=316 win40=1.00 death40=0.0% ent=1.15 kl=0.0124 EV=0.78 | 4.32s/it: chờ dữ liệu 0.01s, cập nhật 4.31s; thu thập 3.45s = env 1.50 + đối thủ 0.10 + actor 1.57 + khác
+[MAT-Dec hard] it=165 11.8min steps=84992 eps=345 win40=1.00 death40=0.0% ent=1.28 kl=0.0115 EV=0.82 | 4.48s/it: chờ dữ liệu 0.01s, cập nhật 4.46s; thu thập 3.84s = env 1.71 + đối thủ 0.10 + actor 1.69 + khác
+[MAT-Dec hard] it=170 12.1min steps=87552 eps=382 win40=1.00 death40=0.0% ent=1.43 kl=0.0170 EV=0.85 | 4.44s/it: chờ dữ liệu 0.01s, cập nhật 4.43s; thu thập 3.55s = env 1.58 + đối thủ 0.11 + actor 1.58 + khác
+[MAT-Dec hard] it=175 12.5min steps=90112 eps=410 win40=1.00 death40=0.0% ent=1.40 kl=0.0182 EV=0.84 | 4.55s/it: chờ dữ liệu 0.01s, cập nhật 4.55s; thu thập 3.77s = env 1.68 + đối thủ 0.09 + actor 1.72 + khác
+[MAT-Dec hard] it=180 12.9min steps=92672 eps=451 win40=1.00 death40=0.0% ent=1.32 kl=0.0228 EV=0.83 | 4.77s/it: chờ dữ liệu 0.01s, cập nhật 4.76s; thu thập 3.18s = env 1.27 + đối thủ 0.08 + actor 1.58 + khác
+[MAT-Dec hard] it=185 13.2min steps=95232 eps=479 win40=1.00 death40=0.0% ent=1.43 kl=0.0145 EV=0.86 | 4.67s/it: chờ dữ liệu 0.01s, cập nhật 4.66s; thu thập 3.31s = env 1.39 + đối thủ 0.09 + actor 1.57 + khác
+[MAT-Dec hard] it=190 13.6min steps=97792 eps=522 win40=1.00 death40=0.0% ent=0.74 kl=0.0184 EV=0.75 | 4.39s/it: chờ dữ liệu 0.02s, cập nhật 4.37s; thu thập 3.45s = env 1.53 + đối thủ 0.09 + actor 1.57 + khác
+[MAT-Dec hard] it=195 13.9min steps=100352 eps=567 win40=1.00 death40=0.0% ent=0.86 kl=0.0238 EV=0.77 | 4.23s/it: chờ dữ liệu 0.01s, cập nhật 4.22s; thu thập 3.42s = env 1.48 + đối thủ 0.08 + actor 1.56 + khác
+[MAT-Dec hard] it=200 14.3min steps=102912 eps=618 win40=1.00 death40=0.0% ent=1.08 kl=0.0203 EV=0.80 | 3.81s/it: chờ dữ liệu 0.01s, cập nhật 3.80s; thu thập 3.16s = env 1.34 + đối thủ 0.08 + actor 1.49 + khác
+[MAT-Dec hard] it=201 14.3min: entropy 0.96 < 1.0 -> thêm đối thủ ['aggr@0.5', 'aggr@0.2']
+[MAT-Dec hard] it=205 14.6min steps=105472 eps=654 win40=1.00 death40=10.7% ent=1.30 kl=0.0632 EV=0.68 | 4.43s/it: chờ dữ liệu 0.02s, cập nhật 4.41s; thu thập 3.90s = env 1.59 + đối thủ 0.47 + actor 1.53 + khác
+[MAT-Dec hard] it=210 15.0min steps=108032 eps=663 win40=1.00 death40=18.3% ent=1.79 kl=0.0263 EV=0.88 | 4.64s/it: chờ dữ liệu 0.01s, cập nhật 4.63s; thu thập 3.66s = env 1.45 + đối thủ 0.55 + actor 1.37 + khác
+[MAT-Dec hard] it=215 15.4min steps=110592 eps=686 win40=1.00 death40=26.1% ent=1.56 kl=0.0236 EV=0.75 | 3.93s/it: chờ dữ liệu 0.01s, cập nhật 3.91s; thu thập 3.67s = env 1.47 + đối thủ 0.48 + actor 1.41 + khác
+[MAT-Dec hard] it=220 15.7min steps=113152 eps=712 win40=1.00 death40=23.1% ent=0.97 kl=0.0136 EV=0.69 | 4.12s/it: chờ dữ liệu 0.01s, cập nhật 4.11s; thu thập 3.35s = env 1.33 + đối thủ 0.36 + actor 1.41 + khác
+[MAT-Dec hard] it=225 16.0min steps=115712 eps=735 win40=1.00 death40=21.6% ent=1.21 kl=0.0264 EV=0.76 | 4.32s/it: chờ dữ liệu 0.01s, cập nhật 4.31s; thu thập 3.75s = env 1.52 + đối thủ 0.52 + actor 1.42 + khác
+[MAT-Dec hard] it=230 16.4min steps=118272 eps=754 win40=1.00 death40=27.5% ent=1.14 kl=0.0379 EV=0.62 | 4.20s/it: chờ dữ liệu 0.02s, cập nhật 4.18s; thu thập 3.93s = env 1.61 + đối thủ 0.53 + actor 1.47 + khác
+[MAT-Dec hard] it=235 16.8min steps=120832 eps=770 win40=1.00 death40=32.7% ent=1.97 kl=0.0115 EV=0.88 | 4.53s/it: chờ dữ liệu 0.01s, cập nhật 4.51s; thu thập 3.88s = env 1.52 + đối thủ 0.50 + actor 1.50 + khác
+[MAT-Dec hard] it=240 17.2min steps=123392 eps=802 win40=1.00 death40=26.0% ent=1.48 kl=0.0106 EV=0.80 | 4.90s/it: chờ dữ liệu 0.01s, cập nhật 4.89s; thu thập 3.75s = env 1.57 + đối thủ 0.40 + actor 1.47 + khác
+[MAT-Dec hard] it=245 17.6min steps=125952 eps=838 win40=1.00 death40=38.2% ent=1.03 kl=0.0110 EV=0.71 | 4.46s/it: chờ dữ liệu 0.01s, cập nhật 4.44s; thu thập 3.84s = env 1.58 + đối thủ 0.50 + actor 1.45 + khác
+[MAT-Dec hard] it=250 17.9min steps=128512 eps=867 win40=1.00 death40=26.6% ent=0.72 kl=0.0105 EV=0.63 | 4.36s/it: chờ dữ liệu 0.01s, cập nhật 4.34s; thu thập 3.71s = env 1.51 + đối thủ 0.54 + actor 1.36 + khác
+[MAT-Dec hard] it=255 18.3min steps=131072 eps=920 win40=1.00 death40=28.8% ent=0.55 kl=0.0135 EV=0.59 | 4.38s/it: chờ dữ liệu 0.01s, cập nhật 4.37s; thu thập 3.98s = env 1.69 + đối thủ 0.46 + actor 1.52 + khác
+[MAT-Dec hard] it=260 18.7min steps=133632 eps=961 win40=1.00 death40=31.6% ent=1.15 kl=0.0188 EV=0.72 | 4.30s/it: chờ dữ liệu 0.01s, cập nhật 4.29s; thu thập 3.72s = env 1.47 + đối thủ 0.52 + actor 1.44 + khác
+[MAT-Dec hard] it=265 19.1min steps=136192 eps=1004 win40=1.00 death40=22.8% ent=0.66 kl=0.0090 EV=0.67 | 4.41s/it: chờ dữ liệu 0.01s, cập nhật 4.40s; thu thập 3.97s = env 1.76 + đối thủ 0.48 + actor 1.42 + khác
+[MAT-Dec hard] it=270 19.4min steps=138752 eps=1054 win40=1.00 death40=26.8% ent=0.55 kl=0.0075 EV=0.65 | 4.47s/it: chờ dữ liệu 0.01s, cập nhật 4.46s; thu thập 3.76s = env 1.60 + đối thủ 0.37 + actor 1.46 + khác
+[MAT-Dec hard] it=275 19.8min steps=141312 eps=1112 win40=1.00 death40=25.5% ent=0.43 kl=0.0098 EV=0.57 | 4.52s/it: chờ dữ liệu 0.01s, cập nhật 4.50s; thu thập 3.75s = env 1.58 + đối thủ 0.44 + actor 1.44 + khác
+[MAT-Dec hard] it=280 20.2min steps=143872 eps=1163 win40=1.00 death40=28.9% ent=0.71 kl=0.0128 EV=0.60 | 4.83s/it: chờ dữ liệu 0.01s, cập nhật 4.82s; thu thập 3.80s = env 1.53 + đối thủ 0.51 + actor 1.46 + khác
+[MAT-Dec hard] it=285 20.5min steps=146432 eps=1210 win40=1.00 death40=29.4% ent=0.88 kl=0.0125 EV=0.69 | 4.59s/it: chờ dữ liệu 0.02s, cập nhật 4.57s; thu thập 3.83s = env 1.60 + đối thủ 0.51 + actor 1.41 + khác
+[MAT-Dec hard] it=290 20.9min steps=148992 eps=1279 win40=1.00 death40=24.7% ent=0.33 kl=0.0122 EV=0.57 | 4.65s/it: chờ dữ liệu 0.01s, cập nhật 4.64s; thu thập 4.71s = env 2.11 + đối thủ 0.55 + actor 1.66 + khác
+[MAT-Dec hard] it=295 21.3min steps=151552 eps=1340 win40=1.00 death40=26.8% ent=0.65 kl=0.0135 EV=0.66 | 4.41s/it: chờ dữ liệu 0.01s, cập nhật 4.40s; thu thập 3.86s = env 1.67 + đối thủ 0.48 + actor 1.43 + khác
+[MAT-Dec hard] it=300 21.7min steps=154112 eps=1396 win40=1.00 death40=22.2% ent=0.79 kl=0.0192 EV=0.71 | 4.47s/it: chờ dữ liệu 0.01s, cập nhật 4.46s; thu thập 4.02s = env 1.68 + đối thủ 0.43 + actor 1.60 + khác
+[MAT-Dec hard] it=305 22.1min steps=156672 eps=1467 win40=1.00 death40=19.8% ent=0.31 kl=0.0138 EV=0.60 | 4.74s/it: chờ dữ liệu 0.01s, cập nhật 4.73s; thu thập 4.21s = env 1.85 + đối thủ 0.47 + actor 1.59 + khác
+[MAT-Dec hard] it=310 22.6min steps=159232 eps=1530 win40=1.00 death40=19.0% ent=0.51 kl=0.0126 EV=0.63 | 5.13s/it: chờ dữ liệu 0.01s, cập nhật 5.12s; thu thập 5.23s = env 2.42 + đối thủ 0.53 + actor 1.82 + khác
+[MAT-Dec hard] it=315 23.0min steps=161792 eps=1581 win40=1.00 death40=17.3% ent=0.77 kl=0.0160 EV=0.72 | 4.57s/it: chờ dữ liệu 0.01s, cập nhật 4.56s; thu thập 3.87s = env 1.59 + đối thủ 0.48 + actor 1.49 + khác
+[MAT-Dec hard] it=320 23.3min steps=164352 eps=1652 win40=1.00 death40=24.3% ent=0.32 kl=0.0221 EV=0.55 | 4.30s/it: chờ dữ liệu 0.01s, cập nhật 4.29s; thu thập 3.88s = env 1.62 + đối thủ 0.54 + actor 1.45 + khác
+[MAT-Dec hard] it=325 23.7min steps=166912 eps=1722 win40=1.00 death40=25.1% ent=0.42 kl=0.0146 EV=0.60 | 4.40s/it: chờ dữ liệu 0.01s, cập nhật 4.39s; thu thập 3.79s = env 1.60 + đối thủ 0.47 + actor 1.45 + khác
+[MAT-Dec hard] it=330 24.1min steps=169472 eps=1788 win40=1.00 death40=18.8% ent=0.39 kl=0.0205 EV=0.62 | 4.62s/it: chờ dữ liệu 0.01s, cập nhật 4.61s; thu thập 3.89s = env 1.65 + đối thủ 0.43 + actor 1.51 + khác
+[MAT-Dec hard] it=335 24.5min steps=172032 eps=1843 win40=1.00 death40=19.0% ent=0.69 kl=0.0194 EV=0.70 | 4.40s/it: chờ dữ liệu 0.01s, cập nhật 4.39s; thu thập 3.88s = env 1.55 + đối thủ 0.49 + actor 1.58 + khác
+[MAT-Dec hard] it=340 24.8min steps=174592 eps=1903 win40=1.00 death40=27.5% ent=0.49 kl=0.0130 EV=0.64 | 4.39s/it: chờ dữ liệu 0.01s, cập nhật 4.39s; thu thập 3.79s = env 1.57 + đối thủ 0.46 + actor 1.46 + khác
+[MAT-Dec hard] it=345 25.2min steps=177152 eps=1972 win40=1.00 death40=20.8% ent=0.47 kl=0.0203 EV=0.64 | 4.54s/it: chờ dữ liệu 0.02s, cập nhật 4.53s; thu thập 3.66s = env 1.61 + đối thủ 0.36 + actor 1.38 + khác
+[MAT-Dec hard] it=350 25.6min steps=179712 eps=2032 win40=1.00 death40=16.9% ent=0.41 kl=0.0126 EV=0.62 | 4.27s/it: chờ dữ liệu 0.01s, cập nhật 4.26s; thu thập 3.80s = env 1.68 + đối thủ 0.39 + actor 1.46 + khác
+[MAT-Dec hard] it=355 25.9min steps=182272 eps=2105 win40=1.00 death40=20.3% ent=0.46 kl=0.0130 EV=0.65 | 4.44s/it: chờ dữ liệu 0.02s, cập nhật 4.43s; thu thập 3.91s = env 1.67 + đối thủ 0.51 + actor 1.43 + khác
+[MAT-Dec hard] it=360 26.3min steps=184832 eps=2183 win40=1.00 death40=18.1% ent=0.32 kl=0.0149 EV=0.58 | 4.33s/it: chờ dữ liệu 0.01s, cập nhật 4.32s; thu thập 4.18s = env 1.86 + đối thủ 0.48 + actor 1.51 + khác
+[MAT-Dec hard] it=365 26.7min steps=187392 eps=2258 win40=1.00 death40=18.7% ent=0.30 kl=0.0124 EV=0.58 | 4.67s/it: chờ dữ liệu 0.01s, cập nhật 4.66s; thu thập 3.76s = env 1.67 + đối thủ 0.41 + actor 1.39 + khác
+[MAT-Dec hard] it=370 27.1min steps=189952 eps=2331 win40=1.00 death40=23.6% ent=0.30 kl=0.0313 EV=0.55 | 4.49s/it: chờ dữ liệu 0.01s, cập nhật 4.47s; thu thập 3.78s = env 1.60 + đối thủ 0.44 + actor 1.46 + khác
+[MAT-Dec hard] it=375 27.5min steps=192512 eps=2406 win40=1.00 death40=22.2% ent=0.39 kl=0.0148 EV=0.61 | 4.61s/it: chờ dữ liệu 0.02s, cập nhật 4.59s; thu thập 4.25s = env 1.74 + đối thủ 0.51 + actor 1.68 + khác
+[MAT-Dec hard] it=380 27.9min steps=195072 eps=2478 win40=1.00 death40=20.6% ent=0.36 kl=0.0124 EV=0.60 | 4.88s/it: chờ dữ liệu 0.02s, cập nhật 4.86s; thu thập 4.35s = env 1.89 + đối thủ 0.50 + actor 1.66 + khác
+[MAT-Dec hard] it=385 28.2min steps=197632 eps=2556 win40=1.00 death40=23.4% ent=0.43 kl=0.0114 EV=0.62 | 4.46s/it: chờ dữ liệu 0.02s, cập nhật 4.44s; thu thập 3.91s = env 1.72 + đối thủ 0.41 + actor 1.50 + khác
+[MAT-Dec hard] it=390 28.6min steps=200192 eps=2630 win40=1.00 death40=16.5% ent=0.32 kl=0.0170 EV=0.61 | 4.32s/it: chờ dữ liệu 0.01s, cập nhật 4.31s; thu thập 3.87s = env 1.63 + đối thủ 0.45 + actor 1.50 + khác
+[MAT-Dec hard] it=395 29.0min steps=202752 eps=2699 win40=1.00 death40=20.2% ent=0.58 kl=0.0175 EV=0.69 | 4.57s/it: chờ dữ liệu 0.01s, cập nhật 4.55s; thu thập 4.24s = env 1.95 + đối thủ 0.41 + actor 1.55 + khác
+[MAT-Dec hard] it=400 29.4min steps=205312 eps=2774 win40=1.00 death40=18.3% ent=0.32 kl=0.0173 EV=0.57 | 4.44s/it: chờ dữ liệu 0.01s, cập nhật 4.43s; thu thập 3.96s = env 1.80 + đối thủ 0.45 + actor 1.40 + khác
+[MAT-Dec hard] it=405 29.8min steps=207872 eps=2852 win40=1.00 death40=21.2% ent=0.32 kl=0.0199 EV=0.59 | 4.76s/it: chờ dữ liệu 0.01s, cập nhật 4.75s; thu thập 4.04s = env 1.78 + đối thủ 0.51 + actor 1.46 + khác
+[MAT-Dec hard] it=410 30.2min steps=210432 eps=2927 win40=1.00 death40=18.4% ent=0.32 kl=0.0160 EV=0.60 | 4.41s/it: chờ dữ liệu 0.01s, cập nhật 4.39s; thu thập 3.89s = env 1.63 + đối thủ 0.48 + actor 1.52 + khác
+[MAT-Dec hard] it=415 30.6min steps=212992 eps=3005 win40=1.00 death40=18.1% ent=0.35 kl=0.0169 EV=0.60 | 5.12s/it: chờ dữ liệu 0.01s, cập nhật 5.11s; thu thập 3.92s = env 1.68 + đối thủ 0.48 + actor 1.49 + khác
+[MAT-Dec hard] it=420 31.0min steps=215552 eps=3076 win40=1.00 death40=16.5% ent=0.42 kl=0.0215 EV=0.64 | 4.55s/it: chờ dữ liệu 0.01s, cập nhật 4.54s; thu thập 3.93s = env 1.70 + đối thủ 0.42 + actor 1.51 + khác
+[MAT-Dec hard] it=425 31.4min steps=218112 eps=3149 win40=1.00 death40=22.2% ent=0.36 kl=0.0212 EV=0.60 | 4.63s/it: chờ dữ liệu 0.01s, cập nhật 4.61s; thu thập 3.85s = env 1.75 + đối thủ 0.45 + actor 1.34 + khác
+[MAT-Dec hard] it=430 31.8min steps=220672 eps=3216 win40=1.00 death40=20.3% ent=0.49 kl=0.0160 EV=0.65 | 5.44s/it: chờ dữ liệu 0.01s, cập nhật 5.42s; thu thập 4.75s = env 2.02 + đối thủ 0.66 + actor 1.74 + khác
+[MAT-Dec hard] it=435 32.2min steps=223232 eps=3288 win40=1.00 death40=18.7% ent=0.37 kl=0.0113 EV=0.61 | 4.68s/it: chờ dữ liệu 0.01s, cập nhật 4.67s; thu thập 4.26s = env 1.73 + đối thủ 0.51 + actor 1.72 + khác
+[MAT-Dec hard] it=440 32.6min steps=225792 eps=3363 win40=1.00 death40=23.5% ent=0.28 kl=0.0159 EV=0.56 | 5.15s/it: chờ dữ liệu 0.02s, cập nhật 5.13s; thu thập 4.91s = env 2.17 + đối thủ 0.61 + actor 1.74 + khác
+[MAT-Dec hard] it=445 33.0min steps=228352 eps=3436 win40=1.00 death40=22.5% ent=0.36 kl=0.0193 EV=0.60 | 4.90s/it: chờ dữ liệu 0.01s, cập nhật 4.89s; thu thập 4.14s = env 1.79 + đối thủ 0.47 + actor 1.56 + khác
+[MAT-Dec hard] it=450 33.5min steps=230912 eps=3512 win40=1.00 death40=15.3% ent=0.33 kl=0.0183 EV=0.61 | 6.53s/it: chờ dữ liệu 0.52s, cập nhật 6.02s; thu thập 6.14s = env 2.60 + đối thủ 0.85 + actor 2.17 + khác
+[MAT-Dec hard] it=455 34.0min steps=233472 eps=3589 win40=1.00 death40=19.3% ent=0.38 kl=0.0130 EV=0.62 | 5.77s/it: chờ dữ liệu 0.03s, cập nhật 5.74s; thu thập 5.83s = env 2.66 + đối thủ 0.59 + actor 2.07 + khác
+[MAT-Dec hard] it=460 34.6min steps=236032 eps=3655 win40=1.00 death40=20.7% ent=0.80 kl=0.0121 EV=0.73 | 6.25s/it: chờ dữ liệu 0.02s, cập nhật 6.23s; thu thập 4.82s = env 2.17 + đối thủ 0.58 + actor 1.60 + khác
+[MAT-Dec hard] it=465 35.1min steps=238592 eps=3727 win40=1.00 death40=14.2% ent=0.44 kl=0.0127 EV=0.63 | 5.81s/it: chờ dữ liệu 0.02s, cập nhật 5.79s; thu thập 5.81s = env 2.52 + đối thủ 0.71 + actor 2.13 + khác
+[MAT-Dec hard] it=470 35.6min steps=241152 eps=3802 win40=1.00 death40=21.2% ent=0.40 kl=0.0128 EV=0.61 | 6.64s/it: chờ dữ liệu 0.02s, cập nhật 6.63s; thu thập 5.98s = env 2.77 + đối thủ 0.58 + actor 2.10 + khác
+[MAT-Dec hard] it=475 36.1min steps=243712 eps=3879 win40=1.00 death40=19.9% ent=0.37 kl=0.0148 EV=0.62 | 6.36s/it: chờ dữ liệu 0.03s, cập nhật 6.33s; thu thập 6.39s = env 2.60 + đối thủ 0.77 + actor 2.40 + khác
+[MAT-Dec hard] it=480 36.6min steps=246272 eps=3953 win40=1.00 death40=16.1% ent=0.33 kl=0.0120 EV=0.57 | 6.62s/it: chờ dữ liệu 0.02s, cập nhật 6.60s; thu thập 5.05s = env 2.21 + đối thủ 0.57 + actor 1.86 + khác
+[MAT-Dec hard] it=485 37.1min steps=248832 eps=4024 win40=1.00 death40=17.7% ent=0.60 kl=0.0165 EV=0.70 | 4.40s/it: chờ dữ liệu 0.01s, cập nhật 4.39s; thu thập 3.69s = env 1.49 + đối thủ 0.40 + actor 1.51 + khác
+[MAT-Dec hard] it=490 37.5min steps=251392 eps=4091 win40=1.00 death40=22.2% ent=0.57 kl=0.0147 EV=0.67 | 4.36s/it: chờ dữ liệu 0.02s, cập nhật 4.35s; thu thập 3.76s = env 1.67 + đối thủ 0.40 + actor 1.43 + khác
+[MAT-Dec hard] it=495 37.8min steps=253952 eps=4160 win40=1.00 death40=24.1% ent=0.37 kl=0.0154 EV=0.60 | 4.23s/it: chờ dữ liệu 0.01s, cập nhật 4.22s; thu thập 3.75s = env 1.55 + đối thủ 0.48 + actor 1.45 + khác
+[MAT-Dec hard] it=500 38.2min steps=256512 eps=4234 win40=1.00 death40=16.6% ent=0.44 kl=0.0179 EV=0.65 | 4.48s/it: chờ dữ liệu 0.01s, cập nhật 4.47s; thu thập 3.87s = env 1.73 + đối thủ 0.37 + actor 1.49 + khác
+[MAT-Dec hard] it=505 38.6min steps=259072 eps=4310 win40=1.00 death40=13.7% ent=0.37 kl=0.0160 EV=0.62 | 4.44s/it: chờ dữ liệu 0.01s, cập nhật 4.43s; thu thập 3.75s = env 1.67 + đối thủ 0.37 + actor 1.41 + khác
+[MAT-Dec hard] it=510 39.0min steps=261632 eps=4384 win40=1.00 death40=20.0% ent=0.34 kl=0.0144 EV=0.59 | 4.37s/it: chờ dữ liệu 0.01s, cập nhật 4.36s; thu thập 3.72s = env 1.72 + đối thủ 0.42 + actor 1.30 + khác
+[MAT-Dec hard] it=515 39.3min steps=264192 eps=4461 win40=1.00 death40=16.3% ent=0.34 kl=0.0154 EV=0.60 | 4.49s/it: chờ dữ liệu 0.01s, cập nhật 4.49s; thu thập 3.67s = env 1.57 + đối thủ 0.46 + actor 1.37 + khác
+[MAT-Dec hard] it=520 39.7min steps=266752 eps=4535 win40=1.00 death40=17.9% ent=0.31 kl=0.0158 EV=0.58 | 3.89s/it: chờ dữ liệu 0.01s, cập nhật 3.88s; thu thập 3.34s = env 1.37 + đối thủ 0.32 + actor 1.41 + khác
+[MAT-Dec hard] it=525 40.0min steps=269312 eps=4612 win40=1.00 death40=22.8% ent=0.33 kl=0.0172 EV=0.62 | 3.80s/it: chờ dữ liệu 0.01s, cập nhật 3.80s; thu thập 3.18s = env 1.30 + đối thủ 0.34 + actor 1.32 + khác
+[MAT-Dec hard] it=530 40.3min steps=271872 eps=4678 win40=1.00 death40=19.2% ent=0.58 kl=0.0196 EV=0.70 | 3.80s/it: chờ dữ liệu 0.01s, cập nhật 3.79s; thu thập 3.30s = env 1.24 + đối thủ 0.35 + actor 1.48 + khác
+[MAT-Dec hard] it=535 40.6min steps=274432 eps=4752 win40=1.00 death40=18.2% ent=0.36 kl=0.0098 EV=0.62 | 3.92s/it: chờ dữ liệu 0.01s, cập nhật 3.91s; thu thập 3.24s = env 1.29 + đối thủ 0.29 + actor 1.43 + khác
+[MAT-Dec hard] it=540 41.0min steps=276992 eps=4829 win40=1.00 death40=20.2% ent=0.34 kl=0.0112 EV=0.60 | 3.89s/it: chờ dữ liệu 0.01s, cập nhật 3.88s; thu thập 3.33s = env 1.36 + đối thủ 0.30 + actor 1.46 + khác
+[MAT-Dec hard] it=545 41.3min steps=279552 eps=4904 win40=1.00 death40=16.2% ent=0.45 kl=0.0105 EV=0.65 | 3.75s/it: chờ dữ liệu 0.01s, cập nhật 3.74s; thu thập 3.30s = env 1.28 + đối thủ 0.29 + actor 1.51 + khác
+[MAT-Dec hard] it=550 41.6min steps=282112 eps=4972 win40=1.00 death40=22.3% ent=0.62 kl=0.0086 EV=0.68 | 3.83s/it: chờ dữ liệu 0.01s, cập nhật 3.81s; thu thập 3.44s = env 1.32 + đối thủ 0.30 + actor 1.60 + khác
+[MAT-Dec hard] it=555 41.9min steps=284672 eps=5049 win40=1.00 death40=25.4% ent=0.36 kl=0.0069 EV=0.58 | 3.89s/it: chờ dữ liệu 0.01s, cập nhật 3.88s; thu thập 3.14s = env 1.24 + đối thủ 0.28 + actor 1.38 + khác
+[MAT-Dec hard] it=560 42.2min steps=287232 eps=5123 win40=1.00 death40=21.8% ent=0.32 kl=0.0080 EV=0.60 | 3.79s/it: chờ dữ liệu 0.02s, cập nhật 3.77s; thu thập 3.08s = env 1.17 + đối thủ 0.28 + actor 1.44 + khác
+[MAT-Dec hard] it=565 42.6min steps=289792 eps=5196 win40=1.00 death40=19.4% ent=0.44 kl=0.0051 EV=0.63 | 3.84s/it: chờ dữ liệu 0.01s, cập nhật 3.83s; thu thập 3.25s = env 1.30 + đối thủ 0.30 + actor 1.41 + khác
+[MAT-Dec hard] it=570 42.9min steps=292352 eps=5271 win40=1.00 death40=19.1% ent=0.44 kl=0.0100 EV=0.63 | 3.65s/it: chờ dữ liệu 0.01s, cập nhật 3.64s; thu thập 2.99s = env 1.09 + đối thủ 0.26 + actor 1.46 + khác
+[MAT-Dec hard] it=575 43.2min steps=294912 eps=5348 win40=1.00 death40=16.5% ent=0.45 kl=0.0095 EV=0.66 | 3.54s/it: chờ dữ liệu 0.01s, cập nhật 3.53s; thu thập 3.06s = env 1.18 + đối thủ 0.24 + actor 1.45 + khác
+[MAT-Dec hard] it=580 43.5min steps=297472 eps=5421 win40=1.00 death40=17.3% ent=0.31 kl=0.0063 EV=0.58 | 3.62s/it: chờ dữ liệu 0.01s, cập nhật 3.62s; thu thập 3.30s = env 1.20 + đối thủ 0.34 + actor 1.54 + khác
+[MAT-Dec hard] it=585 43.8min steps=300032 eps=5495 win40=1.00 death40=27.2% ent=0.46 kl=0.0114 EV=0.62 | 3.78s/it: chờ dữ liệu 0.01s, cập nhật 3.77s; thu thập 3.12s = env 1.25 + đối thủ 0.31 + actor 1.35 + khác
+[MAT-Dec hard] it=590 44.1min steps=302592 eps=5568 win40=1.00 death40=18.6% ent=0.44 kl=0.0097 EV=0.61 | 3.54s/it: chờ dữ liệu 0.01s, cập nhật 3.52s; thu thập 3.14s = env 1.19 + đối thủ 0.25 + actor 1.51 + khác
+[MAT-Dec hard] it=595 44.4min steps=305152 eps=5645 win40=1.00 death40=15.6% ent=0.34 kl=0.0077 EV=0.62 | 3.54s/it: chờ dữ liệu 0.01s, cập nhật 3.53s; thu thập 3.26s = env 1.14 + đối thủ 0.31 + actor 1.63 + khác
+[MAT-Dec hard] it=600 44.7min steps=307712 eps=5721 win40=1.00 death40=21.7% ent=0.36 kl=0.0083 EV=0.60 | 3.50s/it: chờ dữ liệu 0.01s, cập nhật 3.50s; thu thập 3.10s = env 1.07 + đối thủ 0.25 + actor 1.61 + khác
+[MAT-Dec hard] it=605 45.0min steps=310272 eps=5798 win40=1.00 death40=17.7% ent=0.31 kl=0.0057 EV=0.60 | 3.37s/it: chờ dữ liệu 0.00s, cập nhật 3.37s; thu thập 3.09s = env 1.08 + đối thủ 0.22 + actor 1.63 + khác
+[MAT-Dec hard] it=610 45.3min steps=312832 eps=5877 win40=1.00 death40=15.3% ent=0.34 kl=0.0111 EV=0.58 | 3.91s/it: chờ dữ liệu 0.01s, cập nhật 3.91s; thu thập 3.71s = env 1.55 + đối thủ 0.42 + actor 1.48 + khác
+[MAT-Dec hard] it=615 45.6min steps=315392 eps=5952 win40=1.00 death40=20.3% ent=0.32 kl=0.0115 EV=0.58 | 3.64s/it: chờ dữ liệu 0.01s, cập nhật 3.63s; thu thập 3.27s = env 1.20 + đối thủ 0.33 + actor 1.54 + khác
+[MAT-Dec hard] it=620 45.9min steps=317952 eps=6029 win40=1.00 death40=16.0% ent=0.35 kl=0.0066 EV=0.60 | 3.40s/it: chờ dữ liệu 0.01s, cập nhật 3.39s; thu thập 3.12s = env 1.15 + đối thủ 0.31 + actor 1.48 + khác
+[MAT-Dec hard] it=625 46.2min steps=320512 eps=6108 win40=1.00 death40=26.5% ent=0.33 kl=0.0070 EV=0.60 | 3.59s/it: chờ dữ liệu 0.01s, cập nhật 3.58s; thu thập 3.23s = env 1.25 + đối thủ 0.32 + actor 1.47 + khác
+[MAT-Dec hard] it=630 46.5min steps=323072 eps=6186 win40=1.00 death40=20.8% ent=0.33 kl=0.0086 EV=0.61 | 3.50s/it: chờ dữ liệu 0.01s, cập nhật 3.49s; thu thập 3.12s = env 1.15 + đối thủ 0.29 + actor 1.50 + khác
+[MAT-Dec hard] it=635 46.9min steps=325632 eps=6260 win40=1.00 death40=16.0% ent=0.48 kl=0.0105 EV=0.69 | 4.40s/it: chờ dữ liệu 0.01s, cập nhật 4.39s; thu thập 3.72s = env 1.53 + đối thủ 0.31 + actor 1.64 + khác
+[MAT-Dec hard] it=640 47.3min steps=328192 eps=6331 win40=1.00 death40=17.6% ent=0.35 kl=0.0113 EV=0.62 | 5.24s/it: chờ dữ liệu 0.02s, cập nhật 5.22s; thu thập 4.09s = env 1.80 + đối thủ 0.40 + actor 1.59 + khác
+[MAT-Dec hard] it=645 47.7min steps=330752 eps=6402 win40=1.00 death40=18.7% ent=0.32 kl=0.0108 EV=0.60 | 4.56s/it: chờ dữ liệu 0.01s, cập nhật 4.55s; thu thập 3.98s = env 1.63 + đối thủ 0.49 + actor 1.48 + khác
+[MAT-Dec hard] it=650 48.0min steps=333312 eps=6477 win40=1.00 death40=18.2% ent=0.37 kl=0.0081 EV=0.59 | 3.35s/it: chờ dữ liệu 0.01s, cập nhật 3.34s; thu thập 3.31s = env 1.06 + đối thủ 0.27 + actor 1.81 + khác
+[MAT-Dec hard] it=655 48.3min steps=335872 eps=6550 win40=1.00 death40=15.0% ent=0.40 kl=0.0130 EV=0.64 | 3.72s/it: chờ dữ liệu 0.01s, cập nhật 3.72s; thu thập 3.09s = env 1.12 + đối thủ 0.24 + actor 1.55 + khác
+[MAT-Dec hard] it=660 48.6min steps=338432 eps=6629 win40=1.00 death40=17.7% ent=0.49 kl=0.0141 EV=0.66 | 3.64s/it: chờ dữ liệu 0.01s, cập nhật 3.63s; thu thập 3.13s = env 0.95 + đối thủ 0.24 + actor 1.80 + khác
+[MAT-Dec hard] it=665 48.9min steps=340992 eps=6705 win40=1.00 death40=18.6% ent=0.49 kl=0.0125 EV=0.66 | 3.59s/it: chờ dữ liệu 0.01s, cập nhật 3.58s; thu thập 3.33s = env 1.42 + đối thủ 0.31 + actor 1.39 + khác
+[MAT-Dec hard] it=670 49.2min steps=343552 eps=6781 win40=1.00 death40=17.4% ent=0.45 kl=0.0097 EV=0.63 | 3.38s/it: chờ dữ liệu 0.01s, cập nhật 3.37s; thu thập 3.16s = env 1.03 + đối thủ 0.26 + actor 1.73 + khác
+[MAT-Dec hard] it=675 49.5min steps=346112 eps=6857 win40=1.00 death40=15.5% ent=0.44 kl=0.0142 EV=0.65 | 3.88s/it: chờ dữ liệu 0.01s, cập nhật 3.87s; thu thập 3.03s = env 1.15 + đối thủ 0.23 + actor 1.46 + khác
+[MAT-Dec hard] it=680 49.8min steps=348672 eps=6932 win40=1.00 death40=20.1% ent=0.35 kl=0.0137 EV=0.60 | 4.18s/it: chờ dữ liệu 0.01s, cập nhật 4.17s; thu thập 3.76s = env 1.57 + đối thủ 0.47 + actor 1.47 + khác
+[MAT-Dec hard] it=685 50.1min steps=351232 eps=7001 win40=1.00 death40=16.6% ent=0.45 kl=0.0147 EV=0.66 | 4.10s/it: chờ dữ liệu 0.01s, cập nhật 4.09s; thu thập 3.40s = env 1.32 + đối thủ 0.29 + actor 1.57 + khác
+[MAT-Dec hard] it=690 50.5min steps=353792 eps=7079 win40=1.00 death40=16.1% ent=0.40 kl=0.0153 EV=0.63 | 3.78s/it: chờ dữ liệu 0.01s, cập nhật 3.77s; thu thập 3.33s = env 1.33 + đối thủ 0.35 + actor 1.46 + khác
+[MAT-Dec hard] it=695 50.8min steps=356352 eps=7153 win40=1.00 death40=18.4% ent=0.40 kl=0.0115 EV=0.63 | 3.74s/it: chờ dữ liệu 0.01s, cập nhật 3.73s; thu thập 3.44s = env 1.39 + đối thủ 0.38 + actor 1.45 + khác
+[MAT-Dec hard] it=700 51.1min steps=358912 eps=7229 win40=1.00 death40=20.2% ent=0.38 kl=0.0091 EV=0.59 | 3.79s/it: chờ dữ liệu 0.01s, cập nhật 3.78s; thu thập 3.22s = env 1.30 + đối thủ 0.36 + actor 1.36 + khác
+[MAT-Dec hard] it=705 51.4min steps=361472 eps=7304 win40=1.00 death40=16.0% ent=0.45 kl=0.0123 EV=0.67 | 3.66s/it: chờ dữ liệu 0.01s, cập nhật 3.65s; thu thập 3.32s = env 1.32 + đối thủ 0.27 + actor 1.52 + khác
+[MAT-Dec hard] it=710 51.7min steps=364032 eps=7382 win40=1.00 death40=16.9% ent=0.36 kl=0.0134 EV=0.59 | 3.88s/it: chờ dữ liệu 0.01s, cập nhật 3.87s; thu thập 3.33s = env 1.42 + đối thủ 0.36 + actor 1.30 + khác
+[MAT-Dec hard] it=715 52.1min steps=366592 eps=7459 win40=1.00 death40=19.8% ent=0.36 kl=0.0145 EV=0.61 | 3.80s/it: chờ dữ liệu 0.01s, cập nhật 3.79s; thu thập 3.36s = env 1.34 + đối thủ 0.37 + actor 1.43 + khác
+[MAT-Dec hard] it=720 52.4min steps=369152 eps=7535 win40=1.00 death40=17.9% ent=0.52 kl=0.0139 EV=0.66 | 3.97s/it: chờ dữ liệu 0.01s, cập nhật 3.96s; thu thập 3.52s = env 1.42 + đối thủ 0.32 + actor 1.52 + khác
+[MAT-Dec hard] it=725 52.7min steps=371712 eps=7610 win40=1.00 death40=14.5% ent=0.36 kl=0.0140 EV=0.64 | 4.14s/it: chờ dữ liệu 0.01s, cập nhật 4.13s; thu thập 3.50s = env 1.47 + đối thủ 0.35 + actor 1.42 + khác
+[MAT-Dec hard] it=730 53.1min steps=374272 eps=7683 win40=1.00 death40=13.1% ent=0.40 kl=0.0140 EV=0.65 | 3.99s/it: chờ dữ liệu 0.01s, cập nhật 3.99s; thu thập 3.43s = env 1.49 + đối thủ 0.31 + actor 1.38 + khác
+[MAT-Dec hard] it=735 53.4min steps=376832 eps=7762 win40=1.00 death40=19.7% ent=0.33 kl=0.0094 EV=0.60 | 4.02s/it: chờ dữ liệu 0.01s, cập nhật 4.01s; thu thập 3.56s = env 1.49 + đối thủ 0.45 + actor 1.39 + khác
+[MAT-Dec hard] it=740 53.7min steps=379392 eps=7839 win40=1.00 death40=17.2% ent=0.40 kl=0.0147 EV=0.62 | 3.89s/it: chờ dữ liệu 0.01s, cập nhật 3.88s; thu thập 3.47s = env 1.46 + đối thủ 0.39 + actor 1.37 + khác
+[MAT-Dec hard] it=745 54.1min steps=381952 eps=7919 win40=1.00 death40=21.4% ent=0.33 kl=0.0118 EV=0.60 | 3.81s/it: chờ dữ liệu 0.01s, cập nhật 3.80s; thu thập 3.46s = env 1.34 + đối thủ 0.35 + actor 1.56 + khác
+[MAT-Dec hard] it=750 54.4min steps=384512 eps=7993 win40=1.00 death40=18.2% ent=0.42 kl=0.0111 EV=0.63 | 3.95s/it: chờ dữ liệu 0.01s, cập nhật 3.94s; thu thập 3.32s = env 1.36 + đối thủ 0.33 + actor 1.41 + khác
+[MAT-Dec hard] it=755 54.7min steps=387072 eps=8062 win40=1.00 death40=19.3% ent=0.65 kl=0.0075 EV=0.68 | 3.91s/it: chờ dữ liệu 0.01s, cập nhật 3.90s; thu thập 3.54s = env 1.49 + đối thủ 0.37 + actor 1.44 + khác
+[MAT-Dec hard] it=760 55.1min steps=389632 eps=8137 win40=1.00 death40=17.6% ent=0.41 kl=0.0078 EV=0.63 | 3.84s/it: chờ dữ liệu 0.01s, cập nhật 3.83s; thu thập 3.47s = env 1.43 + đối thủ 0.31 + actor 1.51 + khác
+[MAT-Dec hard] it=765 55.4min steps=392192 eps=8213 win40=1.00 death40=12.9% ent=0.44 kl=0.0107 EV=0.66 | 3.73s/it: chờ dữ liệu 0.01s, cập nhật 3.72s; thu thập 3.55s = env 1.42 + đối thủ 0.36 + actor 1.53 + khác
+[MAT-Dec hard] it=770 55.7min steps=394752 eps=8292 win40=1.00 death40=19.6% ent=0.37 kl=0.0089 EV=0.62 | 3.86s/it: chờ dữ liệu 0.01s, cập nhật 3.85s; thu thập 3.43s = env 1.37 + đối thủ 0.38 + actor 1.47 + khác
+[MAT-Dec hard] it=775 56.0min steps=397312 eps=8372 win40=1.00 death40=19.3% ent=0.30 kl=0.0080 EV=0.59 | 3.95s/it: chờ dữ liệu 0.01s, cập nhật 3.94s; thu thập 3.37s = env 1.44 + đối thủ 0.33 + actor 1.37 + khác
+[MAT-Dec hard] it=780 56.4min steps=399872 eps=8448 win40=1.00 death40=17.6% ent=0.39 kl=0.0108 EV=0.61 | 3.76s/it: chờ dữ liệu 0.01s, cập nhật 3.75s; thu thập 3.28s = env 1.22 + đối thủ 0.29 + actor 1.57 + khác
+[MAT-Dec hard] it=785 56.7min steps=402432 eps=8522 win40=1.00 death40=16.7% ent=0.34 kl=0.0088 EV=0.59 | 3.74s/it: chờ dữ liệu 0.01s, cập nhật 3.73s; thu thập 3.30s = env 1.36 + đối thủ 0.37 + actor 1.34 + khác
+[MAT-Dec hard] it=790 57.0min steps=404992 eps=8599 win40=1.00 death40=15.9% ent=0.35 kl=0.0094 EV=0.62 | 3.84s/it: chờ dữ liệu 0.01s, cập nhật 3.82s; thu thập 3.28s = env 1.27 + đối thủ 0.32 + actor 1.47 + khác
+[MAT-Dec hard] it=795 57.3min steps=407552 eps=8677 win40=1.00 death40=15.3% ent=0.36 kl=0.0077 EV=0.62 | 4.01s/it: chờ dữ liệu 0.01s, cập nhật 4.00s; thu thập 3.41s = env 1.45 + đối thủ 0.34 + actor 1.36 + khác
+[MAT-Dec hard] it=800 57.6min steps=410112 eps=8758 win40=1.00 death40=18.4% ent=0.32 kl=0.0102 EV=0.61 | 3.63s/it: chờ dữ liệu 0.01s, cập nhật 3.62s; thu thập 3.24s = env 1.35 + đối thủ 0.32 + actor 1.34 + khác
+[MAT-Dec hard] it=805 57.9min steps=412672 eps=8834 win40=1.00 death40=17.6% ent=0.40 kl=0.0085 EV=0.62 | 3.91s/it: chờ dữ liệu 0.01s, cập nhật 3.91s; thu thập 3.38s = env 1.26 + đối thủ 0.33 + actor 1.58 + khác
+[MAT-Dec hard] it=810 58.2min steps=415232 eps=8912 win40=1.00 death40=16.3% ent=0.33 kl=0.0079 EV=0.61 | 3.93s/it: chờ dữ liệu 0.01s, cập nhật 3.92s; thu thập 3.28s = env 1.20 + đối thủ 0.32 + actor 1.56 + khác
+[MAT-Dec hard] it=815 58.5min steps=417792 eps=8985 win40=1.00 death40=18.2% ent=0.59 kl=0.0102 EV=0.68 | 3.72s/it: chờ dữ liệu 0.01s, cập nhật 3.71s; thu thập 3.01s = env 1.17 + đối thủ 0.25 + actor 1.42 + khác
+[MAT-Dec hard] it=820 58.9min steps=420352 eps=9055 win40=1.00 death40=18.4% ent=0.67 kl=0.0111 EV=0.68 | 3.54s/it: chờ dữ liệu 0.01s, cập nhật 3.53s; thu thập 3.14s = env 1.09 + đối thủ 0.26 + actor 1.61 + khác
+[MAT-Dec hard] it=825 59.1min steps=422912 eps=9128 win40=1.00 death40=14.7% ent=0.41 kl=0.0106 EV=0.64 | 3.58s/it: chờ dữ liệu 0.01s, cập nhật 3.57s; thu thập 3.06s = env 1.15 + đối thủ 0.22 + actor 1.52 + khác
+[MAT-Dec hard] it=830 59.4min steps=425472 eps=9204 win40=1.00 death40=15.9% ent=0.36 kl=0.0098 EV=0.61 | 3.58s/it: chờ dữ liệu 0.01s, cập nhật 3.58s; thu thập 3.05s = env 1.11 + đối thủ 0.25 + actor 1.49 + khác
+[MAT-Dec hard] it=835 59.8min steps=428032 eps=9279 win40=1.00 death40=22.2% ent=0.33 kl=0.0070 EV=0.59 | 3.87s/it: chờ dữ liệu 0.01s, cập nhật 3.86s; thu thập 3.40s = env 1.23 + đối thủ 0.39 + actor 1.57 + khác
+[MAT-Dec hard] it=840 60.1min steps=430592 eps=9358 win40=1.00 death40=15.2% ent=0.40 kl=0.0080 EV=0.63 | 3.66s/it: chờ dữ liệu 0.01s, cập nhật 3.65s; thu thập 3.31s = env 1.23 + đối thủ 0.31 + actor 1.56 + khác
+MAT-Dec hard: dùng checkpoint vòng 811 (điểm gặp heuristic 1.08)
+MAT-Dec hard elapsed 3604.9 sec / iterations 840 / steps 430592 / final entropy 0.4 / gate at iteration 201
+[timing hard] 840 vòng | 4.28 s/vòng | chờ dữ liệu 0.01 | cập nhật 4.27 | thu thập 3.65 (env 1.52, đối thủ 0.32, actor 1.54) | => 561 vòng trong 40 phút
+Total training seconds:  3627.4
+PASS TorchScript interface easy (81, 21)
+PASS TorchScript interface hard (81, 21)
+SIM DONE wall 3651s
+v3_o1000 {'hard|random': 1.0, 'hard|aggr@0.5': 0.968, 'hard|aggr@0.2': 0.939, 'hard|aggr@0.1': 0.93, 'hard|teacher': 0.942, 'hard|commander': 0.416, 'hard|crescent': 0.127, 'hard|lanchester': 0.416, 'hard|hedgehog': 0.746, 'hard|zoneeco': 0.479, 'hard|base': 0.946}

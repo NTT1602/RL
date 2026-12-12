@@ -1,0 +1,206 @@
+2026-12-05 09:36:05 80 training runs to do
+2026-12-05 09:36:05 started baseline_s1
+2026-12-05 09:36:05 started lr_anneal_s1
+2026-12-05 09:36:05 started kl_adaptive_lr_s1
+2026-12-05 09:55:55 finished baseline_s1 (exit 0)
+2026-12-05 09:55:55 finished lr_anneal_s1 (exit 0)
+2026-12-05 09:55:55 finished kl_adaptive_lr_s1 (exit 0)
+2026-12-05 09:55:55 started clip_0.3_s1
+2026-12-05 09:55:55 started dual_clip_s1
+2026-12-05 09:55:55 started ent_0.003_s1
+2026-12-05 10:15:55 finished clip_0.3_s1 (exit 0)
+2026-12-05 10:15:55 finished dual_clip_s1 (exit 0)
+2026-12-05 10:15:55 finished ent_0.003_s1 (exit 0)
+2026-12-05 10:15:55 started orth_init_s1
+2026-12-05 10:15:55 started no_value_clip_s1
+2026-12-05 10:15:55 started huber_v_s1
+2026-12-05 10:35:55 finished orth_init_s1 (exit 0)
+2026-12-05 10:35:55 finished no_value_clip_s1 (exit 0)
+2026-12-05 10:35:55 finished huber_v_s1 (exit 0)
+2026-12-05 10:35:55 started gamma_0.99_s1
+2026-12-05 10:35:55 started timeout_bootstrap_s1
+2026-12-05 10:35:55 started mb64_s1
+2026-12-05 10:55:45 finished mb64_s1 (exit 0)
+2026-12-05 10:55:45 started agent_frac_0.125_s1
+2026-12-05 10:55:55 finished gamma_0.99_s1 (exit 0)
+2026-12-05 10:55:55 finished timeout_bootstrap_s1 (exit 0)
+2026-12-05 10:55:55 started rollout_32_s1
+2026-12-05 10:55:55 started timeout_pen_s1
+2026-12-05 11:15:45 finished agent_frac_0.125_s1 (exit 0)
+2026-12-05 11:15:45 finished timeout_pen_s1 (exit 0)
+2026-12-05 11:15:45 started team_mix_0.25_s1
+2026-12-05 11:15:45 started team_mix_0.75_s1
+2026-12-05 11:15:55 finished rollout_32_s1 (exit 0)
+2026-12-05 11:15:55 started approach_x2_s1
+2026-12-05 11:35:35 finished team_mix_0.25_s1 (exit 0)
+2026-12-05 11:35:35 started late_mixed_s1
+2026-12-05 11:35:45 finished team_mix_0.75_s1 (exit 0)
+2026-12-05 11:35:45 finished approach_x2_s1 (exit 0)
+2026-12-05 11:35:45 started random_hold_s1
+2026-12-05 11:35:45 started baseline_s2
+2026-12-05 11:55:35 finished late_mixed_s1 (exit 0)
+2026-12-05 11:55:35 started lr_anneal_s2
+2026-12-05 11:55:45 finished random_hold_s1 (exit 0)
+2026-12-05 11:55:45 finished baseline_s2 (exit 0)
+2026-12-05 11:55:45 started kl_adaptive_lr_s2
+2026-12-05 11:55:45 started clip_0.3_s2
+2026-12-05 12:15:25 finished lr_anneal_s2 (exit 0)
+2026-12-05 12:15:25 started dual_clip_s2
+2026-12-05 12:15:35 finished kl_adaptive_lr_s2 (exit 0)
+2026-12-05 12:15:35 finished clip_0.3_s2 (exit 0)
+2026-12-05 12:15:35 started ent_0.003_s2
+2026-12-05 12:15:35 started orth_init_s2
+2026-12-05 12:35:15 finished dual_clip_s2 (exit 0)
+2026-12-05 12:35:15 started no_value_clip_s2
+2026-12-05 12:35:35 finished ent_0.003_s2 (exit 0)
+2026-12-05 12:35:35 finished orth_init_s2 (exit 0)
+2026-12-05 12:35:35 started huber_v_s2
+2026-12-05 12:35:35 started gamma_0.99_s2
+2026-12-05 12:55:05 finished no_value_clip_s2 (exit 0)
+2026-12-05 12:55:05 started timeout_bootstrap_s2
+2026-12-05 12:55:35 finished huber_v_s2 (exit 0)
+2026-12-05 12:55:35 finished gamma_0.99_s2 (exit 0)
+2026-12-05 12:55:35 started mb64_s2
+2026-12-05 12:55:35 started agent_frac_0.125_s2
+2026-12-05 13:10:44 PAUSED by user request (no new runs); running ones finish
+2026-12-05 17:32:42 50 training runs to do
+2026-12-05 17:32:42 started timeout_bootstrap_s2
+2026-12-05 17:32:42 started mb64_s2
+2026-12-05 17:32:42 started agent_frac_0.125_s2
+2026-12-05 17:52:22 finished timeout_bootstrap_s2 (exit 0)
+2026-12-05 17:52:22 started rollout_32_s2
+2026-12-05 17:52:32 finished mb64_s2 (exit 0)
+2026-12-05 17:52:32 finished agent_frac_0.125_s2 (exit 0)
+2026-12-05 17:52:32 started timeout_pen_s2
+2026-12-05 17:52:32 started team_mix_0.25_s2
+2026-12-05 18:12:22 finished rollout_32_s2 (exit 0)
+2026-12-05 18:12:22 finished team_mix_0.25_s2 (exit 0)
+2026-12-05 18:12:22 started team_mix_0.75_s2
+2026-12-05 18:12:22 started approach_x2_s2
+2026-12-05 18:12:32 finished timeout_pen_s2 (exit 0)
+2026-12-05 18:12:32 started late_mixed_s2
+2026-12-05 18:32:22 finished team_mix_0.75_s2 (exit 0)
+2026-12-05 18:32:22 finished approach_x2_s2 (exit 0)
+2026-12-05 18:32:22 finished late_mixed_s2 (exit 0)
+2026-12-05 18:32:22 started random_hold_s2
+2026-12-05 18:32:22 started baseline_s3
+2026-12-05 18:32:22 started lr_anneal_s3
+2026-12-05 18:52:12 finished baseline_s3 (exit 0)
+2026-12-05 18:52:12 finished lr_anneal_s3 (exit 0)
+2026-12-05 18:52:12 started kl_adaptive_lr_s3
+2026-12-05 18:52:12 started clip_0.3_s3
+2026-12-05 18:52:22 finished random_hold_s2 (exit 0)
+2026-12-05 18:52:22 started dual_clip_s3
+2026-12-05 19:12:02 finished kl_adaptive_lr_s3 (exit 0)
+2026-12-05 19:12:02 finished clip_0.3_s3 (exit 0)
+2026-12-05 19:12:02 started ent_0.003_s3
+2026-12-05 19:12:02 started orth_init_s3
+2026-12-05 19:12:12 finished dual_clip_s3 (exit 0)
+2026-12-05 19:12:12 started no_value_clip_s3
+2026-12-05 19:31:52 finished ent_0.003_s3 (exit 0)
+2026-12-05 19:31:52 finished orth_init_s3 (exit 0)
+2026-12-05 19:31:52 started huber_v_s3
+2026-12-05 19:31:52 started gamma_0.99_s3
+2026-12-05 19:32:02 finished no_value_clip_s3 (exit 0)
+2026-12-05 19:32:02 started timeout_bootstrap_s3
+2026-12-05 19:51:42 finished huber_v_s3 (exit 0)
+2026-12-05 19:51:42 finished gamma_0.99_s3 (exit 0)
+2026-12-05 19:51:42 started mb64_s3
+2026-12-05 19:51:42 started agent_frac_0.125_s3
+2026-12-05 19:52:02 finished timeout_bootstrap_s3 (exit 0)
+2026-12-05 19:52:02 started rollout_32_s3
+2026-12-05 20:11:32 finished agent_frac_0.125_s3 (exit 0)
+2026-12-05 20:11:32 started timeout_pen_s3
+2026-12-05 20:11:52 finished mb64_s3 (exit 0)
+2026-12-05 20:11:52 started team_mix_0.25_s3
+2026-12-05 20:12:02 finished rollout_32_s3 (exit 0)
+2026-12-05 20:12:02 started team_mix_0.75_s3
+2026-12-05 20:31:32 finished timeout_pen_s3 (exit 0)
+2026-12-05 20:31:32 started approach_x2_s3
+2026-12-05 20:31:42 finished team_mix_0.25_s3 (exit 0)
+2026-12-05 20:31:42 started late_mixed_s3
+2026-12-05 20:31:52 finished team_mix_0.75_s3 (exit 0)
+2026-12-05 20:31:52 started random_hold_s3
+2026-12-05 20:51:32 finished approach_x2_s3 (exit 0)
+2026-12-05 20:51:32 started baseline_s4
+2026-12-05 20:51:42 finished late_mixed_s3 (exit 0)
+2026-12-05 20:51:42 finished random_hold_s3 (exit 0)
+2026-12-05 20:51:42 started lr_anneal_s4
+2026-12-05 20:51:42 started kl_adaptive_lr_s4
+2026-12-05 21:11:22 finished baseline_s4 (exit 0)
+2026-12-05 21:11:22 started clip_0.3_s4
+2026-12-05 21:11:32 finished lr_anneal_s4 (exit 0)
+2026-12-05 21:11:32 finished kl_adaptive_lr_s4 (exit 0)
+2026-12-05 21:11:32 started dual_clip_s4
+2026-12-05 21:11:32 started ent_0.003_s4
+2026-12-05 21:31:12 finished clip_0.3_s4 (exit 0)
+2026-12-05 21:31:12 started orth_init_s4
+2026-12-05 21:31:32 finished dual_clip_s4 (exit 0)
+2026-12-05 21:31:32 finished ent_0.003_s4 (exit 0)
+2026-12-05 21:31:32 started no_value_clip_s4
+2026-12-05 21:31:32 started huber_v_s4
+2026-12-05 21:51:02 finished orth_init_s4 (exit 0)
+2026-12-05 21:51:02 started gamma_0.99_s4
+2026-12-05 21:51:32 finished no_value_clip_s4 (exit 0)
+2026-12-05 21:51:32 finished huber_v_s4 (exit 0)
+2026-12-05 21:51:32 started timeout_bootstrap_s4
+2026-12-05 21:51:32 started mb64_s4
+2026-12-05 22:10:52 finished gamma_0.99_s4 (exit 0)
+2026-12-05 22:10:52 started agent_frac_0.125_s4
+2026-12-05 22:11:22 finished timeout_bootstrap_s4 (exit 0)
+2026-12-05 22:11:22 finished mb64_s4 (exit 0)
+2026-12-05 22:11:22 started rollout_32_s4
+2026-12-05 22:11:22 started timeout_pen_s4
+2026-12-05 22:30:42 finished agent_frac_0.125_s4 (exit 0)
+2026-12-05 22:30:42 started team_mix_0.25_s4
+2026-12-05 22:31:22 finished rollout_32_s4 (exit 0)
+2026-12-05 22:31:22 finished timeout_pen_s4 (exit 0)
+2026-12-05 22:31:22 started team_mix_0.75_s4
+2026-12-05 22:31:22 started approach_x2_s4
+2026-12-05 22:50:32 finished team_mix_0.25_s4 (exit 0)
+2026-12-05 22:50:32 started late_mixed_s4
+2026-12-05 22:51:12 finished team_mix_0.75_s4 (exit 0)
+2026-12-05 22:51:12 finished approach_x2_s4 (exit 0)
+2026-12-05 22:51:12 started random_hold_s4
+2026-12-05 23:10:32 finished late_mixed_s4 (exit 0)
+2026-12-05 23:11:12 finished random_hold_s4 (exit 0)
+2026-12-05 23:11:12 evaluating
+2026-12-06 01:45:29 evaluation done
+2026-12-06 01:45:34 confirmation: ['team_mix_0.25', 'timeout_bootstrap', 'dual_clip'] + baseline on seeds [5, 6, 7, 8]
+2026-12-06 01:45:34 16 training runs to do
+2026-12-06 01:45:34 started baseline_s5
+2026-12-06 01:45:34 started team_mix_0.25_s5
+2026-12-06 01:45:34 started timeout_bootstrap_s5
+2026-12-06 02:05:24 finished team_mix_0.25_s5 (exit 0)
+2026-12-06 02:05:24 finished timeout_bootstrap_s5 (exit 0)
+2026-12-06 02:05:24 started dual_clip_s5
+2026-12-06 02:05:24 started baseline_s6
+2026-12-06 02:05:34 finished baseline_s5 (exit 0)
+2026-12-06 02:05:34 started team_mix_0.25_s6
+2026-12-06 02:25:04 finished baseline_s6 (exit 0)
+2026-12-06 02:25:04 started timeout_bootstrap_s6
+2026-12-06 02:25:14 finished dual_clip_s5 (exit 0)
+2026-12-06 02:25:14 started dual_clip_s6
+2026-12-06 02:25:34 finished team_mix_0.25_s6 (exit 0)
+2026-12-06 02:25:34 started baseline_s7
+2026-12-06 02:45:04 finished dual_clip_s6 (exit 0)
+2026-12-06 02:45:04 started team_mix_0.25_s7
+2026-12-06 02:45:14 finished timeout_bootstrap_s6 (exit 0)
+2026-12-06 02:45:14 finished baseline_s7 (exit 0)
+2026-12-06 02:45:14 started timeout_bootstrap_s7
+2026-12-06 02:45:14 started dual_clip_s7
+2026-12-06 03:04:44 finished team_mix_0.25_s7 (exit 0)
+2026-12-06 03:04:44 finished dual_clip_s7 (exit 0)
+2026-12-06 03:04:44 started baseline_s8
+2026-12-06 03:04:44 started team_mix_0.25_s8
+2026-12-06 03:04:54 finished timeout_bootstrap_s7 (exit 0)
+2026-12-06 03:04:54 started timeout_bootstrap_s8
+2026-12-06 03:24:24 finished team_mix_0.25_s8 (exit 0)
+2026-12-06 03:24:24 started dual_clip_s8
+2026-12-06 03:24:34 finished baseline_s8 (exit 0)
+2026-12-06 03:24:34 finished timeout_bootstrap_s8 (exit 0)
+2026-12-06 03:44:34 finished dual_clip_s8 (exit 0)
+2026-12-06 03:44:34 evaluating
+2026-12-06 04:26:29 evaluation done
+2026-12-06 04:26:35 stage 2 skipped: no trick stayed better than the baseline on the fresh seeds
+2026-12-06 04:26:35 ALL DONE

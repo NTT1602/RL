@@ -1,0 +1,5 @@
+evaluating 3 runs
+matdec_s1 {'random': 0.999, 'aggr@0.5': 0.961, 'aggr@0.2': 0.763, 'aggr@0.1': 0.316, 'base': 0.497}
+matdec_s2 {'random': 0.999, 'aggr@0.5': 0.961, 'aggr@0.2': 0.915, 'aggr@0.1': 0.55, 'base': 0.936}
+matdec_s3 {'random': 0.999, 'aggr@0.5': 0.963, 'aggr@0.2': 0.918, 'aggr@0.1': 0.449, 'base': 0.879}
+ALLDONE

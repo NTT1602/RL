@@ -2,3 +2,12 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 outputs/
+# Ignore heavy intermediate training checkpoints (keep small champion weights in qmix_vdn_experiments/champions/)
+matdec/**/*.pt
+matdec_tricks/**/*.pt
+rl_ablation/**/*.pt
+kaggle_sim/**/*.pt
+# LaTeX intermediate build files
+report_matdec/*.aux
+report_matdec/*.log
+report_matdec/*.out

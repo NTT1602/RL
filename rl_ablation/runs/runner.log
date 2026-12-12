@@ -1,0 +1,102 @@
+14:33:19 start: 48 runs, 20 min each, 3 at a time
+14:33:19 started pg0_s1
+14:33:19 started q0_s1
+14:33:19 started pg1_s1
+16:04:29 start: 48 runs, 20 min each, 3 at a time
+16:04:29 started pg0_s1
+16:04:29 started q0_s1
+16:04:29 started pg1_s1
+16:24:29 finished pg0_s1 (exit 0)
+16:24:29 finished pg1_s1 (exit 0)
+16:24:29 started q1_s1
+16:24:29 started pg2_s1
+16:24:39 finished q0_s1 (exit 0)
+16:24:39 started q2_s1
+16:44:39 finished q1_s1 (exit 0)
+16:44:39 finished pg2_s1 (exit 0)
+16:44:39 started pg3_s1
+16:44:39 started q3_s1
+16:44:49 finished q2_s1 (exit 0)
+16:44:49 started pg4_s1
+17:04:49 finished pg3_s1 (exit 0)
+17:04:49 finished q3_s1 (exit 0)
+17:04:49 finished pg4_s1 (exit 0)
+17:04:49 started q4_s1
+17:04:49 started pg5_s1
+17:04:49 started q5_s1
+17:24:59 finished q4_s1 (exit 0)
+17:24:59 finished pg5_s1 (exit 0)
+17:24:59 finished q5_s1 (exit 0)
+17:24:59 started pg6_s1
+17:24:59 started q6_s1
+17:24:59 started pg7_s1
+17:44:59 finished pg6_s1 (exit 0)
+17:44:59 finished pg7_s1 (exit 0)
+17:44:59 started q7_s1
+17:44:59 started pg0_s2
+17:45:09 finished q6_s1 (exit 0)
+17:45:09 started q0_s2
+18:04:59 finished pg0_s2 (exit 0)
+18:04:59 started pg1_s2
+18:05:09 finished q7_s1 (exit 0)
+18:05:09 started q1_s2
+18:05:19 finished q0_s2 (exit 0)
+18:05:19 started pg2_s2
+18:24:59 finished pg1_s2 (exit 0)
+18:24:59 started q2_s2
+18:25:19 finished q1_s2 (exit 0)
+18:25:19 started pg3_s2
+18:25:29 finished pg2_s2 (exit 0)
+18:25:29 started q3_s2
+18:45:09 finished q2_s2 (exit 0)
+18:45:09 started pg4_s2
+18:45:19 finished pg3_s2 (exit 0)
+18:45:19 started q4_s2
+18:45:39 finished q3_s2 (exit 0)
+18:45:39 started pg5_s2
+19:05:09 finished pg4_s2 (exit 0)
+19:05:09 started q5_s2
+19:05:29 finished q4_s2 (exit 0)
+19:05:29 started pg6_s2
+19:05:49 finished pg5_s2 (exit 0)
+19:05:49 started q6_s2
+19:25:19 finished q5_s2 (exit 0)
+19:25:19 started pg7_s2
+19:25:29 finished pg6_s2 (exit 0)
+19:25:29 started q7_s2
+19:25:59 finished q6_s2 (exit 0)
+19:25:59 started pg0_s3
+19:45:19 finished pg7_s2 (exit 0)
+19:45:19 started q0_s3
+19:45:39 finished q7_s2 (exit 0)
+19:45:39 started pg1_s3
+19:45:59 finished pg0_s3 (exit 0)
+19:45:59 started q1_s3
+20:05:29 finished q0_s3 (exit 0)
+20:05:29 started pg2_s3
+20:05:39 finished pg1_s3 (exit 0)
+20:05:39 started q2_s3
+20:06:09 finished q1_s3 (exit 0)
+20:06:09 started pg3_s3
+20:25:39 finished pg2_s3 (exit 0)
+20:25:39 started q3_s3
+20:25:49 finished q2_s3 (exit 0)
+20:25:49 started pg4_s3
+20:26:19 finished pg3_s3 (exit 0)
+20:26:19 started q4_s3
+20:45:49 finished q3_s3 (exit 0)
+20:45:49 finished pg4_s3 (exit 0)
+20:45:49 started pg5_s3
+20:45:49 started q5_s3
+20:46:29 finished q4_s3 (exit 0)
+20:46:29 started pg6_s3
+21:05:49 finished pg5_s3 (exit 0)
+21:05:49 started q6_s3
+21:05:59 finished q5_s3 (exit 0)
+21:05:59 started pg7_s3
+21:06:19 finished pg6_s3 (exit 0)
+21:06:19 started q7_s3
+21:25:59 finished q6_s3 (exit 0)
+21:25:59 finished pg7_s3 (exit 0)
+21:26:29 finished q7_s3 (exit 0)
+21:26:29 ALL RUNS DONE

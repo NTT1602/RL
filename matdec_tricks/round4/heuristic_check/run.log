@@ -1,0 +1,189 @@
+144 matchups x 20 episodes, workers 20
+  baseline_s1@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death  51.3% term 0.949  (29s)
+  baseline_s1@final | aggr@0.0 win   0.0% draw   0.0% kill  71.7% death  99.9% term 0.072  (30s)
+  baseline_s1@final | aggr@0.05 win   0.0% draw   0.0% kill  76.3% death  99.9% term 0.076  (39s)
+  baseline_s1@final | aggr@0.1 win   0.0% draw   0.0% kill  78.3% death  99.3% term 0.079  (66s)
+  baseline_s1@final | teacher@0.0 win   0.0% draw   0.0% kill  75.0% death  98.8% term 0.076  (71s)
+  baseline_s1@final | zone@0.0 win   0.0% draw   0.0% kill  72.2% death  99.4% term 0.073  (97s)
+  baseline_s2@final | aggr@0.1 win 100.0% draw   0.0% kill  99.5% death  81.2% term 0.918  (100s)
+  baseline_s1@final | greenhold win  10.0% draw   0.0% kill  83.1% death  95.2% term 0.168  (116s)
+  baseline_s1@final | pincer win   0.0% draw   0.0% kill  75.1% death  96.3% term 0.079  (121s)
+  baseline_s2@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   1.4% term 0.999  (133s)
+  baseline_s2@final | aggr@0.05 win  75.0% draw   5.0% kill  97.7% death  88.3% term 0.729  (137s)
+  baseline_s2@final | teacher@0.0 win  95.0% draw   0.0% kill  98.8% death  78.1% term 0.881  (164s)
+  baseline_s2@final | greenhold win 100.0% draw   0.0% kill  98.7% death  67.9% term 0.931  (171s)
+  baseline_s2@final | zone@0.0 win  95.0% draw   0.0% kill  97.8% death  77.2% term 0.881  (189s)
+  baseline_s2@final | aggr@0.0 win  40.0% draw  15.0% kill  93.3% death  92.4% term 0.481  (225s)
+  baseline_s2@final | pincer win 100.0% draw   0.0% kill  96.5% death  69.3% term 0.927  (247s)
+  baseline_s3@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   3.6% term 0.996  (262s)
+  baseline_s3@final | aggr@0.05 win  30.0% draw   0.0% kill  89.2% death  93.1% term 0.336  (270s)
+  baseline_s3@final | aggr@0.1 win  60.0% draw   0.0% kill  93.8% death  88.7% term 0.585  (294s)
+  baseline_s3@final | aggr@0.0 win  20.0% draw   0.0% kill  88.7% death  94.0% term 0.255  (314s)
+  baseline_s3@final | zone@0.0 win  60.0% draw  15.0% kill  90.5% death  83.7% term 0.647  (337s)
+  baseline_s3@final | greenhold win  80.0% draw   0.0% kill  95.7% death  77.7% term 0.758  (345s)
+  baseline_s3@final | teacher@0.0 win  45.0% draw  10.0% kill  88.1% death  87.4% term 0.501  (352s)
+  baseline_s4@final | aggr@0.1 win  85.0% draw   0.0% kill  98.1% death  84.6% term 0.794  (375s)
+  baseline_s4@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   1.1% term 0.999  (394s)
+  baseline_s4@final | aggr@0.05 win  65.0% draw   0.0% kill  95.3% death  90.5% term 0.625  (395s)
+  baseline_s4@final | aggr@0.0 win  20.0% draw   0.0% kill  91.7% death  96.4% term 0.255  (412s)
+  baseline_s3@final | pincer win  85.0% draw   5.0% kill  88.0% death  73.8% term 0.814  (428s)
+  baseline_s4@final | teacher@0.0 win  45.0% draw   0.0% kill  91.6% death  89.4% term 0.462  (450s)
+  baseline_s4@final | zone@0.0 win  70.0% draw   5.0% kill  94.0% death  84.6% term 0.689  (450s)
+  baseline_s4@final | greenhold win  85.0% draw   5.0% kill  96.9% death  72.7% term 0.824  (453s)
+  baseline_s4@final | pincer win 100.0% draw   0.0% kill  93.3% death  70.3% term 0.923  (503s)
+  big_actor_s1@final | aggr@0.1 win  95.0% draw   5.0% kill  97.8% death  81.9% term 0.896  (556s)
+  big_actor_s1@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   1.2% term 0.999  (572s)
+  big_actor_s1@final | aggr@0.05 win  85.0% draw   0.0% kill  96.8% death  85.4% term 0.791  (583s)
+  big_actor_s1@final | aggr@0.0 win  40.0% draw   0.0% kill  89.8% death  91.9% term 0.418  (662s)
+  big_actor_s1@final | teacher@0.0 win  75.0% draw   0.0% kill  92.4% death  84.3% term 0.708  (674s)
+  big_actor_s2@final | aggr@0.1 win 100.0% draw   0.0% kill 100.0% death  78.6% term 0.921  (678s)
+  big_actor_s1@final | zone@0.0 win  80.0% draw   0.0% kill  92.2% death  83.5% term 0.749  (723s)
+  big_actor_s2@final | aggr@0.0 win  85.0% draw   5.0% kill  99.0% death  86.9% term 0.812  (731s)
+  big_actor_s2@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   4.3% term 0.996  (756s)
+  big_actor_s2@final | aggr@0.05 win  90.0% draw   0.0% kill  99.1% death  85.9% term 0.833  (757s)
+  big_actor_s1@final | greenhold win  90.0% draw   0.0% kill  95.8% death  73.8% term 0.842  (771s)
+  big_actor_s2@final | teacher@0.0 win 100.0% draw   0.0% kill  99.3% death  72.6% term 0.927  (782s)
+  late_mixed60_s1@final | aggr@0.1 win 100.0% draw   0.0% kill  99.7% death  70.3% term 0.929  (785s)
+  late_mixed60_s1@final | aggr@0.05 win 100.0% draw   0.0% kill  99.6% death  77.6% term 0.922  (798s)
+  big_actor_s2@final | zone@0.0 win  95.0% draw   0.0% kill  98.6% death  74.1% term 0.885  (805s)
+  late_mixed60_s1@final | aggr@0.0 win  85.0% draw   5.0% kill  97.8% death  85.1% term 0.813  (830s)
+  late_mixed60_s1@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   2.3% term 0.998  (845s)
+  late_mixed60_s1@final | zone@0.0 win  90.0% draw   0.0% kill  99.0% death  74.7% term 0.844  (864s)
+  late_mixed60_s1@final | teacher@0.0 win  95.0% draw   0.0% kill  98.6% death  76.2% term 0.882  (865s)
+  late_mixed60_s2@final | aggr@0.1 win 100.0% draw   0.0% kill 100.0% death  67.2% term 0.933  (866s)
+  late_mixed60_s1@final | greenhold win 100.0% draw   0.0% kill  99.1% death  60.6% term 0.939  (869s)
+  big_actor_s1@final | pincer win 100.0% draw   0.0% kill  90.1% death  68.8% term 0.921  (871s)
+  late_mixed60_s2@final | aggr@0.05 win 100.0% draw   0.0% kill 100.0% death  72.8% term 0.927  (873s)
+  late_mixed60_s2@final | aggr@0.0 win 100.0% draw   0.0% kill 100.0% death  78.8% term 0.921  (878s)
+  late_mixed60_s2@final | teacher@0.0 win 100.0% draw   0.0% kill 100.0% death  58.5% term 0.941  (882s)
+  late_mixed60_s2@final | zone@0.0 win 100.0% draw   0.0% kill 100.0% death  59.4% term 0.941  (885s)
+  late_mixed60_s2@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   0.6% term 0.999  (892s)
+  big_actor_s2@final | greenhold win 100.0% draw   0.0% kill  97.2% death  70.7% term 0.926  (893s)
+  late_mixed60_s2@final | greenhold win  95.0% draw   0.0% kill  99.0% death  54.9% term 0.904  (918s)
+  late_mixed60_s1@final | pincer win 100.0% draw   0.0% kill  93.1% death  61.2% term 0.932  (948s)
+  late_self60_s1@final | aggr@0.05 win  95.0% draw   0.0% kill  99.4% death  81.2% term 0.878  (957s)
+  late_mixed60_s2@final | pincer win 100.0% draw   0.0% kill  99.9% death  52.2% term 0.948  (958s)
+  late_self60_s1@final | aggr@0.1 win 100.0% draw   0.0% kill  99.8% death  76.8% term 0.923  (967s)
+  late_self60_s1@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   9.1% term 0.991  (985s)
+  late_self60_s1@final | aggr@0.0 win  90.0% draw   0.0% kill  98.5% death  87.0% term 0.832  (989s)
+  late_self60_s1@final | teacher@0.0 win  70.0% draw   0.0% kill  96.4% death  89.3% term 0.667  (1012s)
+  late_self60_s1@final | greenhold win  85.0% draw   0.0% kill  97.3% death  76.0% term 0.801  (1029s)
+  late_self60_s1@final | zone@0.0 win  65.0% draw   0.0% kill  94.7% death  90.1% term 0.625  (1038s)
+  big_actor_s2@final | pincer win  90.0% draw   5.0% kill  89.0% death  71.5% term 0.858  (1056s)
+  late_self60_s2@final | aggr@0.1 win   0.0% draw   0.0% kill  64.9% death  96.7% term 0.068  (1080s)
+  late_self60_s1@final | pincer win  65.0% draw   0.0% kill  97.1% death  89.3% term 0.628  (1083s)
+  late_self60_s2@final | aggr@0.05 win   0.0% draw   0.0% kill  60.2% death  97.8% term 0.062  (1095s)
+  late_self60_s2@final | teacher@0.0 win   0.0% draw   0.0% kill  49.7% death  99.4% term 0.050  (1096s)
+  late_self60_s2@final | aggr@0.0 win   0.0% draw   0.0% kill  54.1% death  98.5% term 0.056  (1101s)
+  late_self60_s2@final | zone@0.0 win   0.0% draw   0.0% kill  50.2% death  98.1% term 0.052  (1145s)
+  lr_anneal_s1@final | aggr@0.1 win  90.0% draw   5.0% kill  99.3% death  86.5% term 0.853  (1170s)
+  late_self60_s2@final | greenhold win  10.0% draw   0.0% kill  56.7% death  85.5% term 0.151  (1179s)
+  late_self60_s2@final | hold@0.0 win   5.0% draw   0.0% kill  63.3% death  73.3% term 0.130  (1193s)
+  lr_anneal_s1@final | aggr@0.05 win  75.0% draw   0.0% kill  97.1% death  91.3% term 0.706  (1201s)
+  lr_anneal_s1@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death  36.5% term 0.964  (1202s)
+  lr_anneal_s1@final | aggr@0.0 win  60.0% draw   0.0% kill  96.6% death  91.2% term 0.585  (1217s)
+  lr_anneal_s1@final | teacher@0.0 win  85.0% draw   0.0% kill  98.1% death  81.2% term 0.797  (1220s)
+  late_self60_s2@final | pincer win  10.0% draw   0.0% kill  69.6% death  82.9% term 0.167  (1221s)
+  lr_anneal_s1@final | zone@0.0 win  75.0% draw   5.0% kill  96.8% death  82.1% term 0.735  (1228s)
+  lr_anneal_s2@final | aggr@0.1 win  95.0% draw   0.0% kill  99.1% death  83.7% term 0.875  (1247s)
+  lr_anneal_s2@final | aggr@0.05 win  50.0% draw   0.0% kill  94.4% death  94.2% term 0.500  (1264s)
+  lr_anneal_s1@final | greenhold win  75.0% draw   5.0% kill  94.9% death  80.9% term 0.734  (1268s)
+  lr_anneal_s2@final | aggr@0.0 win  30.0% draw   5.0% kill  91.5% death  96.2% term 0.355  (1268s)
+  lr_anneal_s2@final | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   2.3% term 0.998  (1275s)
+  lr_anneal_s2@final | teacher@0.0 win  10.0% draw   0.0% kill  88.5% death  97.4% term 0.171  (1305s)
+  lr_anneal_s1@final | pincer win  95.0% draw   0.0% kill  90.4% death  77.5% term 0.873  (1309s)
+  baseline_s1@60 | aggr@0.1 win  90.0% draw   0.0% kill  98.9% death  87.8% term 0.831  (1317s)
+  lr_anneal_s2@final | greenhold win  80.0% draw   0.0% kill  94.9% death  80.8% term 0.754  (1328s)
+  baseline_s1@60 | aggr@0.0 win  40.0% draw   0.0% kill  92.7% death  95.9% term 0.417  (1332s)
+  lr_anneal_s2@final | zone@0.0 win  35.0% draw   0.0% kill  92.0% death  93.9% term 0.378  (1345s)
+  baseline_s1@60 | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   9.6% term 0.990  (1348s)
+  baseline_s1@60 | aggr@0.05 win  55.0% draw   5.0% kill  94.6% death  94.0% term 0.561  (1354s)
+  baseline_s1@60 | teacher@0.0 win  75.0% draw   5.0% kill  97.6% death  78.1% term 0.739  (1354s)
+  lr_anneal_s2@final | pincer win 100.0% draw   0.0% kill  95.5% death  73.0% term 0.922  (1372s)
+  baseline_s1@60 | zone@0.0 win  65.0% draw   0.0% kill  95.5% death  86.4% term 0.629  (1373s)
+  baseline_s1@60 | greenhold win  60.0% draw   0.0% kill  94.4% death  78.5% term 0.596  (1397s)
+  baseline_s2@60 | aggr@0.1 win  85.0% draw   5.0% kill  97.3% death  83.4% term 0.814  (1414s)
+  baseline_s2@60 | aggr@0.05 win  85.0% draw   0.0% kill  97.3% death  87.3% term 0.790  (1441s)
+  baseline_s2@60 | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   4.4% term 0.996  (1444s)
+  baseline_s1@60 | pincer  win 100.0% draw   0.0% kill  88.8% death  70.2% term 0.919  (1454s)
+  baseline_s2@60 | aggr@0.0 win  65.0% draw   0.0% kill  95.6% death  91.9% term 0.624  (1456s)
+  baseline_s2@60 | teacher@0.0 win  75.0% draw   0.0% kill  94.0% death  85.2% term 0.709  (1483s)
+  baseline_s2@60 | greenhold win 100.0% draw   0.0% kill  98.2% death  68.0% term 0.930  (1497s)
+  baseline_s3@60 | aggr@0.1 win  60.0% draw   0.0% kill  94.8% death  91.6% term 0.583  (1510s)
+  baseline_s2@60 | zone@0.0 win  70.0% draw   0.0% kill  94.2% death  82.2% term 0.672  (1511s)
+  baseline_s3@60 | aggr@0.05 win  50.0% draw   0.0% kill  93.0% death  93.2% term 0.500  (1525s)
+  baseline_s3@60 | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   4.8% term 0.995  (1534s)
+  baseline_s2@60 | pincer  win  65.0% draw   0.0% kill  86.1% death  78.0% term 0.628  (1537s)
+  baseline_s3@60 | aggr@0.0 win  25.0% draw   0.0% kill  87.6% death  97.0% term 0.291  (1552s)
+  baseline_s3@60 | teacher@0.0 win  60.0% draw   0.0% kill  94.8% death  82.6% term 0.592  (1554s)
+  baseline_s3@60 | zone@0.0 win  45.0% draw   5.0% kill  93.3% death  88.0% term 0.485  (1597s)
+  baseline_s3@60 | greenhold win  65.0% draw   5.0% kill  95.7% death  80.1% term 0.656  (1612s)
+  baseline_s4@60 | aggr@0.1 win  70.0% draw  10.0% kill  94.9% death  88.1% term 0.707  (1627s)
+  baseline_s3@60 | pincer  win  75.0% draw  15.0% kill  84.9% death  75.3% term 0.770  (1645s)
+  baseline_s4@60 | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   4.8% term 0.995  (1653s)
+  baseline_s4@60 | aggr@0.05 win  30.0% draw   5.0% kill  91.1% death  93.0% term 0.358  (1655s)
+  baseline_s4@60 | aggr@0.0 win  20.0% draw   0.0% kill  87.2% death  95.4% term 0.252  (1677s)
+  HEUR aggressive (lowest) | aggr@0.1 win  70.0% draw   0.0% kill  97.2% death  93.3% term 0.664  (1686s)
+  HEUR aggressive (lowest) | aggr@0.05 win  15.0% draw   5.0% kill  88.1% death  98.6% term 0.230  (1689s)
+  HEUR aggressive (lowest) | aggr@0.0 win   0.0% draw   0.0% kill  83.6% death  99.9% term 0.084  (1690s)
+  HEUR aggressive (lowest) | teacher@0.0 win  10.0% draw   0.0% kill  88.3% death  97.7% term 0.171  (1693s)
+  HEUR aggressive (lowest) | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   0.9% term 0.999  (1695s)
+  HEUR aggressive (lowest) | zone@0.0 win  25.0% draw   0.0% kill  91.6% death  95.4% term 0.296  (1697s)
+  baseline_s4@60 | teacher@0.0 win  30.0% draw   5.0% kill  85.7% death  89.3% term 0.356  (1698s)
+  HEUR aggressive (highest) | aggr@0.1 win  70.0% draw   5.0% kill  96.0% death  89.9% term 0.686  (1703s)
+  HEUR aggressive (lowest) | greenhold win  90.0% draw   5.0% kill  94.1% death  71.5% term 0.863  (1703s)
+  baseline_s4@60 | greenhold win  80.0% draw   0.0% kill  95.6% death  76.2% term 0.759  (1705s)
+  HEUR aggressive (highest) | teacher@0.0 win   5.0% draw   0.0% kill  76.5% death  99.3% term 0.117  (1706s)
+  HEUR aggressive (highest) | aggr@0.05 win  10.0% draw   0.0% kill  88.1% death  98.7% term 0.169  (1707s)
+  HEUR aggressive (highest) | aggr@0.0 win   0.0% draw   0.0% kill  78.5% death  99.6% term 0.079  (1707s)
+  HEUR aggressive (lowest) | pincer win 100.0% draw   0.0% kill  90.3% death  63.9% term 0.926  (1707s)
+  HEUR aggressive (highest) | hold@0.0 win 100.0% draw   0.0% kill 100.0% death   0.2% term 1.000  (1708s)
+  HEUR aggressive (highest) | zone@0.0 win   5.0% draw   5.0% kill  82.8% death  98.8% term 0.144  (1708s)
+  baseline_s4@60 | zone@0.0 win  35.0% draw   5.0% kill  87.3% death  87.5% term 0.400  (1711s)
+  HEUR aggressive (highest) | greenhold win  75.0% draw  10.0% kill  90.3% death  75.8% term 0.755  (1713s)
+  HEUR aggressive (highest) | pincer win 100.0% draw   0.0% kill  87.8% death  68.8% term 0.919  (1714s)
+  baseline_s4@60 | pincer  win  90.0% draw   0.0% kill  88.1% death  76.6% term 0.831  (1724s)
+
+win
+red                             aggr@0.1   aggr@0.05    aggr@0.0 teacher@0.0    zone@0.0    hold@0.0   greenhold      pincer
+baseline_s1@final                   0.00        0.00        0.00        0.00        0.00        1.00        0.10        0.00
+baseline_s2@final                   1.00        0.75        0.40        0.95        0.95        1.00        1.00        1.00
+baseline_s3@final                   0.60        0.30        0.20        0.45        0.60        1.00        0.80        0.85
+baseline_s4@final                   0.85        0.65        0.20        0.45        0.70        1.00        0.85        1.00
+big_actor_s1@final                  0.95        0.85        0.40        0.75        0.80        1.00        0.90        1.00
+big_actor_s2@final                  1.00        0.90        0.85        1.00        0.95        1.00        1.00        0.90
+late_mixed60_s1@final               1.00        1.00        0.85        0.95        0.90        1.00        1.00        1.00
+late_mixed60_s2@final               1.00        1.00        1.00        1.00        1.00        1.00        0.95        1.00
+late_self60_s1@final                1.00        0.95        0.90        0.70        0.65        1.00        0.85        0.65
+late_self60_s2@final                0.00        0.00        0.00        0.00        0.00        0.05        0.10        0.10
+lr_anneal_s1@final                  0.90        0.75        0.60        0.85        0.75        1.00        0.75        0.95
+lr_anneal_s2@final                  0.95        0.50        0.30        0.10        0.35        1.00        0.80        1.00
+baseline_s1@60                      0.90        0.55        0.40        0.75        0.65        1.00        0.60        1.00
+baseline_s2@60                      0.85        0.85        0.65        0.75        0.70        1.00        1.00        0.65
+baseline_s3@60                      0.60        0.50        0.25        0.60        0.45        1.00        0.65        0.75
+baseline_s4@60                      0.70        0.30        0.20        0.30        0.35        1.00        0.80        0.90
+HEUR aggressive (lowest)            0.70        0.15        0.00        0.10        0.25        1.00        0.90        1.00
+HEUR aggressive (highest)           0.70        0.10        0.00        0.05        0.05        1.00        0.75        1.00
+
+term
+red                             aggr@0.1   aggr@0.05    aggr@0.0 teacher@0.0    zone@0.0    hold@0.0   greenhold      pincer
+baseline_s1@final                   0.08        0.08        0.07        0.08        0.07        0.95        0.17        0.08
+baseline_s2@final                   0.92        0.73        0.48        0.88        0.88        1.00        0.93        0.93
+baseline_s3@final                   0.59        0.34        0.25        0.50        0.65        1.00        0.76        0.81
+baseline_s4@final                   0.79        0.62        0.26        0.46        0.69        1.00        0.82        0.92
+big_actor_s1@final                  0.90        0.79        0.42        0.71        0.75        1.00        0.84        0.92
+big_actor_s2@final                  0.92        0.83        0.81        0.93        0.88        1.00        0.93        0.86
+late_mixed60_s1@final               0.93        0.92        0.81        0.88        0.84        1.00        0.94        0.93
+late_mixed60_s2@final               0.93        0.93        0.92        0.94        0.94        1.00        0.90        0.95
+late_self60_s1@final                0.92        0.88        0.83        0.67        0.62        0.99        0.80        0.63
+late_self60_s2@final                0.07        0.06        0.06        0.05        0.05        0.13        0.15        0.17
+lr_anneal_s1@final                  0.85        0.71        0.59        0.80        0.73        0.96        0.73        0.87
+lr_anneal_s2@final                  0.88        0.50        0.36        0.17        0.38        1.00        0.75        0.92
+baseline_s1@60                      0.83        0.56        0.42        0.74        0.63        0.99        0.60        0.92
+baseline_s2@60                      0.81        0.79        0.62        0.71        0.67        1.00        0.93        0.63
+baseline_s3@60                      0.58        0.50        0.29        0.59        0.49        1.00        0.66        0.77
+baseline_s4@60                      0.71        0.36        0.25        0.36        0.40        1.00        0.76        0.83
+HEUR aggressive (lowest)            0.66        0.23        0.08        0.17        0.30        1.00        0.86        0.93
+HEUR aggressive (highest)           0.69        0.17        0.08        0.12        0.14        1.00        0.75        0.92
+
+ALL DONE 1727 s
