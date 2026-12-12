@@ -1,0 +1,94 @@
+battle_zones 1.0.0 | torch 2.11.0+cu128 | device cuda NVIDIA GeForce RTX 3050 6GB Laptop GPU
+random vs random [easy] win  40.0% | draw   0.0% | loss  60.0% | kill   1.0% | death   1.0% | K/D 1.00 | len 500
+random vs random [hard] win  60.0% | draw   0.0% | loss  40.0% | kill   2.7% | death   2.5% | K/D 1.10 | len 500
+Staff base policy: C:\Users\PC\Downloads\RL\base_policy_hard.pt
+[hard QMIX-v3 Cmd+Bastion] n_envs=8 | n_agents=81 | state_dim=114 | opponents=gated(aggr/zone/cmd/bastion) | etax=0.0
+[hard QMIX-v3]  1.1m step=12000 upd=546 stg=0 p=0.02 eps=0.21 win25=96% death25=11.1% len25=396 loss=0.0178
+[hard v3 GATE OPEN] step=16000 (win20=1.00, death20=10.7%) -> starting smooth commander+bastion curriculum!
+[hard QMIX-v3]  1.8m step=19072 upd=988 stg=1 p=0.04 eps=0.15 win25=100% death25=8.5% len25=337 loss=0.0232
+[hard QMIX-v3]  2.5m step=25216 upd=1372 stg=1 p=0.06 eps=0.15 win25=64% death25=81.9% len25=205 loss=0.1906
+[hard QMIX-v3]  2.9m step=28408 upd=1572 stg=1 p=0.06 eps=0.14 win25=56% death25=83.0% len25=149 loss=0.1866
+[hard QMIX-v3]  3.3m step=31488 upd=1764 stg=1 p=0.07 eps=0.14 win25=32% death25=81.7% len25=133 loss=0.1352
+[hard QMIX-v3]  3.7m step=35312 upd=2004 stg=1 p=0.08 eps=0.14 win25=36% death25=83.0% len25=147 loss=0.1055
+[hard QMIX-v3]  4.1m step=39032 upd=2236 stg=1 p=0.09 eps=0.14 win25=40% death25=87.1% len25=168 loss=0.0887
+[hard QMIX-v3]  4.7m step=44576 upd=2582 stg=1 p=0.10 eps=0.14 win25=32% death25=85.9% len25=200 loss=0.0608
+[hard QMIX-v3]  5.3m step=49544 upd=2894 stg=1 p=0.12 eps=0.13 win25=68% death25=71.5% len25=183 loss=0.0648
+[hard QMIX-v3]  6.2m step=56976 upd=3358 stg=1 p=0.14 eps=0.13 win25=64% death25=66.1% len25=325 loss=0.1205
+[hard QMIX-v3]  6.8m step=61992 upd=3672 stg=1 p=0.15 eps=0.13 win25=96% death25=49.9% len25=195 loss=0.0634
+[hard QMIX-v3]  7.2m step=65664 upd=3900 stg=1 p=0.16 eps=0.13 win25=96% death25=55.0% len25=154 loss=0.1038
+[hard VAL-v3]  7.6m step=68328 score=0.353 terms={'aggr@0.1': 0.069, 'cmd@0.0': 0.049, 'bast@0.0': 0.94} <- kept
+[hard QMIX-v3]  8.4m step=70944 upd=4230 stg=1 p=0.19 eps=0.12 win25=96% death25=52.5% len25=197 loss=0.0714
+[hard QMIX-v3]  9.1m step=76656 upd=4588 stg=1 p=0.20 eps=0.12 win25=84% death25=69.1% len25=220 loss=0.0923
+[hard QMIX-v3]  9.7m step=81328 upd=4880 stg=1 p=0.21 eps=0.12 win25=84% death25=60.9% len25=211 loss=0.1030
+[hard QMIX-v3] 10.1m step=85112 upd=5116 stg=1 p=0.22 eps=0.11 win25=88% death25=59.3% len25=165 loss=0.0870
+[hard QMIX-v3] 11.0m step=92560 upd=5582 stg=1 p=0.24 eps=0.11 win25=76% death25=66.2% len25=266 loss=0.0732
+[hard QMIX-v3] 11.9m step=99488 upd=6014 stg=1 p=0.26 eps=0.11 win25=96% death25=64.0% len25=269 loss=0.0927
+[hard QMIX-v3] 12.5m step=104608 upd=6334 stg=1 p=0.28 eps=0.10 win25=84% death25=51.7% len25=237 loss=0.0748
+[hard QMIX-v3] 13.5m step=112856 upd=6850 stg=1 p=0.30 eps=0.10 win25=68% death25=69.4% len25=306 loss=0.0540
+[hard QMIX-v3] 14.6m step=121872 upd=7414 stg=1 p=0.32 eps=0.09 win25=60% death25=66.9% len25=361 loss=0.0523
+[hard QMIX-v3] 15.5m step=129472 upd=7888 stg=1 p=0.34 eps=0.09 win25=72% death25=57.0% len25=328 loss=0.0383
+[hard VAL-v3] 15.6m step=130480 score=0.722 terms={'aggr@0.1': 0.961, 'cmd@0.0': 0.704, 'bast@0.0': 0.5} <- kept
+[hard QMIX-v3] 16.9m step=136624 upd=8336 stg=1 p=0.37 eps=0.08 win25=92% death25=54.9% len25=289 loss=0.0614
+[hard QMIX-v3] 17.9m step=144944 upd=8856 stg=1 p=0.40 eps=0.08 win25=80% death25=68.4% len25=291 loss=0.0688
+[hard QMIX-v3] 19.0m step=153296 upd=9378 stg=1 p=0.42 eps=0.08 win25=52% death25=74.8% len25=345 loss=0.0571
+[hard QMIX-v3] 19.9m step=161072 upd=9864 stg=1 p=0.44 eps=0.07 win25=72% death25=65.7% len25=321 loss=0.1071
+[hard QMIX-v3] 20.8m step=168488 upd=10328 stg=1 p=0.46 eps=0.07 win25=64% death25=81.1% len25=281 loss=0.0373
+[hard QMIX-v3] 21.9m step=177960 upd=10920 stg=1 p=0.49 eps=0.06 win25=36% death25=57.0% len25=396 loss=0.0429
+[hard QMIX-v3] 22.8m step=185464 upd=11388 stg=1 p=0.51 eps=0.06 win25=92% death25=53.5% len25=289 loss=0.0442
+[hard QMIX-v3] 23.6m step=191160 upd=11744 stg=1 p=0.52 eps=0.06 win25=96% death25=51.9% len25=218 loss=0.1105
+[hard VAL-v3] 23.7m step=192392 score=0.796 terms={'aggr@0.1': 0.963, 'cmd@0.0': 0.501, 'bast@0.0': 0.923} <- kept
+[hard QMIX-v3] 24.9m step=197272 upd=12126 stg=1 p=0.55 eps=0.05 win25=68% death25=68.9% len25=279 loss=0.0839
+[hard QMIX-v3] 26.0m step=204896 upd=12602 stg=1 p=0.58 eps=0.05 win25=68% death25=67.9% len25=294 loss=0.0443
+[hard QMIX-v3] 27.3m step=213984 upd=13170 stg=1 p=0.61 eps=0.04 win25=52% death25=69.5% len25=360 loss=0.0157
+[hard QMIX-v3] 28.8m step=223672 upd=13776 stg=1 p=0.64 eps=0.03 win25=68% death25=55.0% len25=346 loss=0.0299
+[hard QMIX-v3] 29.8m step=230464 upd=14200 stg=1 p=0.66 eps=0.03 win25=80% death25=54.6% len25=315 loss=0.0466
+[hard QMIX-v3] 30.7m step=236680 upd=14590 stg=1 p=0.68 eps=0.03 win25=80% death25=40.8% len25=235 loss=0.0629
+[hard VAL-v3] 31.8m step=243992 score=0.871 terms={'aggr@0.1': 0.954, 'cmd@0.0': 0.706, 'bast@0.0': 0.954} <- kept
+[hard QMIX-v3] 32.1m step=244312 upd=15066 stg=1 p=0.71 eps=0.02 win25=60% death25=68.4% len25=281 loss=0.0583
+[hard QMIX-v3] 33.2m step=251560 upd=15520 stg=1 p=0.73 eps=0.02 win25=60% death25=76.5% len25=316 loss=0.0210
+[hard QMIX-v3] 34.5m step=260704 upd=16090 stg=1 p=0.76 eps=0.02 win25=56% death25=71.2% len25=380 loss=0.0410
+[hard QMIX-v3] 35.6m step=268272 upd=16564 stg=1 p=0.79 eps=0.02 win25=72% death25=67.4% len25=305 loss=0.0477
+[hard QMIX-v3] 37.0m step=277312 upd=17128 stg=1 p=0.82 eps=0.02 win25=96% death25=46.4% len25=356 loss=0.0337
+[hard QMIX-v3] 38.2m step=285504 upd=17640 stg=1 p=0.85 eps=0.02 win25=72% death25=69.9% len25=321 loss=0.0674
+[hard QMIX-v3] 39.4m step=293632 upd=18148 stg=1 p=0.87 eps=0.02 win25=84% death25=49.9% len25=351 loss=0.0360
+[hard VAL-v3] 39.6m step=294912 score=0.876 terms={'aggr@0.1': 0.963, 'cmd@0.0': 0.701, 'bast@0.0': 0.965}
+[hard QMIX-v3] 40.8m step=301016 upd=18610 stg=1 p=0.90 eps=0.02 win25=92% death25=54.1% len25=270 loss=0.0609
+[hard QMIX-v3] 41.5m step=305992 upd=18922 stg=1 p=0.92 eps=0.02 win25=96% death25=47.6% len25=195 loss=0.0733
+[hard QMIX-v3] 42.4m step=312152 upd=19306 stg=1 p=0.94 eps=0.02 win25=92% death25=49.9% len25=253 loss=0.0570
+[hard QMIX-v3] 43.1m step=316976 upd=19608 stg=1 p=0.95 eps=0.02 win25=84% death25=57.3% len25=206 loss=0.0811
+[hard QMIX-v3] 44.2m step=323888 upd=20040 stg=1 p=0.98 eps=0.02 win25=60% death25=74.4% len25=245 loss=0.0431
+[hard VAL-v3-END] 45.8m step=330592 score=0.724 terms={'aggr@0.1': 0.953, 'cmd@0.0': 0.719, 'bast@0.0': 0.5}
+[hard QMIX-v3] Restored BEST 3-opp checkpoint (val_score=0.871) | total steps=330592 updates=20460 | gate_step=16000
+[easy QMIX-v3 Cmd+Bastion] n_envs=8 | n_agents=81 | state_dim=114 | opponents=gated(aggr/zone/cmd/bastion) | etax=0.0
+[easy v3 GATE OPEN] step=12000 (time fallback p=0.19) -> starting smooth commander+bastion curriculum!
+[easy QMIX-v3]  1.3m step=12000 upd=546 stg=1 p=0.19 eps=0.21 win25=80% death25=20.0% len25=434 loss=0.0053
+[easy QMIX-v3]  2.1m step=16944 upd=856 stg=1 p=0.29 eps=0.13 win25=96% death25=53.3% len25=210 loss=0.1036
+[easy QMIX-v3]  2.6m step=20648 upd=1088 stg=1 p=0.37 eps=0.11 win25=48% death25=78.1% len25=164 loss=0.1347
+[easy QMIX-v3]  3.0m step=22984 upd=1234 stg=1 p=0.41 eps=0.10 win25=4% death25=98.1% len25=91 loss=0.1194
+[easy QMIX-v3]  3.4m step=25616 upd=1398 stg=1 p=0.47 eps=0.09 win25=12% death25=90.4% len25=97 loss=0.0896
+[easy QMIX-v3]  3.8m step=28928 upd=1604 stg=1 p=0.53 eps=0.07 win25=8% death25=93.7% len25=106 loss=0.0542
+[easy QMIX-v3]  4.5m step=33488 upd=1890 stg=1 p=0.62 eps=0.05 win25=28% death25=75.5% len25=193 loss=0.0390
+[easy QMIX-v3]  5.1m step=37840 upd=2162 stg=1 p=0.71 eps=0.03 win25=20% death25=84.3% len25=200 loss=0.0391
+[easy QMIX-v3]  6.2m step=45576 upd=2646 stg=1 p=0.86 eps=0.02 win25=12% death25=76.0% len25=263 loss=0.0160
+[easy QMIX-v3]  6.9m step=50560 upd=2956 stg=1 p=0.97 eps=0.02 win25=24% death25=76.0% len25=215 loss=0.0299
+[easy VAL-v3-END]  7.5m step=52224 score=0.386 terms={'aggr@0.1': 0.707, 'cmd@0.0': 0.066}
+[easy QMIX-v3] Restored BEST 3-opp checkpoint (val_score=0.386) | total steps=52224 updates=3062 | gate_step=12000
+Total training seconds: 3196.0 (53.3 min)
+PASS TorchScript interface easy (81, 21)
+PASS TorchScript interface hard (81, 21)
+easy_to_easy random [easy] win 100.0% | draw   0.0% | loss   0.0% | kill  15.2% | death   0.0% | K/D 246.00 | len 500
+easy_to_easy base_policy [easy] win  75.0% | draw  15.0% | loss  10.0% | kill   3.6% | death   2.2% | K/D 1.69 | len 500
+hard_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill 100.0% | death   0.0% | K/D 4049.00 | len 76
+hard_to_hard base_policy [hard] win 100.0% | draw   0.0% | loss   0.0% | kill 100.0% | death  10.7% | K/D 9.33 | len 142
+easy_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill  35.1% | death   0.0% | K/D 1422.00 | len 500
+easy_to_hard base_policy [hard] win  92.0% | draw   8.0% | loss   0.0% | kill  10.8% | death   3.1% | K/D 3.50 | len 500
+Saved C:\Users\PC\Downloads\runs\QMIX_v3_cmd_bastion_seed0\results_A.json
+H7 hard vs aggr@0.1    | sb_term 0.953 | [hard] win 100.0% | draw   0.0% | loss   0.0% | kill  99.9% | death  47.3% | K/D 2.11 | len 256
+H7 hard vs teacher     | sb_term 0.848 | [hard] win  90.0% | draw   0.0% | loss  10.0% | kill  95.6% | death  67.5% | K/D 1.41 | len 313
+H7 hard vs commander   | sb_term 0.750 | [hard] win  80.0% | draw   0.0% | loss  20.0% | kill  92.6% | death  82.2% | K/D 1.13 | len 332
+H7 hard vs crescent    | sb_term 0.753 | [hard] win  80.0% | draw   0.0% | loss  20.0% | kill  92.5% | death  79.4% | K/D 1.16 | len 328
+H7 hard vs lanchester  | sb_term 0.667 | [hard] win  70.0% | draw   0.0% | loss  30.0% | kill  83.9% | death  77.1% | K/D 1.09 | len 390
+H7 hard vs hedgehog    | sb_term 0.043 | [hard] win   0.0% | draw   0.0% | loss 100.0% | kill  34.0% | death  90.6% | K/D 0.37 | len 468
+H7 hard vs zoneeco     | sb_term 0.884 | [hard] win  95.0% | draw   0.0% | loss   5.0% | kill  94.5% | death  70.4% | K/D 1.34 | len 358
+
+>>> Mean H7 sb_term (Hard, 7 heuristics): 0.700

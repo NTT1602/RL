@@ -1,0 +1,131 @@
+{
+  "algorithm": "vdn_v5",
+  "family": "value-based",
+  "training_seconds": 3166.4060000000463,
+  "train_seeds": {
+    "easy": 123,
+    "hard": 456
+  },
+  "eval_seed": 20261216,
+  "training_opponent_mode": "vdn_v5_3step_3upd_vflip_aug",
+  "settings": [
+    "easy",
+    "hard"
+  ],
+  "rows": [
+    {
+      "experiment": "easy_to_easy",
+      "setting": "easy",
+      "opponent": "random",
+      "episodes": 20,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "easy",
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 99.62962962962963,
+        "death_pct": 0.0,
+        "kd_ratio": 1614.0,
+        "mean_len": 339.85
+      }
+    },
+    {
+      "experiment": "easy_to_easy",
+      "setting": "easy",
+      "opponent": "base_policy",
+      "episodes": 20,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "easy",
+        "episodes": 20,
+        "win": 0.8,
+        "draw": 0.0,
+        "loss": 0.2,
+        "kill_pct": 92.28395061728395,
+        "death_pct": 74.87654320987654,
+        "kd_ratio": 1.2324814509480626,
+        "mean_len": 405.5
+      }
+    },
+    {
+      "experiment": "hard_to_hard",
+      "setting": "hard",
+      "opponent": "random",
+      "episodes": 50,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "hard",
+        "episodes": 50,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 0.0,
+        "kd_ratio": 4050.0,
+        "mean_len": 51.98
+      }
+    },
+    {
+      "experiment": "hard_to_hard",
+      "setting": "hard",
+      "opponent": "base_policy",
+      "episodes": 50,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "hard",
+        "episodes": 50,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 99.85185185185185,
+        "death_pct": 26.765432098765434,
+        "kd_ratio": 3.7306273062730626,
+        "mean_len": 237.38
+      }
+    },
+    {
+      "experiment": "easy_to_hard",
+      "setting": "hard",
+      "opponent": "random",
+      "episodes": 50,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "hard",
+        "episodes": 50,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 93.06172839506173,
+        "death_pct": 0.0,
+        "kd_ratio": 3769.0,
+        "mean_len": 392.76
+      }
+    },
+    {
+      "experiment": "easy_to_hard",
+      "setting": "hard",
+      "opponent": "base_policy",
+      "episodes": 50,
+      "eval_seed": 20261216,
+      "status": "evaluated",
+      "metrics": {
+        "setting": "hard",
+        "episodes": 50,
+        "win": 0.9,
+        "draw": 0.02,
+        "loss": 0.08,
+        "kill_pct": 80.71604938271605,
+        "death_pct": 46.148148148148145,
+        "kd_ratio": 1.749063670411985,
+        "mean_len": 426.54
+      }
+    }
+  ]
+}

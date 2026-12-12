@@ -1,0 +1,110 @@
+{
+  "mean_h7": 0.9658112874779541,
+  "rows": [
+    {
+      "opponent": "aggr@0.1",
+      "sb_term": 0.9844,
+      "metrics": {
+        "setting": "hard",
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 15.555555555555555,
+        "kd_ratio": 6.428571428571429,
+        "mean_len": 79.3
+      }
+    },
+    {
+      "opponent": "teacher",
+      "sb_term": 0.9805,
+      "metrics": {
+        "setting": "hard",
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 19.506172839506174,
+        "kd_ratio": 5.1265822784810124,
+        "mean_len": 89.1
+      }
+    },
+    {
+      "opponent": "commander",
+      "sb_term": 0.9596,
+      "metrics": {
+        "setting": "hard",
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 40.370370370370374,
+        "kd_ratio": 2.477064220183486,
+        "mean_len": 93.45
+      }
+    },
+    {
+      "opponent": "crescent",
+      "sb_term": 0.9609,
+      "metrics": {
+        "setting": "hard",
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 39.074074074074076,
+        "kd_ratio": 2.559241706161137,
+        "mean_len": 81.7
+      }
+    },
+    {
+      "opponent": "lanchester",
+      "sb_term": 0.9652,
+      "metrics": {
+        "setting": "hard",
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 34.75308641975309,
+        "kd_ratio": 2.8774422735346357,
+        "mean_len": 97.25
+      }
+    },
+    {
+      "opponent": "hedgehog",
+      "sb_term": 0.9494,
+      "metrics": {
+        "setting": "hard",
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 89.44444444444444,
+        "death_pct": 40.06172839506173,
+        "kd_ratio": 2.2326656394453006,
+        "mean_len": 461.95
+      }
+    },
+    {
+      "opponent": "zoneeco",
+      "sb_term": 0.9606,
+      "metrics": {
+        "setting": "hard",
+        "episodes": 20,
+        "win": 1.0,
+        "draw": 0.0,
+        "loss": 0.0,
+        "kill_pct": 100.0,
+        "death_pct": 39.44444444444444,
+        "kd_ratio": 2.535211267605634,
+        "mean_len": 185.05
+      }
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+battle_zones 1.0.0 | torch 2.11.0+cu128 | device cuda NVIDIA GeForce RTX 3050 6GB Laptop GPU
+random vs random [easy] win  40.0% | draw   0.0% | loss  60.0% | kill   1.0% | death   1.0% | K/D 1.00 | len 500
+random vs random [hard] win  60.0% | draw   0.0% | loss  40.0% | kill   2.7% | death   2.5% | K/D 1.10 | len 500
+Staff base policy: C:\Users\PC\Downloads\RL\base_policy_hard.pt
+[hard Step2 VDN-v3 Cmd+Bastion] n_envs=8 | n_agents=81 | n_step=5 | upd/train=2 | opps=gated(aggr/zone/cmd/bastion)
+[hard VDN-v3]  0.8m step=9984 upd=420 stg=0 p=0.02 eps=0.24 win25=92% death25=9.7% len25=364 loss=0.0190
+[hard VDN-v3]  1.4m step=15832 upd=786 stg=0 p=0.03 eps=0.15 win25=100% death25=14.8% len25=227 loss=0.0491
+[hard VDN-v3 GATE OPEN] step=16720 (win20=1.00, death20=11.9%) -> opening smooth commander+bastion PFSP curriculum!
+[hard VDN-v3]  2.1m step=21504 upd=1140 stg=1 p=0.05 eps=0.15 win25=92% death25=48.4% len25=239 loss=0.1192
+[hard VDN-v3]  2.5m step=24712 upd=1342 stg=1 p=0.06 eps=0.15 win25=52% death25=74.7% len25=135 loss=0.2205
+[hard VDN-v3]  3.0m step=27856 upd=1538 stg=1 p=0.07 eps=0.14 win25=52% death25=79.1% len25=127 loss=0.1964
+[hard VDN-v3]  3.3m step=30632 upd=1712 stg=1 p=0.07 eps=0.14 win25=36% death25=79.4% len25=108 loss=0.1886
+[hard VDN-v3]  3.8m step=33864 upd=1914 stg=1 p=0.08 eps=0.14 win25=36% death25=84.6% len25=116 loss=0.2410
+[hard VDN-v3]  4.4m step=38504 upd=2204 stg=1 p=0.10 eps=0.14 win25=44% death25=84.9% len25=166 loss=0.1172
+[hard VDN-v3]  5.1m step=43792 upd=2534 stg=1 p=0.11 eps=0.13 win25=40% death25=79.8% len25=212 loss=0.1092
+[hard VDN-v3]  5.8m step=49176 upd=2870 stg=1 p=0.13 eps=0.13 win25=80% death25=68.9% len25=242 loss=0.1255
+[hard VDN-v3]  6.8m step=56720 upd=3342 stg=1 p=0.15 eps=0.13 win25=76% death25=64.4% len25=248 loss=0.0619
+[hard VDN-v3]  7.4m step=61752 upd=3656 stg=1 p=0.16 eps=0.12 win25=80% death25=52.2% len25=254 loss=0.0714
+[hard VAL-v3]  7.5m step=62208 score=0.575 terms={'aggr@0.1': 0.952, 'cmd@0.0': 0.072, 'bast@0.0': 0.701} <- kept
+[hard VDN-v3]  8.5m step=66792 upd=3972 stg=1 p=0.19 eps=0.12 win25=100% death25=42.2% len25=201 loss=0.0618
+[hard VDN-v3]  9.1m step=71784 upd=4284 stg=1 p=0.20 eps=0.12 win25=100% death25=47.7% len25=199 loss=0.1319
+[hard VDN-v3]  9.7m step=77376 upd=4632 stg=1 p=0.21 eps=0.12 win25=96% death25=49.6% len25=186 loss=0.1213
+[hard VDN-v3] 10.2m step=82256 upd=4938 stg=1 p=0.23 eps=0.11 win25=76% death25=66.4% len25=242 loss=0.1512
+[hard VDN-v3] 10.7m step=86912 upd=5228 stg=1 p=0.24 eps=0.11 win25=92% death25=57.2% len25=175 loss=0.1607
+[hard VDN-v3] 11.2m step=92392 upd=5572 stg=1 p=0.25 eps=0.11 win25=92% death25=60.1% len25=203 loss=0.1392
+[hard VDN-v3] 11.8m step=97872 upd=5914 stg=1 p=0.26 eps=0.11 win25=96% death25=50.5% len25=212 loss=0.0912
+[hard VDN-v3] 12.6m step=105776 upd=6408 stg=1 p=0.28 eps=0.10 win25=92% death25=48.6% len25=331 loss=0.0650
+[hard VDN-v3] 13.6m step=114624 upd=6960 stg=1 p=0.30 eps=0.10 win25=68% death25=67.9% len25=348 loss=0.1157
+[hard VDN-v3] 14.2m step=120704 upd=7340 stg=1 p=0.31 eps=0.10 win25=88% death25=57.6% len25=227 loss=0.0972
+[hard VDN-v3] 14.8m step=126944 upd=7730 stg=1 p=0.33 eps=0.09 win25=72% death25=67.9% len25=282 loss=0.1167
+[hard VAL-v3] 15.4m step=132864 score=0.653 terms={'aggr@0.1': 0.936, 'cmd@0.0': 0.066, 'bast@0.0': 0.956} <- kept
+[hard VDN-v3] 15.8m step=134192 upd=8184 stg=1 p=0.35 eps=0.09 win25=80% death25=57.2% len25=289 loss=0.0914
+[hard VDN-v3] 16.5m step=140928 upd=8604 stg=1 p=0.37 eps=0.09 win25=76% death25=67.9% len25=269 loss=0.1155
+[hard VDN-v3] 17.3m step=148808 upd=9098 stg=1 p=0.38 eps=0.08 win25=56% death25=70.3% len25=295 loss=0.0786
+[hard VDN-v3] 18.0m step=155080 upd=9490 stg=1 p=0.40 eps=0.08 win25=68% death25=68.6% len25=251 loss=0.0880
+[hard VDN-v3] 18.5m step=160248 upd=9812 stg=1 p=0.41 eps=0.08 win25=92% death25=54.1% len25=206 loss=0.0618
+[hard VDN-v3] 19.1m step=165872 upd=10164 stg=1 p=0.42 eps=0.08 win25=100% death25=25.7% len25=233 loss=0.0645
+[hard VDN-v3] 19.5m step=169704 upd=10404 stg=1 p=0.43 eps=0.07 win25=100% death25=34.4% len25=153 loss=0.0980
+[hard VDN-v3] 20.2m step=176464 upd=10826 stg=1 p=0.45 eps=0.07 win25=88% death25=51.1% len25=272 loss=0.0739
+[hard VDN-v3] 21.0m step=184264 upd=11314 stg=1 p=0.47 eps=0.07 win25=84% death25=61.9% len25=295 loss=0.1078
+[hard VDN-v3] 21.6m step=189672 upd=11652 stg=1 p=0.48 eps=0.06 win25=92% death25=55.2% len25=249 loss=0.1057
+[hard VDN-v3] 22.3m step=196224 upd=12060 stg=1 p=0.49 eps=0.06 win25=88% death25=53.7% len25=241 loss=0.0792
+[hard VDN-v3] 23.0m step=202784 upd=12470 stg=1 p=0.51 eps=0.06 win25=84% death25=63.0% len25=270 loss=0.0687
+[hard VAL-v3] 23.1m step=204704 score=0.574 terms={'aggr@0.1': 0.712, 'cmd@0.0': 0.054, 'bast@0.0': 0.957}
+[hard VDN-v3] 23.9m step=208632 upd=12836 stg=1 p=0.53 eps=0.05 win25=88% death25=42.9% len25=250 loss=0.0934
+[hard VDN-v3] 24.8m step=215536 upd=13268 stg=1 p=0.55 eps=0.05 win25=64% death25=62.7% len25=257 loss=0.1052
+[hard VDN-v3] 25.7m step=223032 upd=13736 stg=1 p=0.57 eps=0.05 win25=76% death25=62.7% len25=307 loss=0.1026
+[hard VDN-v3] 26.5m step=229712 upd=14154 stg=1 p=0.59 eps=0.04 win25=84% death25=62.9% len25=280 loss=0.0757
+[hard VDN-v3] 27.6m step=238360 upd=14694 stg=1 p=0.61 eps=0.04 win25=80% death25=62.2% len25=337 loss=0.1049
+[hard VDN-v3] 28.5m step=244912 upd=15104 stg=1 p=0.63 eps=0.04 win25=84% death25=51.5% len25=248 loss=0.1029
+[hard VDN-v3] 29.2m step=250944 upd=15480 stg=1 p=0.65 eps=0.03 win25=84% death25=61.6% len25=258 loss=0.0962
+[hard VDN-v3] 30.0m step=257680 upd=15902 stg=1 p=0.67 eps=0.03 win25=92% death25=52.2% len25=246 loss=0.0695
+[hard VAL-v3] 30.9m step=264992 score=0.946 terms={'aggr@0.1': 0.969, 'cmd@0.0': 0.919, 'bast@0.0': 0.951} <- kept
+[hard VDN-v3] 31.4m step=266136 upd=16430 stg=1 p=0.69 eps=0.02 win25=84% death25=53.6% len25=311 loss=0.0503
+[hard VDN-v3] 32.1m step=272424 upd=16824 stg=1 p=0.71 eps=0.02 win25=96% death25=55.4% len25=273 loss=0.0655
+[hard VDN-v3] 33.1m step=280408 upd=17322 stg=1 p=0.73 eps=0.02 win25=76% death25=49.2% len25=317 loss=0.0495
+[hard VDN-v3] 34.0m step=287856 upd=17788 stg=1 p=0.75 eps=0.02 win25=80% death25=59.5% len25=296 loss=0.0742
+[hard VDN-v3] 34.4m step=293056 upd=18112 stg=1 p=0.76 eps=0.02 win25=88% death25=65.7% len25=258 loss=0.0887
+[hard VDN-v3] 35.0m step=299352 upd=18506 stg=1 p=0.77 eps=0.02 win25=92% death25=47.1% len25=234 loss=0.0679
+[hard VDN-v3] 35.5m step=305720 upd=18904 stg=1 p=0.79 eps=0.02 win25=88% death25=54.2% len25=222 loss=0.0922
+[hard VDN-v3] 35.9m step=310808 upd=19222 stg=1 p=0.80 eps=0.02 win25=80% death25=51.2% len25=246 loss=0.1249
+[hard VDN-v3] 36.4m step=316152 upd=19556 stg=1 p=0.81 eps=0.02 win25=80% death25=60.3% len25=189 loss=0.1044
+[hard VDN-v3] 36.8m step=320776 upd=19846 stg=1 p=0.81 eps=0.02 win25=84% death25=56.8% len25=182 loss=0.1465
+[hard VDN-v3] 37.4m step=328040 upd=20300 stg=1 p=0.83 eps=0.02 win25=68% death25=65.5% len25=292 loss=0.1332
+[hard VDN-v3] 38.0m step=335512 upd=20766 stg=1 p=0.84 eps=0.02 win25=96% death25=55.6% len25=310 loss=0.0937
+[hard VDN-v3] 38.6m step=342400 upd=21196 stg=1 p=0.85 eps=0.02 win25=84% death25=54.0% len25=234 loss=0.0904
+[hard VAL-v3] 38.7m step=343808 score=0.887 terms={'aggr@0.1': 0.971, 'cmd@0.0': 0.735, 'bast@0.0': 0.956}
+[hard VDN-v3] 39.3m step=347208 upd=21498 stg=1 p=0.87 eps=0.02 win25=84% death25=60.7% len25=245 loss=0.1008
+[hard VDN-v3] 39.6m step=350912 upd=21728 stg=1 p=0.88 eps=0.02 win25=96% death25=45.6% len25=136 loss=0.1379
+[hard VDN-v3] 40.2m step=357408 upd=22134 stg=1 p=0.89 eps=0.02 win25=96% death25=45.2% len25=196 loss=0.0635
+[hard VDN-v3] 40.8m step=364216 upd=22560 stg=1 p=0.90 eps=0.02 win25=88% death25=52.0% len25=316 loss=0.0655
+[hard VDN-v3] 41.5m step=372536 upd=23080 stg=1 p=0.92 eps=0.02 win25=96% death25=46.9% len25=321 loss=0.0693
+[hard VDN-v3] 42.1m step=379752 upd=23532 stg=1 p=0.93 eps=0.02 win25=72% death25=64.8% len25=298 loss=0.0861
+[hard VDN-v3] 42.5m step=384464 upd=23826 stg=1 p=0.94 eps=0.02 win25=84% death25=58.5% len25=222 loss=0.0717
+[hard VDN-v3] 43.0m step=389944 upd=24168 stg=1 p=0.95 eps=0.02 win25=96% death25=40.5% len25=222 loss=0.0798
+[hard VDN-v3] 43.4m step=394888 upd=24478 stg=1 p=0.96 eps=0.02 win25=100% death25=44.3% len25=151 loss=0.0952
+[hard VDN-v3] 43.9m step=400528 upd=24830 stg=1 p=0.97 eps=0.02 win25=84% death25=51.8% len25=273 loss=0.1064
+[hard VDN-v3] 44.7m step=409088 upd=25364 stg=1 p=0.99 eps=0.02 win25=64% death25=64.1% len25=302 loss=0.0886
+[hard VAL-v3-END] 45.3m step=414816 score=0.956 terms={'aggr@0.1': 0.971, 'cmd@0.0': 0.931, 'bast@0.0': 0.965}
+[hard VDN-v3] Restored BEST 3-opp checkpoint (val_score=0.956) | total steps=414816 updates=25724 | gate_step=16720
+[easy Step2 VDN-v3 Cmd+Bastion] n_envs=8 | n_agents=81 | n_step=5 | upd/train=2 | opps=gated(aggr/zone/cmd/bastion)
+[easy VDN-v3]  0.8m step=12000 upd=546 stg=0 p=0.11 eps=0.21 win25=84% death25=19.1% len25=424 loss=0.0236
+[easy VDN-v3 GATE OPEN] step=16000 (win20=1.00, death20=13.8%) -> opening smooth commander+bastion PFSP curriculum!
+[easy VDN-v3]  1.3m step=18624 upd=960 stg=1 p=0.18 eps=0.14 win25=100% death25=19.1% len25=273 loss=0.0800
+[easy VDN-v3]  1.7m step=23320 upd=1254 stg=1 p=0.24 eps=0.13 win25=68% death25=72.6% len25=205 loss=0.1416
+[easy VDN-v3]  2.0m step=26744 upd=1468 stg=1 p=0.28 eps=0.12 win25=32% death25=93.8% len25=138 loss=0.2235
+[easy VDN-v3]  2.2m step=30064 upd=1676 stg=1 p=0.31 eps=0.11 win25=24% death25=92.1% len25=109 loss=0.1681
+[easy VDN-v3]  2.4m step=32504 upd=1828 stg=1 p=0.34 eps=0.11 win25=20% death25=84.1% len25=127 loss=0.0917
+[easy VDN-v3]  2.6m step=34816 upd=1972 stg=1 p=0.37 eps=0.10 win25=4% death25=96.0% len25=83 loss=0.1153
+[easy VDN-v3]  3.0m step=39664 upd=2276 stg=1 p=0.43 eps=0.09 win25=20% death25=82.0% len25=205 loss=0.0629
+[easy VDN-v3]  3.5m step=45456 upd=2638 stg=1 p=0.49 eps=0.07 win25=20% death25=84.9% len25=205 loss=0.0760
+[easy VDN-v3]  4.2m step=53104 upd=3116 stg=1 p=0.58 eps=0.06 win25=20% death25=84.3% len25=291 loss=0.0405
+[easy VDN-v3]  4.6m step=58320 upd=3442 stg=1 p=0.64 eps=0.04 win25=28% death25=73.8% len25=197 loss=0.0412
+[easy VDN-v3]  5.1m step=63792 upd=3784 stg=1 p=0.71 eps=0.03 win25=24% death25=87.3% len25=273 loss=0.0577
+[easy VDN-v3]  6.0m step=74240 upd=4436 stg=1 p=0.83 eps=0.02 win25=48% death25=69.5% len25=385 loss=0.0515
+[easy VDN-v3]  6.6m step=81704 upd=4904 stg=1 p=0.92 eps=0.02 win25=52% death25=79.9% len25=310 loss=0.0583
+[easy VAL-v3-END]  7.2m step=88584 score=0.838 terms={'aggr@0.1': 0.961, 'cmd@0.0': 0.715}
+[easy VDN-v3] Restored BEST 3-opp checkpoint (val_score=0.838) | total steps=88584 updates=5334 | gate_step=16000
+Total training seconds: 3155.9 (52.6 min)
+PASS TorchScript interface easy (81, 21)
+PASS TorchScript interface hard (81, 21)
+easy_to_easy random [easy] win 100.0% | draw   0.0% | loss   0.0% | kill  88.4% | death   0.0% | K/D 1432.00 | len 500
+easy_to_easy base_policy [easy] win 100.0% | draw   0.0% | loss   0.0% | kill  56.6% | death   7.0% | K/D 8.12 | len 499
+hard_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill  99.9% | death   0.0% | K/D 4047.00 | len 113
+hard_to_hard base_policy [hard] win  48.0% | draw   2.0% | loss  50.0% | kill  52.1% | death  49.3% | K/D 1.06 | len 491
+easy_to_hard random [hard] win 100.0% | draw   0.0% | loss   0.0% | kill  83.0% | death   0.0% | K/D 3360.00 | len 483
+easy_to_hard base_policy [hard] win  94.0% | draw   0.0% | loss   6.0% | kill  75.1% | death  30.3% | K/D 2.47 | len 453
+Saved C:\Users\PC\Downloads\runs\VDN_v3_cmd_bastion_seed0\results_A.json
+H7 hard vs aggr@0.1    | sb_term 0.968 | [hard] win 100.0% | draw   0.0% | loss   0.0% | kill  99.2% | death  31.6% | K/D 3.14 | len 206
+H7 hard vs teacher     | sb_term 0.911 | [hard] win  95.0% | draw   0.0% | loss   5.0% | kill  94.1% | death  42.8% | K/D 2.20 | len 257
+H7 hard vs commander   | sb_term 0.854 | [hard] win  90.0% | draw   0.0% | loss  10.0% | kill  94.2% | death  60.6% | K/D 1.55 | len 285
+H7 hard vs crescent    | sb_term 0.902 | [hard] win  95.0% | draw   0.0% | loss   5.0% | kill  97.3% | death  55.2% | K/D 1.76 | len 260
+H7 hard vs lanchester  | sb_term 0.920 | [hard] win  95.0% | draw   5.0% | loss   0.0% | kill  96.4% | death  55.9% | K/D 1.72 | len 269
+H7 hard vs hedgehog    | sb_term 0.144 | [hard] win  10.0% | draw   0.0% | loss  90.0% | kill  46.8% | death  83.3% | K/D 0.56 | len 494
+H7 hard vs zoneeco     | sb_term 0.810 | [hard] win  85.0% | draw   0.0% | loss  15.0% | kill  90.6% | death  60.1% | K/D 1.51 | len 344
+
+>>> Mean H7 sb_term (Hard, 7 heuristics): 0.787
